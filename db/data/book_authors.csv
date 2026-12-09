@@ -1,0 +1,2549 @@
+book_key,author_name,author_key
+/works/OL262454W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL166894W,Fiódor Dostoievski,/authors/OL22242A
+/works/OL262421W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL76487W,Gilbert Keith Chesterton,/authors/OL18524A
+/works/OL472715W,Agatha Christie,/authors/OL27695A
+/works/OL471789W,Agatha Christie,/authors/OL27695A
+/works/OL8763148W,Charles Dickens,/authors/OL24638A
+/works/OL8763148W,Samuel Luke Fildes,/authors/OL10482366A
+/works/OL8763148W,Charles Bernard Derosne,/authors/OL2523172A
+/works/OL8763148W,TC,/authors/OL10920069A
+/works/OL8763148W,John Cuming Walters,/authors/OL1160499A
+/works/OL262452W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL38663W,Joseph Conrad,/authors/OL19441A
+/works/OL23797W,Erskine Childers,/authors/OL25918A
+/works/OL76501W,John Buchan,/authors/OL18528A
+/works/OL176086W,Wilkie Collins,/authors/OL22358A
+/works/OL82563W,J. K. Rowling,/authors/OL23919A
+/works/OL176081W,Wilkie Collins,/authors/OL22358A
+/works/OL176081W,Camille de Cendrey,/authors/OL9651358A
+/works/OL176081W,Jenny Bourne Taylor,/authors/OL8156397A
+/works/OL1315930W,E. C. Bentley,/authors/OL133863A
+/works/OL76595W,John Buchan,/authors/OL18528A
+/works/OL2234917W,Dorothy L. Sayers,/authors/OL197515A
+/works/OL176068W,Wilkie Collins,/authors/OL22358A
+/works/OL472073W,Agatha Christie,/authors/OL27695A
+/works/OL176085W,Wilkie Collins,/authors/OL22358A
+/works/OL6438811W,Earl Derr Biggers,/authors/OL1706751A
+/works/OL1518053W,Edgar Wallace,/authors/OL161160A
+/works/OL471576W,Agatha Christie,/authors/OL27695A
+/works/OL176090W,Wilkie Collins,/authors/OL22358A
+/works/OL250352W,Ernest William Hornung,/authors/OL215919A
+/works/OL471932W,Agatha Christie,/authors/OL27695A
+/works/OL471940W,Agatha Christie,/authors/OL27695A
+/works/OL176076W,Wilkie Collins,/authors/OL22358A
+/works/OL137397W,Mary Roberts Rinehart,/authors/OL22028A
+/works/OL76837W,Dan Brown,/authors/OL39307A
+/works/OL472549W,Agatha Christie,/authors/OL27695A
+/works/OL471724W,Agatha Christie,/authors/OL27695A
+/works/OL137396W,Mary Roberts Rinehart,/authors/OL22028A
+/works/OL1797752W,Joseph Smith Fletcher,/authors/OL215843A
+/works/OL262586W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL176087W,Wilkie Collins,/authors/OL22358A
+/works/OL1172118W,Marie Belloc Lowndes,/authors/OL2576251A
+/works/OL176073W,Wilkie Collins,/authors/OL22358A
+/works/OL1868679W,John Kendrick Bangs,/authors/OL223733A
+/works/OL1546094W,Émile Gaboriau,/authors/OL164418A
+/works/OL82586W,J. K. Rowling,/authors/OL23919A
+/works/OL471509W,Agatha Christie,/authors/OL27695A
+/works/OL471500W,Agatha Christie,/authors/OL27695A
+/works/OL1517945W,Edgar Wallace,/authors/OL161160A
+/works/OL30040W,Louisa May Alcott,/authors/OL26680A
+/works/OL250350W,Ernest William Hornung,/authors/OL215919A
+/works/OL471771W,Agatha Christie,/authors/OL27695A
+/works/OL471610W,Agatha Christie,/authors/OL27695A
+/works/OL471895W,Agatha Christie,/authors/OL27695A
+/works/OL471990W,Agatha Christie,/authors/OL27695A
+/works/OL176066W,Wilkie Collins,/authors/OL22358A
+/works/OL471603W,Agatha Christie,/authors/OL27695A
+/works/OL471947W,Agatha Christie,/authors/OL27695A
+/works/OL472542W,Agatha Christie,/authors/OL27695A
+/works/OL1992198W,Truman Capote,/authors/OL239800A
+/works/OL472049W,Agatha Christie,/authors/OL27695A
+/works/OL472250W,Agatha Christie,/authors/OL27695A
+/works/OL2895540W,Sheridan Le Fanu,/authors/OL440124A
+/works/OL471905W,Agatha Christie,/authors/OL27695A
+/works/OL1797757W,Joseph Smith Fletcher,/authors/OL215843A
+/works/OL471891W,Agatha Christie,/authors/OL27695A
+/works/OL265415W,Agatha Christie,/authors/OL27695A
+/works/OL471943W,Agatha Christie,/authors/OL27695A
+/works/OL471871W,Agatha Christie,/authors/OL27695A
+/works/OL176060W,Wilkie Collins,/authors/OL22358A
+/works/OL472470W,Agatha Christie,/authors/OL27695A
+/works/OL471767W,Agatha Christie,/authors/OL27695A
+/works/OL471666W,Agatha Christie,/authors/OL27695A
+/works/OL471667W,Agatha Christie,/authors/OL27695A
+/works/OL471841W,Agatha Christie,/authors/OL27695A
+/works/OL472165W,Agatha Christie,/authors/OL27695A
+/works/OL176082W,Wilkie Collins,/authors/OL22358A
+/works/OL471776W,Agatha Christie,/authors/OL27695A
+/works/OL2965102W,Mark Haddon,/authors/OL453119A
+/works/OL472572W,Agatha Christie,/authors/OL27695A
+/works/OL532399W,A. E. W. Mason,/authors/OL37503A
+/works/OL532399W,A. E. Mason,/authors/OL2761724A
+/works/OL532399W,A. E. W. Mason,/authors/OL16022010A
+/works/OL472526W,Agatha Christie,/authors/OL27695A
+/works/OL472324W,Agatha Christie,/authors/OL27695A
+/works/OL176023W,Wilkie Collins,/authors/OL22358A
+/works/OL472458W,Agatha Christie,/authors/OL27695A
+/works/OL471637W,Agatha Christie,/authors/OL27695A
+/works/OL80946W,Josephine Tey,/authors/OL2625174A
+/works/OL471702W,Agatha Christie,/authors/OL27695A
+/works/OL472594W,Agatha Christie,/authors/OL27695A
+/works/OL471765W,Agatha Christie,/authors/OL27695A
+/works/OL176021W,Wilkie Collins,/authors/OL22358A
+/works/OL176072W,Wilkie Collins,/authors/OL22358A
+/works/OL176072W,guzman agustin,/authors/OL12381194A
+/works/OL176072W,Francisco Arellano Selma,/authors/OL12424371A
+/works/OL471832W,Agatha Christie,/authors/OL27695A
+/works/OL471670W,Agatha Christie,/authors/OL27695A
+/works/OL176074W,Wilkie Collins,/authors/OL22358A
+/works/OL176074W,George du Maurier,/authors/OL232820A
+/works/OL176074W,James Mahoney,/authors/OL1656979A
+/works/OL176074W,Charles Dickens,/authors/OL24638A
+/works/OL176074W,Richard Brydges Beechey,/authors/OL10872570A
+/works/OL176074W,John Everett Millais,/authors/OL243747A
+/works/OL176074W,J. Mahony,/authors/OL14534023A
+/works/OL472536W,Agatha Christie,/authors/OL27695A
+/works/OL176075W,Wilkie Collins,/authors/OL22358A
+/works/OL4322161W,Jean Webster,/authors/OL841402A
+/works/OL472189W,Agatha Christie,/authors/OL27695A
+/works/OL471713W,Agatha Christie,/authors/OL27695A
+/works/OL471641W,Agatha Christie,/authors/OL27695A
+/works/OL472215W,Agatha Christie,/authors/OL27695A
+/works/OL81629W,Stephen King,/authors/OL19981A
+/works/OL4072567W,Laura Lee Hope,/authors/OL761501A
+/works/OL471921W,Agatha Christie,/authors/OL27695A
+/works/OL76972W,John Grisham,/authors/OL39329A
+/works/OL471784W,Agatha Christie,/authors/OL27695A
+/works/OL471664W,Agatha Christie,/authors/OL27695A
+/works/OL471948W,Agatha Christie,/authors/OL27695A
+/works/OL472044W,Agatha Christie,/authors/OL27695A
+/works/OL471898W,Agatha Christie,/authors/OL27695A
+/works/OL24656586W,Gertrude Chandler Warner,/authors/OL23048A
+/works/OL471870W,Agatha Christie,/authors/OL27695A
+/works/OL472279W,Agatha Christie,/authors/OL27695A
+/works/OL2288670W,Sax Rohmer,/authors/OL300813A
+/works/OL471619W,Agatha Christie,/authors/OL27695A
+/works/OL80941W,Josephine Tey,/authors/OL2625174A
+/works/OL472508W,Agatha Christie,/authors/OL27695A
+/works/OL471928W,Agatha Christie,/authors/OL27695A
+/works/OL76984W,John Grisham,/authors/OL39329A
+/works/OL76965W,John Grisham,/authors/OL39329A
+/works/OL77022W,John Grisham,/authors/OL39329A
+/works/OL471738W,Agatha Christie,/authors/OL27695A
+/works/OL5784622W,Stieg Larsson,/authors/OL1414302A
+/works/OL472130W,Agatha Christie,/authors/OL27695A
+/works/OL8479867W,Patrick Rothfuss,/authors/OL2830895A
+/works/OL8479867W,Marc Simonetti,/authors/OL9118672A
+/works/OL77002W,John Grisham,/authors/OL39329A
+/works/OL471919W,Agatha Christie,/authors/OL27695A
+/works/OL2234912W,Dorothy L. Sayers,/authors/OL197515A
+/works/OL77004W,John Grisham,/authors/OL39329A
+/works/OL176077W,Wilkie Collins,/authors/OL22358A
+/works/OL176077W,"Collins, William",/authors/OL357580A
+/works/OL472043W,Agatha Christie,/authors/OL27695A
+/works/OL1682133W,Paul Auster,/authors/OL190100A
+/works/OL2234946W,Dorothy L. Sayers,/authors/OL197515A
+/works/OL98484W,Kurt Vonnegut,/authors/OL20187A
+/works/OL98484W,Christian Rummel,/authors/OL7303599A
+/works/OL472884W,Agatha Christie,/authors/OL27695A
+/works/OL2288682W,Sax Rohmer,/authors/OL300813A
+/works/OL81608W,Stephen King,/authors/OL19981A
+/works/OL167178W,James Patterson,/authors/OL22258A
+/works/OL24477958W,Lee Child,/authors/OL34328A
+/works/OL471915W,Agatha Christie,/authors/OL27695A
+/works/OL2234926W,Dorothy L. Sayers,/authors/OL197515A
+/works/OL98485W,Kurt Vonnegut,/authors/OL20187A
+/works/OL98485W,William Teason,/authors/OL15042088A
+/works/OL98485W,Richard M. Powers,/authors/OL2196372A
+/works/OL510865W,P. D. James,/authors/OL33909A
+/works/OL992605W,Manuel Vázquez Montalbán,/authors/OL92011A
+/works/OL77014W,John Grisham,/authors/OL39329A
+/works/OL81596W,Stephen King,/authors/OL19981A
+/works/OL81596W,Peter Straub,/authors/OL32650A
+/works/OL3295514W,Raymond Chandler,/authors/OL2632008A
+/works/OL3899224W,Maj Sjöwall,/authors/OL709121A
+/works/OL3899224W,Per Wahlöö,/authors/OL1460559A
+/works/OL2460908W,Ross Macdonald,/authors/OL342146A
+/works/OL2004314W,Margery Allingham,/authors/OL241416A
+/works/OL167157W,James Patterson,/authors/OL22258A
+/works/OL167157W,Andrew Gross,/authors/OL2631878A
+/works/OL532435W,A. E. W. Mason,/authors/OL37503A
+/works/OL510867W,P. D. James,/authors/OL33909A
+/works/OL77016W,John Grisham,/authors/OL39329A
+/works/OL4321141W,Donna Tartt,/authors/OL841112A
+/works/OL510869W,P. D. James,/authors/OL33909A
+/works/OL17211W,Dennis Lehane,/authors/OL23294A
+/works/OL510913W,P. D. James,/authors/OL33909A
+/works/OL510887W,P. D. James,/authors/OL33909A
+/works/OL1798843W,Ernest William Hornung,/authors/OL215919A
+/works/OL26398W,Muriel Spark,/authors/OL26160A
+/works/OL80763W,Anthony Horowitz,/authors/OL29053A
+/works/OL4092518W,Georgette Heyer,/authors/OL766555A
+/works/OL472416W,Agatha Christie,/authors/OL27695A
+/works/OL510879W,P. D. James,/authors/OL33909A
+/works/OL1881658W,Sidney Sheldon,/authors/OL225246A
+/works/OL79325W,Harlan Coben,/authors/OL39821A
+/works/OL510881W,P. D. James,/authors/OL33909A
+/works/OL84778W,Anthony Horowitz,/authors/OL29053A
+/works/OL472540W,Agatha Christie,/authors/OL27695A
+/works/OL1948587W,Enid Blyton,/authors/OL233814A
+/works/OL16820059W,Stephen King,/authors/OL19981A
+/works/OL16820059W,Stephen king,/authors/OL15292106A
+/works/OL16820059W,Ingah Mikhaʼeli,/authors/OL15535726A
+/works/OL2004298W,Margery Allingham,/authors/OL241416A
+/works/OL47915W,Leslie McFarlane,/authors/OL21218A
+/works/OL510942W,P. D. James,/authors/OL33909A
+/works/OL5204285W,Freeman Wills Crofts,/authors/OL1163700A
+/works/OL46877W,Michael Crichton,/authors/OL28257A
+/works/OL532449W,A. E. W. Mason,/authors/OL37503A
+/works/OL1914086W,Ken Follett,/authors/OL229268A
+/works/OL39160W,Leslie McFarlane,/authors/OL21218A
+/works/OL12690629W,Margery Allingham,/authors/OL241416A
+/works/OL22903W,Nelson DeMille,/authors/OL25714A
+/works/OL17210W,Dennis Lehane,/authors/OL23294A
+/works/OL158674W,Henning Mankell,/authors/OL45364A
+/works/OL2288678W,Sax Rohmer,/authors/OL300813A
+/works/OL3899216W,Maj Sjöwall,/authors/OL709121A
+/works/OL3899216W,Per Wahlöö,/authors/OL1460559A
+/works/OL79329W,Harlan Coben,/authors/OL39821A
+/works/OL28319W,Ira Levin,/authors/OL26435A
+/works/OL4092687W,Georgette Heyer,/authors/OL766555A
+/works/OL4092679W,Georgette Heyer,/authors/OL766555A
+/works/OL39275W,Leslie McFarlane,/authors/OL21218A
+/works/OL39394W,Leslie McFarlane,/authors/OL21218A
+/works/OL59482W,Patricia Highsmith,/authors/OL28577A
+/works/OL460795W,Ngaio Marsh,/authors/OL26952A
+/works/OL510896W,P. D. James,/authors/OL33909A
+/works/OL1797196W,Grant Allen,/authors/OL215831A
+/works/OL460814W,Ngaio Marsh,/authors/OL26952A
+/works/OL510905W,P. D. James,/authors/OL33909A
+/works/OL38989W,Leslie McFarlane,/authors/OL21218A
+/works/OL15178392W,Camilla Läckberg,/authors/OL3202837A
+/works/OL167162W,James Patterson,/authors/OL22258A
+/works/OL167162W,Andrew Gross,/authors/OL2631878A
+/works/OL463350W,Dick Francis,/authors/OL27064A
+/works/OL4516527W,Pierre Souvestre,/authors/OL906030A
+/works/OL4516527W,Marcel Allain,/authors/OL2415993A
+/works/OL115528W,Walter Mosley,/authors/OL3154806A
+/works/OL138052W,Lewis Carroll,/authors/OL22098A
+/works/OL450063W,Mary Shelley,/authors/OL25342A
+/works/OL18417W,L. Frank Baum,/authors/OL23431A
+/works/OL52267W,H. G. Wells,/authors/OL13066A
+/works/OL262460W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL1168083W,George Orwell,/authors/OL15318546A
+/works/OL64365W,Aldous Huxley,/authors/OL19767A
+/works/OL85891W,Bram Stoker,/authors/OL31727A
+/works/OL74502W,Jack London,/authors/OL44633A
+/works/OL118388W,Edwin Abbott Abbott,/authors/OL20585A
+/works/OL52266W,H. G. Wells,/authors/OL13066A
+/works/OL15448W,George MacDonald,/authors/OL23082A
+/works/OL52114W,H. G. Wells,/authors/OL13066A
+/works/OL1418187W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL76473W,Gilbert Keith Chesterton,/authors/OL18524A
+/works/OL450124W,Mary Shelley,/authors/OL25342A
+/works/OL1100007W,Jules Verne,/authors/OL113611A
+/works/OL1418137W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL1099280W,Jules Verne,/authors/OL113611A
+/works/OL24156W,Robert Louis Stevenson,/authors/OL25963A
+/works/OL1112413W,"Margaret Cavendish, Duchess of Newcastle",/authors/OL114329A
+/works/OL47721W,William Morris,/authors/OL28409A
+/works/OL262596W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL1417942W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL1418244W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL88800W,E. M. Forster,/authors/OL6898863A
+/works/OL381550W,H. G. Wells,/authors/OL13066A
+/works/OL5960415W,Edwin Lester Linden Arnold,/authors/OL1479003A
+/works/OL1176822W,Richard Jefferies,/authors/OL118929A
+/works/OL103123W,Ray Bradbury,/authors/OL24137A
+/works/OL61825W,"Edward Bulwer Lytton, Baron Lytton",/authors/OL18394A
+/works/OL47752W,William Morris,/authors/OL28409A
+/works/OL88599W,John Ruskin,/authors/OL20108A
+/works/OL4104767W,A. Merritt,/authors/OL769457A
+/works/OL1417907W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL52252W,H. G. Wells,/authors/OL13066A
+/works/OL10215W,Евгений Иванович Замятин,/authors/OL30241A
+/works/OL1099479W,Jules Verne,/authors/OL113611A
+/works/OL1418128W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL1418128W,Craig Trahan,/authors/OL8402024A
+/works/OL1418128W,Eric King,/authors/OL348830A
+/works/OL1418128W,J. Allen St. John,/authors/OL3083047A
+/works/OL1099513W,Jules Verne,/authors/OL113611A
+/works/OL52151W,H. G. Wells,/authors/OL13066A
+/works/OL52195W,H. G. Wells,/authors/OL13066A
+/works/OL1417916W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL17518W,H. Rider Haggard,/authors/OL23326A
+/works/OL17518W,H. Haggar,/authors/OL14701285A
+/works/OL675783W,Margaret Atwood,/authors/OL52922A
+/works/OL51145W,Sinclair Lewis,/authors/OL19493A
+/works/OL893414W,Frank Herbert,/authors/OL79034A
+/works/OL575625W,Karel Čapek,/authors/OL1155711A
+/works/OL575625W,Josef Čapek,/authors/OL126332A
+/works/OL261794W,Anthony Burgess,/authors/OL142238A
+/works/OL5735363W,Suzanne Collins,/authors/OL1394359A
+/works/OL98459W,Kurt Vonnegut,/authors/OL20187A
+/works/OL1418176W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL103134W,Ray Bradbury,/authors/OL24137A
+/works/OL257943W,George R. R. Martin,/authors/OL234664A
+/works/OL1418222W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL2163649W,Douglas Adams,/authors/OL272947A
+/works/OL8126453W,Philip Francis Nowlan,/authors/OL2705492A
+/works/OL45793W,Roald Dahl,/authors/OL34184A
+/works/OL2779754W,Nevil Shute,/authors/OL410117A
+/works/OL5735360W,Suzanne Collins,/authors/OL1394359A
+/works/OL17365W,Arthur C. Clarke,/authors/OL2623461A
+/works/OL1418033W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL52260W,H. G. Wells,/authors/OL13066A
+/works/OL1099380W,Jules Verne,/authors/OL113611A
+/works/OL96167W,James De Mille,/authors/OL2856431A
+/works/OL1418224W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL579085W,H. Beam Piper,/authors/OL42322A
+/works/OL1417975W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL41495W,Madeleine L'Engle,/authors/OL28188A
+/works/OL1846076W,Lois Lowry,/authors/OL221009A
+/works/OL112797W,Charles Waddell Chesnutt,/authors/OL20519A
+/works/OL49488W,Orson Scott Card,/authors/OL25161A
+/works/OL4104766W,A. Merritt,/authors/OL769457A
+/works/OL4104766W,Amelia Pérez de Villar Herranz,/authors/OL9949450A
+/works/OL50103W,Robert Hugh Benson,/authors/OL31012A
+/works/OL50103W,Simon Vance,/authors/OL2865628A
+/works/OL52256W,H. G. Wells,/authors/OL13066A
+/works/OL893461W,Frank Herbert,/authors/OL79034A
+/works/OL46125W,Isaac Asimov,/authors/OL34221A
+/works/OL46241W,Isaac Asimov,/authors/OL34221A
+/works/OL14908941W,Suzanne Collins,/authors/OL1394359A
+/works/OL47745W,William Morris,/authors/OL28409A
+/works/OL76835W,Dan Brown,/authors/OL39307A
+/works/OL81628W,Stephen King,/authors/OL19981A
+/works/OL46881W,Michael Crichton,/authors/OL28257A
+/works/OL2163655W,Douglas Adams,/authors/OL272947A
+/works/OL59800W,Ursula K. Le Guin,/authors/OL31353A
+/works/OL473283W,Andre Norton,/authors/OL27951A
+/works/OL473477W,Andre Norton,/authors/OL27951A
+/works/OL5819895W,Christopher Paolini,/authors/OL1425963A
+/works/OL81630W,Stephen King,/authors/OL19981A
+/works/OL2172356W,Philip K. Dick,/authors/OL274606A
+/works/OL675698W,Margaret Atwood,/authors/OL52922A
+/works/OL473476W,Andre Norton,/authors/OL27951A
+/works/OL15719630W,Veronica Roth,/authors/OL6895646A
+/works/OL28996W,Philip Pullman,/authors/OL26545A
+/works/OL857541W,Mario Vargas Llosa,/authors/OL74490A
+/works/OL579075W,H. Beam Piper,/authors/OL42322A
+/works/OL579075W,H. Bean Piper,/authors/OL15355902A
+/works/OL98454W,Kurt Vonnegut,/authors/OL20187A
+/works/OL98454W,Martí Sales Sariola,/authors/OL8741603A
+/works/OL81618W,Stephen King,/authors/OL19981A
+/works/OL59798W,Ursula K. Le Guin,/authors/OL31353A
+/works/OL109524W,Stanisław Lem,/authors/OL29655A
+/works/OL14871228W,Dav Pilkey,/authors/OL24815A
+/works/OL1099915W,Jules Verne,/authors/OL113611A
+/works/OL2172403W,Philip K. Dick,/authors/OL274606A
+/works/OL731644W,Ayn Rand,/authors/OL59188A
+/works/OL46224W,Isaac Asimov,/authors/OL34221A
+/works/OL103128W,Ray Bradbury,/authors/OL24137A
+/works/OL46309W,Isaac Asimov,/authors/OL34221A
+/works/OL17415W,Arthur C. Clarke,/authors/OL2623461A
+/works/OL59688W,Robert A. Heinlein,/authors/OL28641A
+/works/OL81623W,Stephen King,/authors/OL19981A
+/works/OL515754W,Daniel Keyes,/authors/OL35895A
+/works/OL473314W,Andre Norton,/authors/OL27951A
+/works/OL96214W,Hollis Godfrey,/authors/OL1181922A
+/works/OL46876W,Michael Crichton,/authors/OL28257A
+/works/OL73387W,Anne McCaffrey,/authors/OL19880A
+/works/OL52211W,H. G. Wells,/authors/OL13066A
+/works/OL3290739W,Olaf Stapledon,/authors/OL538087A
+/works/OL893516W,Frank Herbert,/authors/OL79034A
+/works/OL257939W,George R. R. Martin,/authors/OL234664A
+/works/OL575639W,Karel Čapek,/authors/OL1155711A
+/works/OL2163719W,Douglas Adams,/authors/OL272947A
+/works/OL59863W,Ursula K. Le Guin,/authors/OL31353A
+/works/OL17091839W,Andy Weir,/authors/OL7234434A
+/works/OL3290731W,Olaf Stapledon,/authors/OL538087A
+/works/OL679360W,Neil Gaiman,/authors/OL53305A
+/works/OL2626638W,Walter M. Miller Jr.,/authors/OL382686A
+/works/OL2626638W,Волтер Майкл Міллер-молодший,/authors/OL10818155A
+/works/OL74485W,Jack London,/authors/OL44633A
+/works/OL473474W,Andre Norton,/authors/OL27951A
+/works/OL7924103W,Robert Jordan,/authors/OL233594A
+/works/OL46917W,Michael Crichton,/authors/OL28257A
+/works/OL81601W,Stephen King,/authors/OL19981A
+/works/OL98484W,Kurt Vonnegut,/authors/OL20187A
+/works/OL98484W,Christian Rummel,/authors/OL7303599A
+/works/OL46909W,Michael Crichton,/authors/OL28257A
+/works/OL2981506W,Edward Bellamy,/authors/OL456362A
+/works/OL257948W,George R. R. Martin,/authors/OL234664A
+/works/OL2172454W,Philip K. Dick,/authors/OL274606A
+/works/OL2685469W,Edward E. Smith,/authors/OL193022A
+/works/OL46883W,Michael Crichton,/authors/OL28257A
+/works/OL71166W,C. S. Lewis,/authors/OL31574A
+/works/OL473453W,Andre Norton,/authors/OL27951A
+/works/OL27258W,William Gibson,/authors/OL26283A
+/works/OL2163623W,Douglas Adams,/authors/OL272947A
+/works/OL46884W,Michael Crichton,/authors/OL28257A
+/works/OL16325201W,Veronica Roth,/authors/OL6895646A
+/works/OL5725961W,Eoin Colfer,/authors/OL1392395A
+/works/OL1911336W,John Wyndham,/authors/OL228968A
+/works/OL98485W,Kurt Vonnegut,/authors/OL20187A
+/works/OL98485W,William Teason,/authors/OL15042088A
+/works/OL98485W,Richard M. Powers,/authors/OL2196372A
+/works/OL46401W,Isaac Asimov,/authors/OL34221A
+/works/OL23784W,Marion Zimmer Bradley,/authors/OL25926A
+/works/OL23767W,Marion Zimmer Bradley,/authors/OL25926A
+/works/OL46108W,Isaac Asimov,/authors/OL34221A
+/works/OL473471W,Andre Norton,/authors/OL27951A
+/works/OL59038W,Kazuo Ishiguro,/authors/OL28493A
+/works/OL1319418W,Pierre Boulle,/authors/OL134327A
+/works/OL59740W,Robert A. Heinlein,/authors/OL28641A
+/works/OL453658W,Terry Pratchett,/authors/OL25712A
+/works/OL1099321W,Jules Verne,/authors/OL113611A
+/works/OL103194W,Ray Bradbury,/authors/OL24137A
+/works/OL98487W,Kurt Vonnegut,/authors/OL20187A
+/works/OL98487W,Victor Bevine,/authors/OL7991882A
+/works/OL98487W,Avirama Golan,/authors/OL4181450A
+/works/OL46302W,Isaac Asimov,/authors/OL34221A
+/works/OL98488W,Kurt Vonnegut,/authors/OL20187A
+/works/OL98488W,María Medem,/authors/OL9126798A
+/works/OL98488W,Irma Triginé,/authors/OL12682663A
+/works/OL98488W,Daniel Martí i Colom,/authors/OL12704301A
+/works/OL17417W,Arthur C. Clarke,/authors/OL2623461A
+/works/OL16808471W,Veronica Roth,/authors/OL6895646A
+/works/OL579073W,H. Beam Piper,/authors/OL42322A
+/works/OL465952W,Brian Jacques,/authors/OL27229A
+/works/OL3292446W,Edward E. Smith,/authors/OL193022A
+/works/OL4998710W,Garrett Putman Serviss,/authors/OL1082324A
+/works/OL8119760W,Dav Pilkey,/authors/OL24815A
+/works/OL73382W,Anne McCaffrey,/authors/OL19880A
+/works/OL6414317W,M. P. Shiel,/authors/OL1693654A
+/works/OL6414317W,J. J. Cameron,/authors/OL10888029A
+/works/OL6414317W,Brian Stableford,/authors/OL10345300A
+/works/OL2794726W,Stephen King,/authors/OL19981A
+/works/OL453670W,Terry Pratchett,/authors/OL25712A
+/works/OL4998696W,Garrett Putman Serviss,/authors/OL1082324A
+/works/OL101943W,Fritz Leiber,/authors/OL29390A
+/works/OL52253W,H. G. Wells,/authors/OL13066A
+/works/OL46390W,Isaac Asimov,/authors/OL34221A
+/works/OL46398W,Isaac Asimov,/authors/OL34221A
+/works/OL8119758W,Dav Pilkey,/authors/OL24815A
+/works/OL5734712W,Cory Doctorow,/authors/OL1394244A
+/works/OL453697W,Terry Pratchett,/authors/OL25712A
+/works/OL453697W,Ray Friesen,/authors/OL3027191A
+/works/OL270887W,Lloyd Alexander,/authors/OL236182A
+/works/OL2163638W,Douglas Adams,/authors/OL272947A
+/works/OL52953W,Lee Child,/authors/OL34328A
+/works/OL579067W,H. Beam Piper,/authors/OL42322A
+/works/OL1955906W,George R. R. Martin,/authors/OL234664A
+/works/OL46914W,Michael Crichton,/authors/OL28257A
+/works/OL510405W,Larry Niven,/authors/OL33881A
+/works/OL1914074W,Ken Follett,/authors/OL229268A
+/works/OL1099630W,Jules Verne,/authors/OL113611A
+/works/OL2950903W,Carl Sagan,/authors/OL450295A
+/works/OL46873W,Michael Crichton,/authors/OL28257A
+/works/OL59733W,Robert A. Heinlein,/authors/OL28641A
+/works/OL4088358W,Clifford D. Simak,/authors/OL765755A
+/works/OL5725964W,Eoin Colfer,/authors/OL1392395A
+/works/OL262542W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL2779807W,Nevil Shute,/authors/OL410117A
+/works/OL453885W,Terry Pratchett,/authors/OL25712A
+/works/OL2685476W,Edward E. Smith,/authors/OL193022A
+/works/OL46395W,Isaac Asimov,/authors/OL34221A
+/works/OL675722W,Margaret Atwood,/authors/OL52922A
+/works/OL138052W,Lewis Carroll,/authors/OL22098A
+/works/OL18417W,L. Frank Baum,/authors/OL23431A
+/works/OL24034W,Robert Louis Stevenson,/authors/OL25963A
+/works/OL20600W,Jonathan Swift,/authors/OL24522A
+/works/OL259010W,William Shakespeare,/authors/OL9388A
+/works/OL1089297W,Niccolò Machiavelli,/authors/OL23135A
+/works/OL151406W,Lewis Carroll,/authors/OL22098A
+/works/OL28570037W,Kenneth Grahame,/authors/OL23761A
+/works/OL99499W,Edith Nesbit,/authors/OL18053A
+/works/OL1527356W,Carlo Collodi,/authors/OL162098A
+/works/OL1527356W,Enrico Mazzanti,/authors/OL10030511A
+/works/OL1527356W,Gioia Fiammenghi,/authors/OL2660065A
+/works/OL1527356W,Charles Copeland,/authors/OL6014133A
+/works/OL1527356W,Patti Mortensen,/authors/OL7554509A
+/works/OL1527356W,Margo Lundell,/authors/OL406175A
+/works/OL1527356W,Stephanie Laslett,/authors/OL365010A
+/works/OL1527356W,Sidney G. Firman,/authors/OL8180929A
+/works/OL1527356W,Carlo Chiostri,/authors/OL9656602A
+/works/OL1527356W,C. Collodi,/authors/OL9165432A
+/works/OL1527356W,Maria Czedik-Eysenberg,/authors/OL3142407A
+/works/OL1527356W,Leslie H. Morrill,/authors/OL6969249A
+/works/OL1527356W,W. S. Craig,/authors/OL5554560A
+/works/OL1527356W,GraphicBooks,/authors/OL9143572A
+/works/OL1527356W,Katie Dicker,/authors/OL3288225A
+/works/OL1527356W,Stephanie Dragone,/authors/OL10065001A
+/works/OL1527356W,David Cutts,/authors/OL201197A
+/works/OL1527356W,Oscar Weigle,/authors/OL1146870A
+/works/OL1527356W,Walter S. Cramp,/authors/OL10083978A
+/works/OL1527356W,Mary Alice Murray,/authors/OL10083979A
+/works/OL1527356W,C. Mazzanti,/authors/OL10083980A
+/works/OL1527356W,Louise R. Bull,/authors/OL10094900A
+/works/OL1527356W,Maria L. Kirk,/authors/OL8335368A
+/works/OL1527356W,Charles Folkard,/authors/OL10096744A
+/works/OL1527356W,Chiesa Della,/authors/OL10201758A
+/works/OL1527356W,Jacopo Gorini,/authors/OL8349057A
+/works/OL1527356W,Carol Chiesa,/authors/OL14287772A
+/works/OL1527356W,Alice Carsey,/authors/OL6061328A
+/works/OL1527356W,Tranzlaty,/authors/OL14722600A
+/works/OL1527356W,Ancient Ink Press,/authors/OL16570664A
+/works/OL1527356W,W. T. Robinson,/authors/OL3084108A
+/works/OL1527356W,Carol Della Chiesa,/authors/OL2307162A
+/works/OL1527356W,Shelia Lane,/authors/OL3811400A
+/works/OL1527356W,Marion Kemp,/authors/OL2764772A
+/works/OL1527356W,L. Frank Baum,/authors/OL23431A
+/works/OL1527356W,Roger Grass,/authors/OL9656601A
+/works/OL1527356W,F. Chiappelli,/authors/OL10038246A
+/works/OL1527356W,G. Vagnelli,/authors/OL10038247A
+/works/OL1527356W,Mary Murray,/authors/OL2693669A
+/works/OL1527356W,Soren Filipski,/authors/OL10273360A
+/works/OL1527356W,Carol Della Chiesa,/authors/OL8069600A
+/works/OL1527356W,J. M. Barrie,/authors/OL26997A
+/works/OL1527356W,James Palmer,/authors/OL6017482A
+/works/OL1527356W,Frank La Marra,/authors/OL11265024A
+/works/OL1527356W,Alice Carsby,/authors/OL14651177A
+/works/OL1527356W,Emilio Goggio,/authors/OL15712092A
+/works/OL1527356W,Attilio Mussino,/authors/OL9106455A
+/works/OL1527356W,Lewis Carroll,/authors/OL22098A
+/works/OL1527356W,Nora Rutanen,/authors/OL16681572A
+/works/OL1527356W,Kirjalito (yhtiö),/authors/OL16655331A
+/works/OL1527356W,Marjatta Kurenniemi,/authors/OL16674286A
+/works/OL1527356W,Tammi (yhtiö),/authors/OL16652499A
+/works/OL1527356W,Rafael Calleja,/authors/OL6629814A
+/works/OL1527356W,E. T. Griffiths,/authors/OL15337672A
+/works/OL1527356W,Ivor Owen,/authors/OL1887584A
+/works/OL1527356W,徐亞倩,/authors/OL15647585A
+/works/OL1527356W,Antonio José Restrepo,/authors/OL5882535A
+/works/OL1527356W,Maija Halonen,/authors/OL16683335A
+/works/OL1527356W,Maij Halonen,/authors/OL16683336A
+/works/OL1527356W,"Karisto, kustannusosakeyhtiö",/authors/OL16651998A
+/works/OL1527356W,Pdraig Ó Buachalla,/authors/OL3810705A
+/works/OL1527356W,Franco STAINO,/authors/OL12909662A
+/works/OL1527356W,Emily Gray,/authors/OL7172858A
+/works/OL1527356W,Stella Gurney,/authors/OL1435769A
+/works/OL1527356W,Collodi,/authors/OL10347298A
+/works/OL1527356W,et al Bob Blaisdell,/authors/OL11584092A
+/works/OL1527356W,Collodi Charles,/authors/OL12238484A
+/works/OL1527356W,Translated from the Romanian By Andreea Gheorghitoiu; Illustreted By Val Munteanu,/authors/OL12515401A
+/works/OL1527356W,Charles Collodi,/authors/OL11515417A
+/works/OL1527356W,C. Collidi,/authors/OL12989015A
+/works/OL1527356W,C. COLLODI,/authors/OL15252083A
+/works/OL1527356W,c. collodi and fritz kredel,/authors/OL15252085A
+/works/OL1527356W,J. J. Gardner,/authors/OL439434A
+/works/OL1527356W,Neil Morris,/authors/OL31573A
+/works/OL1527356W,Fabiana Attanasio,/authors/OL7956990A
+/works/OL1527356W,Gabriella Ballarin,/authors/OL9009454A
+/works/OL1527356W,Giulio Peranzoni,/authors/OL10817695A
+/works/OL1527356W,Howard Pyle C. Collodi ,/authors/OL11573163A
+/works/OL1527356W,G. Ballarin,/authors/OL12276154A
+/works/OL1527356W,PublikumArt,/authors/OL7974911A
+/works/OL1527356W,W. T. ROBINSON,/authors/OL9649410A
+/works/OL1527356W,ALASTAIR GRAHAM,/authors/OL9649411A
+/works/OL1527356W,KATHRYN KNIGHT,/authors/OL9649412A
+/works/OL1527356W,CAROL DELLA CHIESA,/authors/OL9649413A
+/works/OL1527356W,Stuart Ackerman,/authors/OL10720444A
+/works/OL1527356W,Mabel Powers,/authors/OL2410100A
+/works/OL1527356W,Giorgio Agamben,/authors/OL7466200A
+/works/OL1527356W,Adam Kotsko,/authors/OL7487847A
+/works/OL1527356W,Piera M. Weiss,/authors/OL11081284A
+/works/OL1527356W,Anne de la Vergne Weiss,/authors/OL3716154A
+/works/OL1527356W,Walt Disney Productions,/authors/OL161317A
+/works/OL1527356W,Walt Disney Productions Staff,/authors/OL7517119A
+/works/OL1527356W,Campbell (adapted by) Collodi; Grant,/authors/OL13488835A
+/works/OL1527356W,Rongrong Ren,/authors/OL7545919A
+/works/OL1527356W,Rafael Diaz Santander,/authors/OL4235781A
+/works/OL1527356W,Giada Francia,/authors/OL3224778A
+/works/OL1527356W,Pep Montserrat,/authors/OL1432828A
+/works/OL1527356W,Celia Filipetto,/authors/OL4220838A
+/works/OL1527356W,Carmen Guerra,/authors/OL4223971A
+/works/OL1527356W,Miquel Izquierdo Ramón,/authors/OL9948838A
+/works/OL1527356W,José Sánchez López,/authors/OL7979685A
+/works/OL1527356W,Books,/authors/OL3351705A
+/works/OL1527356W,Miguel Jimenez Hernandez,/authors/OL4234184A
+/works/OL1527356W,Laura Devetach,/authors/OL476960A
+/works/OL1527356W,Gustavo Roldan,/authors/OL3209251A
+/works/OL1527356W,Mireya Fonseca Leal,/authors/OL4170646A
+/works/OL1527356W,Felipe Garrido,/authors/OL70958A
+/works/OL1527356W,Germán Berdiales,/authors/OL5455357A
+/works/OL1527356W,ʻAṭarah Ofeḳ,/authors/OL6752097A
+/works/OL1527356W,Binah Ofeḳ,/authors/OL6406799A
+/works/OL15449W,George MacDonald,/authors/OL23082A
+/works/OL262460W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL1168083W,George Orwell,/authors/OL15318546A
+/works/OL18396W,L. Frank Baum,/authors/OL23431A
+/works/OL18415W,L. Frank Baum,/authors/OL23431A
+/works/OL10263W,Antoine de Saint-Exupéry,/authors/OL31901A
+/works/OL151411W,Lewis Carroll,/authors/OL22098A
+/works/OL18409W,L. Frank Baum,/authors/OL23431A
+/works/OL18412W,L. Frank Baum,/authors/OL23431A
+/works/OL18411W,L. Frank Baum,/authors/OL23431A
+/works/OL407476W,Edith Nesbit,/authors/OL18053A
+/works/OL262358W,L. Frank Baum,/authors/OL23431A
+/works/OL262390W,L. Frank Baum,/authors/OL23431A
+/works/OL262384W,L. Frank Baum,/authors/OL23431A
+/works/OL262341W,L. Frank Baum,/authors/OL23431A
+/works/OL262385W,L. Frank Baum,/authors/OL23431A
+/works/OL262352W,L. Frank Baum,/authors/OL23431A
+/works/OL18405W,L. Frank Baum,/authors/OL23431A
+/works/OL262380W,L. Frank Baum,/authors/OL23431A
+/works/OL18414W,L. Frank Baum,/authors/OL23431A
+/works/OL262376W,L. Frank Baum,/authors/OL23431A
+/works/OL27482W,J.R.R. Tolkien,/authors/OL26320A
+/works/OL99541W,Edith Nesbit,/authors/OL18053A
+/works/OL15450W,George MacDonald,/authors/OL23082A
+/works/OL262381W,L. Frank Baum,/authors/OL23431A
+/works/OL1418187W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL262391W,L. Frank Baum,/authors/OL23431A
+/works/OL99535W,Edith Nesbit,/authors/OL18053A
+/works/OL462007W,J. M. Barrie,/authors/OL26997A
+/works/OL99539W,Edith Nesbit,/authors/OL18053A
+/works/OL1100007W,Jules Verne,/authors/OL113611A
+/works/OL82563W,J. K. Rowling,/authors/OL23919A
+/works/OL1112413W,"Margaret Cavendish, Duchess of Newcastle",/authors/OL114329A
+/works/OL47721W,William Morris,/authors/OL28409A
+/works/OL2239396W,Joris-Karl Huysmans,/authors/OL2658897A
+/works/OL39108W,Joseph Conrad,/authors/OL19441A
+/works/OL20165W,Rudyard Kipling,/authors/OL24461A
+/works/OL27513W,J.R.R. Tolkien,/authors/OL26320A
+/works/OL82537W,J. K. Rowling,/authors/OL23919A
+/works/OL27479W,J.R.R. Tolkien,/authors/OL26320A
+/works/OL262388W,L. Frank Baum,/authors/OL23431A
+/works/OL27455W,J.R.R. Tolkien,/authors/OL26320A
+/works/OL1176822W,Richard Jefferies,/authors/OL118929A
+/works/OL82536W,J. K. Rowling,/authors/OL23919A
+/works/OL1156218W,Ruth Plumly Thompson,/authors/OL1130282A
+/works/OL6585796W,James Branch Cabell,/authors/OL1766758A
+/works/OL47752W,William Morris,/authors/OL28409A
+/works/OL82548W,J. K. Rowling,/authors/OL23919A
+/works/OL45790W,Roald Dahl,/authors/OL34184A
+/works/OL82560W,J. K. Rowling,/authors/OL23919A
+/works/OL676009W,Михаил Булгаков,/authors/OL52940A
+/works/OL151430W,Lewis Carroll,/authors/OL22098A
+/works/OL4104767W,A. Merritt,/authors/OL769457A
+/works/OL69602W,Kenneth Grahame,/authors/OL23761A
+/works/OL69602W,Jim Weiss,/authors/OL3028457A
+/works/OL69602W,Ernest H. Shepard,/authors/OL464132A
+/works/OL69602W,Michael Hague,/authors/OL231877A
+/works/OL1449046W,Hugh Lofting,/authors/OL152307A
+/works/OL47750W,William Morris,/authors/OL28409A
+/works/OL47750W,William Morris,/authors/OL4876635A
+/works/OL1130038W,Charles Kingsley,/authors/OL2622296A
+/works/OL483391W,E. B. White,/authors/OL30250A
+/works/OL274505W,Gabriel García Márquez,/authors/OL27363A
+/works/OL2288676W,Sax Rohmer,/authors/OL300813A
+/works/OL71058W,C. S. Lewis,/authors/OL31574A
+/works/OL83881W,Lord Dunsany,/authors/OL39937A
+/works/OL82565W,J. K. Rowling,/authors/OL23919A
+/works/OL461993W,J. M. Barrie,/authors/OL26997A
+/works/OL45809W,Roald Dahl,/authors/OL34184A
+/works/OL99513W,Edith Nesbit,/authors/OL18053A
+/works/OL71042W,C. S. Lewis,/authors/OL31574A
+/works/OL462123W,J. M. Barrie,/authors/OL26997A
+/works/OL262383W,L. Frank Baum,/authors/OL23431A
+/works/OL17506W,H. Rider Haggard,/authors/OL23326A
+/works/OL71037W,C. S. Lewis,/authors/OL31574A
+/works/OL1449063W,Hugh Lofting,/authors/OL152307A
+/works/OL27495W,J.R.R. Tolkien,/authors/OL26320A
+/works/OL27495W,Christopher Tolkien,/authors/OL2623360A
+/works/OL47670W,William Morris,/authors/OL28409A
+/works/OL1154817W,James Stephens,/authors/OL117166A
+/works/OL45885W,Roald Dahl,/authors/OL34184A
+/works/OL28988W,Philip Pullman,/authors/OL26545A
+/works/OL71069W,C. S. Lewis,/authors/OL31574A
+/works/OL82586W,J. K. Rowling,/authors/OL23919A
+/works/OL71078W,C. S. Lewis,/authors/OL31574A
+/works/OL257943W,George R. R. Martin,/authors/OL234664A
+/works/OL2455093W,James Hilton,/authors/OL340903A
+/works/OL18394W,L. Frank Baum,/authors/OL23431A
+/works/OL5735360W,Suzanne Collins,/authors/OL1394359A
+/works/OL96167W,James De Mille,/authors/OL2856431A
+/works/OL262141W,Pamela L. Travers,/authors/OL200403A
+/works/OL2096536W,Richard Adams,/authors/OL800926A
+/works/OL2271626W,Michael Ende,/authors/OL296646A
+/works/OL62073W,Richard Bach,/authors/OL23561A
+/works/OL492658W,Rick Riordan,/authors/OL30765A
+/works/OL71124W,C. S. Lewis,/authors/OL31574A
+/works/OL28993W,Philip Pullman,/authors/OL26545A
+/works/OL112797W,Charles Waddell Chesnutt,/authors/OL20519A
+/works/OL27079W,Katherine Paterson,/authors/OL26242A
+/works/OL71132W,C. S. Lewis,/authors/OL31574A
+/works/OL81628W,Stephen King,/authors/OL19981A
+/works/OL679358W,Neil Gaiman,/authors/OL53305A
+/works/OL453657W,Terry Pratchett,/authors/OL25712A
+/works/OL2688555W,Ruth S. Gannett,/authors/OL2686841A
+/works/OL5725956W,Eoin Colfer,/authors/OL1392395A
+/works/OL59800W,Ursula K. Le Guin,/authors/OL31353A
+/works/OL6585787W,James Branch Cabell,/authors/OL1766758A
+/works/OL5819895W,Christopher Paolini,/authors/OL1425963A
+/works/OL5720027W,Stephenie Meyer,/authors/OL1391085A
+/works/OL52201W,H. G. Wells,/authors/OL13066A
+/works/OL463611W,John Updike,/authors/OL27078A
+/works/OL28996W,Philip Pullman,/authors/OL26545A
+/works/OL59798W,Ursula K. Le Guin,/authors/OL31353A
+/works/OL15227626W,Gebrüder Grimm [Brothers Grimm],/authors/OL2658408A
+/works/OL7989179W,Richard Francis Burton,/authors/OL16934A
+/works/OL7989179W,Ernest Henry Griset,/authors/OL1451645A
+/works/OL7989179W,Isabel Lady Burton,/authors/OL106605A
+/works/OL1898309W,Dr. Seuss,/authors/OL2622837A
+/works/OL1898309W,Simon Mugford,/authors/OL384898A
+/works/OL492646W,Rick Riordan,/authors/OL30765A
+/works/OL85731W,Ian Fleming,/authors/OL29227A
+/works/OL54158W,Mark Twain,/authors/OL18319A
+/works/OL262360W,L. Frank Baum,/authors/OL23431A
+/works/OL1388028W,T. H. White,/authors/OL142404A
+/works/OL1089002W,Andrew Lang,/authors/OL3152608A
+/works/OL15049906W,Hans Christian Andersen,/authors/OL25931A
+/works/OL15049906W,Elsa Beskow,/authors/OL160959A
+/works/OL15049906W,Michael Foreman,/authors/OL462466A
+/works/OL15049906W,Michael Morpurgo,/authors/OL3477047A
+/works/OL15049906W,Kimberley Reynolds,/authors/OL615934A
+/works/OL15049906W,Catherine Babok,/authors/OL8515347A
+/works/OL15049906W,Susannah Mary Paull,/authors/OL8516079A
+/works/OL73387W,Anne McCaffrey,/authors/OL19880A
+/works/OL2700648W,Algernon Blackwood,/authors/OL394726A
+/works/OL1154815W,James Stephens,/authors/OL117166A
+/works/OL257939W,George R. R. Martin,/authors/OL234664A
+/works/OL8479867W,Patrick Rothfuss,/authors/OL2830895A
+/works/OL8479867W,Marc Simonetti,/authors/OL9118672A
+/works/OL151381W,Lewis Carroll,/authors/OL22098A
+/works/OL240336W,Joseph Jacobs,/authors/OL2532352A
+/works/OL240336W,John D Batten,/authors/OL7923753A
+/works/OL240336W,Gloria Cardew,/authors/OL7923754A
+/works/OL240336W,Joseph JACOBS,/authors/OL9617632A
+/works/OL240336W,John Dickson Batten,/authors/OL9213640A
+/works/OL453936W,Terry Pratchett,/authors/OL25712A
+/works/OL453936W,Neil Gaiman,/authors/OL53305A
+/works/OL5819886W,Christopher Paolini,/authors/OL1425963A
+/works/OL81615W,Stephen King,/authors/OL19981A
+/works/OL679360W,Neil Gaiman,/authors/OL53305A
+/works/OL1449027W,Hugh Lofting,/authors/OL152307A
+/works/OL81625W,Stephen King,/authors/OL19981A
+/works/OL7924103W,Robert Jordan,/authors/OL233594A
+/works/OL941669W,Cornelia Funke,/authors/OL83365A
+/works/OL492640W,Rick Riordan,/authors/OL30765A
+/works/OL257948W,George R. R. Martin,/authors/OL234664A
+/works/OL644990W,Selma Lagerlöf,/authors/OL49700A
+/works/OL8199785W,Lord Dunsany,/authors/OL39937A
+/works/OL59801W,Ursula K. Le Guin,/authors/OL31353A
+/works/OL1449087W,Hugh Lofting,/authors/OL152307A
+/works/OL1449084W,Hugh Lofting,/authors/OL152307A
+/works/OL1418089W,Edgar Rice Burroughs,/authors/OL146605A
+/works/OL81599W,Stephen King,/authors/OL19981A
+/works/OL81599W,Peter Straub,/authors/OL32650A
+/works/OL81608W,Stephen King,/authors/OL19981A
+/works/OL15270622W,Rick Riordan,/authors/OL30765A
+/works/OL492647W,Rick Riordan,/authors/OL30765A
+/works/OL23867W,Charles Perrault,/authors/OL25930A
+/works/OL2700650W,Algernon Blackwood,/authors/OL394726A
+/works/OL1636262W,Norton Juster,/authors/OL182115A
+/works/OL2163623W,Douglas Adams,/authors/OL272947A
+/works/OL81602W,Stephen King,/authors/OL19981A
+/works/OL59855W,Ursula K. Le Guin,/authors/OL31353A
+/works/OL81584W,Stephen King,/authors/OL19981A
+/works/OL5725961W,Eoin Colfer,/authors/OL1392395A
+/works/OL483350W,E. B. White,/authors/OL30250A
+/works/OL15833328W,Neil Gaiman,/authors/OL53305A
+/works/OL23767W,Marion Zimmer Bradley,/authors/OL25926A
+/works/OL15413W,George MacDonald,/authors/OL23082A
+/works/OL3581351W,Victor Appleton,/authors/OL605044A
+/works/OL3581351W,Victor Victor Appleton,/authors/OL14286111A
+/works/OL3581351W,Victor [pseud. ] Victor [pseud.] Appleton,/authors/OL14425919A
+/works/OL453658W,Terry Pratchett,/authors/OL25712A
+/works/OL453680W,Terry Pratchett,/authors/OL25712A
+/works/OL103194W,Ray Bradbury,/authors/OL24137A
+/works/OL70988W,C. S. Lewis,/authors/OL31574A
+/works/OL1966566W,Lloyd Alexander,/authors/OL236182A
+/works/OL707922W,Montague Rhodes James,/authors/OL56244A
+/works/OL465952W,Brian Jacques,/authors/OL27229A
+/works/OL81596W,Stephen King,/authors/OL19981A
+/works/OL81596W,Peter Straub,/authors/OL32650A
+/works/OL1868687W,John Kendrick Bangs,/authors/OL223733A
+/works/OL81614W,Stephen King,/authors/OL19981A
+/works/OL81773W,Mary Pope Osborne,/authors/OL2704158A
+/works/OL894245W,Susan Cooper,/authors/OL397243A
+/works/OL453735W,Terry Pratchett,/authors/OL25712A
+/works/OL4114525W,Don Freeman,/authors/OL1476261A
+/works/OL257914W,George R. R. Martin,/authors/OL234664A
+/works/OL5683445W,Terry Brooks,/authors/OL4356457A
+/works/OL5683445W,Terry Brroks,/authors/OL12514360A
+/works/OL2271589W,Michael Ende,/authors/OL296646A
+/works/OL27517W,J.R.R. Tolkien,/authors/OL26320A
+/works/OL73382W,Anne McCaffrey,/authors/OL19880A
+/works/OL2794726W,Stephen King,/authors/OL19981A
+/works/OL2004807W,Philippa Pearce,/authors/OL241478A
+/works/OL453670W,Terry Pratchett,/authors/OL25712A
+/works/OL1449080W,Hugh Lofting,/authors/OL152307A
+/works/OL15049633W,Hans Christian Andersen,/authors/OL25931A
+/works/OL15049633W,Yayoi Kusama,/authors/OL7597674A
+/works/OL15049633W,Bernadette Watts,/authors/OL6981084A
+/works/OL66218W,Gregory Maguire,/authors/OL21554A
+/works/OL2195990W,Tove Jansson,/authors/OL279921A
+/works/OL453697W,Terry Pratchett,/authors/OL25712A
+/works/OL453697W,Ray Friesen,/authors/OL3027191A
+/works/OL15401200W,Rick Riordan,/authors/OL30765A
+/works/OL270887W,Lloyd Alexander,/authors/OL236182A
+/works/OL2163638W,Douglas Adams,/authors/OL272947A
+/works/OL5819884W,Christopher Paolini,/authors/OL1425963A
+/works/OL15891846W,Jeff Brown,/authors/OL447186A
+/works/OL15891846W,Jon Mitchell,/authors/OL2706938A
+/works/OL15891846W,Tomi Ungerer,/authors/OL21302A
+/works/OL15891846W,Tony Ross,/authors/OL431292A
+/works/OL21177W,Emily Brontë,/authors/OL24529A
+/works/OL66513W,Jane Austen,/authors/OL21594A
+/works/OL66562W,Jane Austen,/authors/OL21594A
+/works/OL29983W,Louisa May Alcott,/authors/OL26680A
+/works/OL267096W,Leo Tolstoy,/authors/OL26783A
+/works/OL468431W,F. Scott Fitzgerald,/authors/OL27349A
+/works/OL1095427W,Charlotte Brontë,/authors/OL113362A
+/works/OL176092W,Wilkie Collins,/authors/OL22358A
+/works/OL66534W,Jane Austen,/authors/OL21594A
+/works/OL98501W,Edith Wharton,/authors/OL20188A
+/works/OL88813W,E. M. Forster,/authors/OL6898863A
+/works/OL36287W,Alexandre Dumas,/authors/OL18236A
+/works/OL485504W,Zane Grey,/authors/OL30350A
+/works/OL152161W,Harriet Beecher Stowe,/authors/OL22157A
+/works/OL468488W,F. Scott Fitzgerald,/authors/OL27349A
+/works/OL81294W,D. H. Lawrence,/authors/OL19964A
+/works/OL38663W,Joseph Conrad,/authors/OL19441A
+/works/OL1095403W,Charlotte Brontë,/authors/OL113362A
+/works/OL17453W,H. Rider Haggard,/authors/OL23326A
+/works/OL88881W,E. M. Forster,/authors/OL6898863A
+/works/OL1103093W,Elizabeth Cleghorn Gaskell,/authors/OL113828A
+/works/OL276365W,Henry James,/authors/OL21001A
+/works/OL44973W,Thomas Hardy,/authors/OL18277A
+/works/OL44986W,Thomas Hardy,/authors/OL18277A
+/works/OL733640W,Stendhal,/authors/OL2786936A
+/works/OL44990W,Thomas Hardy,/authors/OL18277A
+/works/OL77997W,James Fenimore Cooper,/authors/OL39524A
+/works/OL485469W,Zane Grey,/authors/OL30350A
+/works/OL109229W,Arnold Bennett,/authors/OL29586A
+/works/OL109880W,Anthony Trollope,/authors/OL29698A
+/works/OL98491W,Edith Wharton,/authors/OL20188A
+/works/OL276328W,Henry James,/authors/OL21001A
+/works/OL276470W,Henry James,/authors/OL21001A
+/works/OL276395W,Henry James,/authors/OL21001A
+/works/OL471940W,Agatha Christie,/authors/OL27695A
+/works/OL44994W,Thomas Hardy,/authors/OL18277A
+/works/OL471724W,Agatha Christie,/authors/OL27695A
+/works/OL258301W,Boris Leonidovich Pasternak,/authors/OL41878A
+/works/OL16336633W,E. L. James,/authors/OL7093600A
+/works/OL5720023W,Stephenie Meyer,/authors/OL1391085A
+/works/OL15165350W,Jane Austen,/authors/OL21594A
+/works/OL274518W,Gabriel García Márquez,/authors/OL27363A
+/works/OL471603W,Agatha Christie,/authors/OL27695A
+/works/OL2564006W,Murasaki Shikibu,/authors/OL365212A
+/works/OL1992198W,Truman Capote,/authors/OL239800A
+/works/OL810989W,John Milton,/authors/OL68333A
+/works/OL1673205W,Mario Puzo,/authors/OL188486A
+/works/OL8088746W,"Edward Bulwer Lytton, Baron Lytton",/authors/OL18394A
+/works/OL503503W,Miguel de Unamuno,/authors/OL33442A
+/works/OL36632W,Daphne du Maurier,/authors/OL34047A
+/works/OL36632W,Daphne du Maurier,/authors/OL34047A
+/works/OL109873W,Anthony Trollope,/authors/OL29698A
+/works/OL109876W,Anthony Trollope,/authors/OL29698A
+/works/OL471713W,Agatha Christie,/authors/OL27695A
+/works/OL98585W,Edith Wharton,/authors/OL20188A
+/works/OL5720025W,Stephenie Meyer,/authors/OL1391085A
+/works/OL14871157W,Bernhard Schlink,/authors/OL24809A
+/works/OL16444438W,John Green,/authors/OL5046634A
+/works/OL16444438W,Laia Font Mateu,/authors/OL7980821A
+/works/OL5720027W,Stephenie Meyer,/authors/OL1391085A
+/works/OL15719630W,Veronica Roth,/authors/OL6895646A
+/works/OL471870W,Agatha Christie,/authors/OL27695A
+/works/OL989065W,Anatole France,/authors/OL91522A
+/works/OL16550681W,E. L. James,/authors/OL7093600A
+/works/OL7917284W,Daphne du Maurier,/authors/OL34047A
+/works/OL1882556W,Colleen McCullough,/authors/OL225331A
+/works/OL1882556W,Colleen McCullough,/authors/OL9465374A
+/works/OL16550682W,E. L. James,/authors/OL7093600A
+/works/OL863795W,Sir Walter Scott,/authors/OL75235A
+/works/OL66512W,Jane Austen,/authors/OL21594A
+/works/OL1850341W,Nicholas Evans,/authors/OL221465A
+/works/OL59448W,Patricia Highsmith,/authors/OL28577A
+/works/OL44989W,Thomas Hardy,/authors/OL18277A
+/works/OL81625W,Stephen King,/authors/OL19981A
+/works/OL109868W,Anthony Trollope,/authors/OL29698A
+/works/OL1916907W,Nick Hornby,/authors/OL229685A
+/works/OL1052133W,Arundhati Roy,/authors/OL104867A
+/works/OL264676W,Walter,/authors/OL12903718A
+/works/OL264676W,Anonymous,/authors/OL904271A
+/works/OL261828W,Rose Macaulay,/authors/OL891488A
+/works/OL276397W,Henry James,/authors/OL21001A
+/works/OL88877W,E. M. Forster,/authors/OL6898863A
+/works/OL846543W,Eça de Queiroz,/authors/OL73090A
+/works/OL16805415W,Chimamanda Ngozi Adichie,/authors/OL1393502A
+/works/OL152226W,Harriet Beecher Stowe,/authors/OL22157A
+/works/OL152226W,Hablot Knight Browne,/authors/OL1738860A
+/works/OL1914085W,Ken Follett,/authors/OL229268A
+/works/OL876504W,Alessandro Baricco,/authors/OL76827A
+/works/OL19613W,Danielle Steel,/authors/OL24452A
+/works/OL846552W,Eça de Queiroz,/authors/OL73090A
+/works/OL54797W,Nicholas Sparks,/authors/OL19597A
+/works/OL77813W,Anne Rice,/authors/OL39486A
+/works/OL11822690W,John Green,/authors/OL5046634A
+/works/OL109872W,Anthony Trollope,/authors/OL29698A
+/works/OL875437W,Stephen Chbosky,/authors/OL76675A
+/works/OL3261155W,Diana Gabaldon,/authors/OL531502A
+/works/OL485457W,Zane Grey,/authors/OL30350A
+/works/OL675722W,Margaret Atwood,/authors/OL52922A
+/works/OL19590W,Danielle Steel,/authors/OL24452A
+/works/OL56770W,Maeve Binchy,/authors/OL21305A
+/works/OL28353073W,Jojo Moyes,/authors/OL1478799A
+/works/OL4092591W,Georgette Heyer,/authors/OL766555A
+/works/OL98580W,Edith Wharton,/authors/OL20188A
+/works/OL3931421W,Eleanor Burford,/authors/OL442995A
+/works/OL2779743W,Nevil Shute,/authors/OL410117A
+/works/OL2779743W,Rob Spence,/authors/OL3635733A
+/works/OL56768W,Maeve Binchy,/authors/OL21305A
+/works/OL3261153W,Diana Gabaldon,/authors/OL531502A
+/works/OL1914086W,Ken Follett,/authors/OL229268A
+/works/OL16825084W,Veronica Roth,/authors/OL6895646A
+/works/OL2130549W,John Green,/authors/OL5046634A
+/works/OL485436W,Zane Grey,/authors/OL30350A
+/works/OL3931459W,Eleanor Burford,/authors/OL442995A
+/works/OL891789W,Chinua Achebe,/authors/OL78910A
+/works/OL873100W,Hermann Hesse,/authors/OL76437A
+/works/OL1230596W,Albert Camus,/authors/OL124171A
+/works/OL4092646W,Georgette Heyer,/authors/OL766555A
+/works/OL11375139W,Barbara Taylor Bradford,/authors/OL20987A
+/works/OL4906729W,Frank Yerby,/authors/OL1050930A
+/works/OL14168W,Marian Keyes,/authors/OL22888A
+/works/OL14168W,Caitriona Keyes,/authors/OL12563697A
+/works/OL30838W,Michael Cunningham,/authors/OL2622944A
+/works/OL4092645W,Georgette Heyer,/authors/OL766555A
+/works/OL19570W,Danielle Steel,/authors/OL24452A
+/works/OL8455255W,Cassandra Clare,/authors/OL2821271A
+/works/OL17352669W,Sarah J. Maas,/authors/OL7115219A
+/works/OL503626W,Miguel de Unamuno,/authors/OL33442A
+/works/OL4092651W,Georgette Heyer,/authors/OL766555A
+/works/OL42385W,Gene Stratton-Porter,/authors/OL30895A
+/works/OL28347181W,Jojo Moyes,/authors/OL1478799A
+/works/OL28347181W,Ana Momplet Chico,/authors/OL9945007A
+/works/OL28347181W,María del Mar López Gil,/authors/OL9864155A
+/works/OL276444W,Henry James,/authors/OL21001A
+/works/OL16813583W,Graeme Simsion,/authors/OL715418A
+/works/OL4720160W,Audrey Niffenegger,/authors/OL3056525A
+/works/OL28287W,Anne Tyler,/authors/OL3570923A
+/works/OL111500W,Nora Roberts,/authors/OL18977A
+/works/OL3521623W,Émile Zola,/authors/OL32772A
+/works/OL111532W,Nora Roberts,/authors/OL18977A
+/works/OL5813796W,Sara Gruen,/authors/OL1424304A
+/works/OL5813796W,David LeDoux,/authors/OL7295855A
+/works/OL5813796W,John Randolph Jones,/authors/OL3249111A
+/works/OL2434523W,Roger Peyrefitte,/authors/OL336312A
+/works/OL11375137W,Barbara Taylor Bradford,/authors/OL20987A
+/works/OL109861W,Anthony Trollope,/authors/OL29698A
+/works/OL17356883W,Victoria Aveyard,/authors/OL7276129A
+/works/OL16239519W,Leigh Bardugo,/authors/OL7032054A
+/works/OL111631W,Nora Roberts,/authors/OL18977A
+/works/OL42383W,Gene Stratton-Porter,/authors/OL30895A
+/works/OL213274W,Mary Stewart,/authors/OL216503A
+/works/OL16282945W,Marissa Meyer,/authors/OL7037383A
+/works/OL1003053W,Machado de Assis,/authors/OL93286A
+/works/OL1003053W,John Temple Graves,/authors/OL9172169A
+/works/OL1911339W,Debbie Macomber,/authors/OL228969A
+/works/OL111482W,Nora Roberts,/authors/OL18977A
+/works/OL1911629W,Debbie Macomber,/authors/OL228969A
+/works/OL8472271W,Nicholas Sparks,/authors/OL19597A
+/works/OL111628W,Nora Roberts,/authors/OL18977A
+/works/OL1911337W,Debbie Macomber,/authors/OL228969A
+/works/OL111604W,Nora Roberts,/authors/OL18977A
+/works/OL2663524W,Candace Bushnell,/authors/OL388512A
+/works/OL1911536W,Debbie Macomber,/authors/OL228969A
+/works/OL6438828W,Earl Derr Biggers,/authors/OL1706751A
+/works/OL1911502W,Debbie Macomber,/authors/OL228969A
+/works/OL1911502W,Laural Merlington,/authors/OL7340929A
+/works/OL66542W,Jane Austen,/authors/OL21594A
+/works/OL17392581W,Emily Brontë,/authors/OL24529A
+/works/OL17392581W,Anne Brontë,/authors/OL342487A
+/works/OL627072W,Vladimir Nabokov,/authors/OL48139A
+/works/OL1850338W,Nicholas Evans,/authors/OL221465A
+/works/OL2656058W,Erich Segal,/authors/OL387298A
+/works/OL19748W,Danielle Steel,/authors/OL24452A
+/works/OL25378255W,Vanessa Vale,/authors/OL8446455A
+/works/OL28282W,Anne Tyler,/authors/OL3570923A
+/works/OL111440W,Nora Roberts,/authors/OL18977A
+/works/OL111570W,Nora Roberts,/authors/OL18977A
+/works/OL34245W,Jayne Ann Krentz,/authors/OL20452A
+/works/OL472100W,Agatha Christie,/authors/OL27695A
+/works/OL4092578W,Georgette Heyer,/authors/OL766555A
+/works/OL1002138W,Clarice Lispector,/authors/OL93118A
+/works/OL112318W,Jayne Ann Krentz,/authors/OL20452A
+/works/OL25419834W,Vanessa Vale,/authors/OL8446455A
+/works/OL17367560W,Sarah J. Maas,/authors/OL7115219A
+/works/OL111635W,Nora Roberts,/authors/OL18977A
+/works/OL25426218W,Vanessa Vale,/authors/OL8446455A
+/works/OL25421563W,Vanessa Vale,/authors/OL8446455A
+/works/OL15518787W,Suzanne Collins,/authors/OL1394359A
+/works/OL2664665W,Jamaica Kincaid,/authors/OL388649A
+/works/OL2664665W,Dominique Peters,/authors/OL3915498A
+/works/OL2664665W,Carme Geronès,/authors/OL10501216A
+/works/OL19600W,Danielle Steel,/authors/OL24452A
+/works/OL24803774W,Vanessa Vale,/authors/OL8446455A
+/works/OL20924915W,Leigh Bardugo,/authors/OL7032054A
+/works/OL111623W,Nora Roberts,/authors/OL18977A
+/works/OL4906708W,Frank Yerby,/authors/OL1050930A
+/works/OL4092653W,Georgette Heyer,/authors/OL766555A
+/works/OL1911541W,Debbie Macomber,/authors/OL228969A
+/works/OL111630W,Nora Roberts,/authors/OL18977A
+/works/OL66597W,Jane Austen,/authors/OL21594A
+/works/OL17116778W,Nora Roberts,/authors/OL18977A
+/works/OL20150260W,Sally Rooney,/authors/OL7919580A
+/works/OL20150260W,Katia Benovich,/authors/OL15020935A
+/works/OL17203233W,Jenny Han,/authors/OL1425972A
+/works/OL24817785W,Vanessa Vale,/authors/OL8446455A
+/works/OL111595W,Nora Roberts,/authors/OL18977A
+/works/OL25427495W,Vanessa Vale,/authors/OL8446455A
+/works/OL1911338W,Debbie Macomber,/authors/OL228969A
+/works/OL17357601W,Isabel Allende,/authors/OL228079A
+/works/OL17308058W,James Patterson,/authors/OL22258A
+/works/OL17308058W,Emily Raymond,/authors/OL6826628A
+/works/OL462986W,Faye Kellerman,/authors/OL27048A
+/works/OL14860335W,Barbara Taylor Bradford,/authors/OL20987A
+/works/OL77793W,Anne Rice,/authors/OL39486A
+/works/OL16925622W,Kiera Cass,/authors/OL6788551A
+/works/OL112338W,Jayne Ann Krentz,/authors/OL20452A
+/works/OL445930W,Nora Roberts,/authors/OL18977A
+/works/OL167333W,Sandra Brown,/authors/OL22261A
+/works/OL25450047W,Vanessa Vale,/authors/OL8446455A
+/works/OL17732W,Bible,/authors/OL2745568A
+/works/OL66554W,Jane Austen,/authors/OL21594A
+/works/OL138052W,Lewis Carroll,/authors/OL22098A
+/works/OL8193416W,Oscar Wilde,/authors/OL20646A
+/works/OL53908W,Mark Twain,/authors/OL18319A
+/works/OL455305W,Nathaniel Hawthorne,/authors/OL26681A
+/works/OL45089W,Daniel Defoe,/authors/OL18283A
+/works/OL8193478W,Charles Dickens,/authors/OL24638A
+/works/OL66562W,Jane Austen,/authors/OL21594A
+/works/OL8193465W,Charles Dickens,/authors/OL24638A
+/works/OL18417W,L. Frank Baum,/authors/OL23431A
+/works/OL24034W,Robert Louis Stevenson,/authors/OL25963A
+/works/OL29983W,Louisa May Alcott,/authors/OL26680A
+/works/OL258902W,William Shakespeare,/authors/OL9388A
+/works/OL14942956W,Jack London,/authors/OL44633A
+/works/OL69612W,Frances Hodgson Burnett,/authors/OL23767A
+/works/OL503666W,Miguel de Cervantes Saavedra,/authors/OL66452A
+/works/OL893707W,Gustave Flaubert,/authors/OL79039A
+/works/OL244537W,孙武 (Sun Tzu),/authors/OL30553A
+/works/OL362702W,William Shakespeare,/authors/OL9388A
+/works/OL8721462W,Charles Dickens,/authors/OL24638A
+/works/OL1089297W,Niccolò Machiavelli,/authors/OL23135A
+/works/OL93082W,Dante Alighieri,/authors/OL29303A
+/works/OL267096W,Leo Tolstoy,/authors/OL26783A
+/works/OL262454W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL77746W,Lucy Maud Montgomery,/authors/OL39485A
+/works/OL166894W,Fiódor Dostoievski,/authors/OL22242A
+/works/OL1095427W,Charlotte Brontë,/authors/OL113362A
+/works/OL362690W,William Shakespeare,/authors/OL9388A
+/works/OL102749W,Herman Melville,/authors/OL29497A
+/works/OL1793164W,Jerome Klapka Jérôme,/authors/OL215610A
+/works/OL262421W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL45139W,Daniel Defoe,/authors/OL18283A
+/works/OL36861W,Alexandre Dumas,/authors/OL18236A
+/works/OL362684W,William Shakespeare,/authors/OL9388A
+/works/OL100672W,Voltaire,/authors/OL32293A
+/works/OL362166W,William Shakespeare,/authors/OL9388A
+/works/OL69178W,Frederick Douglass,/authors/OL23684A
+/works/OL78871W,Solomon Northup,/authors/OL39732A
+/works/OL8193387W,Charles Dickens,/authors/OL24638A
+/works/OL63985W,Washington Irving,/authors/OL19725A
+/works/OL176092W,Wilkie Collins,/authors/OL22358A
+/works/OL362685W,William Shakespeare,/authors/OL9388A
+/works/OL362665W,William Shakespeare,/authors/OL9388A
+/works/OL362427W,William Shakespeare,/authors/OL9388A
+/works/OL99509W,Edith Nesbit,/authors/OL18053A
+/works/OL1348798W,William Shakespeare,/authors/OL9388A
+/works/OL99499W,Edith Nesbit,/authors/OL18053A
+/works/OL362695W,William Shakespeare,/authors/OL9388A
+/works/OL19908W,Rudyard Kipling,/authors/OL24461A
+/works/OL53919W,Mark Twain,/authors/OL18319A
+/works/OL258656W,William Shakespeare,/authors/OL9388A
+/works/OL77958W,James Fenimore Cooper,/authors/OL39524A
+/works/OL8662242W,Charles Dickens,/authors/OL24638A
+/works/OL21025633W,Фёдор Достоевский,/authors/OL22242A
+/works/OL12791W,Willa Cather,/authors/OL22583A
+/works/OL14869167W,Charles Dickens,/authors/OL24638A
+/works/OL77764W,Lucy Maud Montgomery,/authors/OL39485A
+/works/OL258758W,William Shakespeare,/authors/OL9388A
+/works/OL77744W,Lucy Maud Montgomery,/authors/OL39485A
+/works/OL51831W,Plato,/authors/OL12823A
+/works/OL176045W,Wilkie Collins,/authors/OL22358A
+/works/OL176045W,John McLenan,/authors/OL15509566A
+/works/OL176045W,Summit Press Staff,/authors/OL9597290A
+/works/OL54031W,Mark Twain,/authors/OL18319A
+/works/OL77748W,Lucy Maud Montgomery,/authors/OL39485A
+/works/OL362680W,William Shakespeare,/authors/OL9388A
+/works/OL53994W,Mark Twain,/authors/OL18319A
+/works/OL16333W,Walt Whitman,/authors/OL23178A
+/works/OL97727W,Ovid,/authors/OL18770A
+/works/OL97727W,William S. Anderson,/authors/OL2431096A
+/works/OL97727W,Mary Frederick,/authors/OL2801828A
+/works/OL97727W,Rolfe Humphries,/authors/OL769571A
+/works/OL97727W,John Dryden,/authors/OL113177A
+/works/OL97727W,Samuel Garth,/authors/OL2981493A
+/works/OL97727W,Jack Shapiro,/authors/OL3600558A
+/works/OL97727W,Ovid,/authors/OL10458322A
+/works/OL97727W,Robert Squillace,/authors/OL10611916A
+/works/OL97727W,Frank Justus Miller,/authors/OL9292777A
+/works/OL97727W,Ovidio,/authors/OL8475091A
+/works/OL97727W,Julius Ziehen,/authors/OL8214692A
+/works/OL97727W,Banier (Antoine,/authors/OL9208775A
+/works/OL97727W,M L'Abbe),/authors/OL9208776A
+/works/OL97727W,Niklas Holzberg,/authors/OL296914A
+/works/OL97727W,Lee Fratantuono,/authors/OL3481480A
+/works/OL97727W,A D Melville,/authors/OL9956470A
+/works/OL97727W,Emeritus Kennedy Professor of Latin Fellow E J Kenney,/authors/OL9956471A
+/works/OL97727W,Ovide,/authors/OL8625014A
+/works/OL97727W,William Scovil Anderson,/authors/OL10070406A
+/works/OL97727W,Stephanie McCarter,/authors/OL7906406A
+/works/OL97727W,Gerhard Fink,/authors/OL2682939A
+/works/OL97727W,Alexander Pope,/authors/OL13426312A
+/works/OL97727W,Joseph Addison,/authors/OL8074143A
+/works/OL97727W,William Congreve,/authors/OL139838A
+/works/OL97727W,Gottlieb Erdmann Gierig,/authors/OL5993478A
+/works/OL97727W,Jan Minell,/authors/OL9277820A
+/works/OL97727W,Pieter Rabus,/authors/OL9277821A
+/works/OL97727W,Alexander Pope,/authors/OL39826A
+/works/OL97727W,Sir Samuel Garth,/authors/OL9348182A
+/works/OL97727W,John Godwin,/authors/OL4400050A
+/works/OL97727W,OVIDIO,/authors/OL9944168A
+/works/OL97727W,Publio Nasone Ovidio,/authors/OL7956624A
+/works/OL97727W,Ovidi,/authors/OL9384940A
+/works/OL97727W,Xavier Mata Oroval,/authors/OL9384941A
+/works/OL97727W,Claude-Pierre Goujet,/authors/OL6010373A
+/works/OL97727W,Claude-Pierre Banier,/authors/OL10554577A
+/works/OL97727W,Publius Ovidius Naso,/authors/OL10521023A
+/works/OL97727W,Edward Brooks,/authors/OL1383812A
+/works/OL97727W,Edward Ovid,/authors/OL10569262A
+/works/OL97727W,Ovidius,/authors/OL9901820A
+/works/OL97727W,Ernest Ensor Publius Ovidius Naso,/authors/OL12249729A
+/works/OL97727W,Ovídio,/authors/OL12597943A
+/works/OL97727W,Pierre Du Ryer,/authors/OL6028528A
+/works/OL97727W,Publio Ovidio Nason,/authors/OL12537402A
+/works/OL97727W,Johannes Minellius,/authors/OL15122503A
+/works/OL97727W,"J., F., and C. Rivington (Firm)",/authors/OL11948272A
+/works/OL97727W,"G. G. J. and J. Robinson (Paternoster-Row, London, England)",/authors/OL15491657A
+/works/OL97727W,Scatcherd and Whitaker,/authors/OL15491658A
+/works/OL97727W,Publius Ovidius Naso,/authors/OL9883356A
+/works/OL97727W,Mathieu Guillaume Thérès de Villenave,/authors/OL10546132A
+/works/OL97727W,Rudolf Merkel,/authors/OL6014992A
+/works/OL97727W,Ovid Giovanni Andrea Dell' Anguillara,/authors/OL12404774A
+/works/OL97727W,C. Luke Soucy,/authors/OL12918673A
+/works/OL97727W,Publius Ovidius Naso,/authors/OL7643052A
+/works/OL97727W,Joseph Gaspard Dubois-Fontanelle,/authors/OL13540944A
+/works/OL97727W,Villenave,/authors/OL3980386A
+/works/OL97727W,Moriz Haupt,/authors/OL6077250A
+/works/OL97727W,Otto Korn,/authors/OL6079644A
+/works/OL97727W,Otto Ovid,/authors/OL10534355A
+/works/OL97727W,J. J. J.J. Howard,/authors/OL14507118A
+/works/OL97727W,Henry Riley,/authors/OL10688883A
+/works/OL97727W,Théodose Burette,/authors/OL9205779A
+/works/OL97727W,Etienne Gros,/authors/OL10680518A
+/works/OL97727W,John Clarke,/authors/OL1825967A
+/works/OL97727W,John Ovid,/authors/OL9974876A
+/works/OL97727W,William Thane Peck,/authors/OL13578610A
+/works/OL97727W,Moriz Haupt,/authors/OL1226756A
+/works/OL97727W,Hermann Johannes Müller,/authors/OL12866472A
+/works/OL97727W,Otto Korn,/authors/OL15026955A
+/works/OL97727W,Henry T. Riley,/authors/OL4476090A
+/works/OL97727W,Banier M. l'abbé,/authors/OL2272636A
+/works/OL97727W,Bernard Picart,/authors/OL6897206A
+/works/OL97727W,Arthur Golding,/authors/OL4430634A
+/works/OL97727W,William White,/authors/OL226610A
+/works/OL97727W,William Seres,/authors/OL15491144A
+/works/OL97727W,J. H. Haydon,/authors/OL15134164A
+/works/OL97727W,Maximus Planudes,/authors/OL691699A
+/works/OL97727W,Jean François Boissonade,/authors/OL2156320A
+/works/OL97727W,"Garth, Samuel Sir",/authors/OL9194784A
+/works/OL97727W,Joseph Addison,/authors/OL118521A
+/works/OL97727W,Laurence Eusden,/authors/OL4269382A
+/works/OL97727W,Arthur Maynwaring,/authors/OL4269356A
+/works/OL97727W,Samuel Croxall,/authors/OL11635538A
+/works/OL97727W,Nahum Tate,/authors/OL18671A
+/works/OL97727W,John Gay,/authors/OL116858A
+/works/OL97727W,Freigius,/authors/OL15779623A
+/works/OL97727W,Moritz Haupt,/authors/OL16338209A
+/works/OL97727W,Otto Korn,/authors/OL12866416A
+/works/OL97727W,Ovide Ovide,/authors/OL8369390A
+/works/OL97727W,George Sewell,/authors/OL15121642A
+/works/OL97727W,Ovid Vergil,/authors/OL11414274A
+/works/OL97727W,Ovide (Ovid) ; Georges Lafaye,/authors/OL11566918A
+/works/OL97727W,Rolfe (Translated by) Ovid and Humphries,/authors/OL12510930A
+/works/OL97727W,Ernst Karl Christian Bach,/authors/OL5995120A
+/works/OL97727W,Rudolf Ehwald,/authors/OL5641608A
+/works/OL97727W,Ovidb C -17 or 18 a D,/authors/OL13552061A
+/works/OL97727W,Daniel Crespin,/authors/OL6006379A
+/works/OL97727W,Anton Zingerle,/authors/OL5884698A
+/works/OL97727W,Heinrich Stefan Sedlmayer,/authors/OL6668142A
+/works/OL97727W,José Carlos Fernández Corte,/authors/OL7601456A
+/works/OL97727W,María Josefa Cantó Llorca,/authors/OL9949731A
+/works/OL97727W,Charles Martin,/authors/OL533100A
+/works/OL97727W,Emily R. Wilson,/authors/OL1388850A
+/works/OL97727W,Ovide,/authors/OL10646257A
+/works/OL97727W,Henry T. Riley,/authors/OL9195383A
+/works/OL97727W,translated by frank jsutus miller Ovid,/authors/OL11416995A
+/works/OL97727W,Moriz Haupt P. Ovidius Naso,/authors/OL12337551A
+/works/OL97727W,N. C. (Nathan Covington) 180 Brooks,/authors/OL12382259A
+/works/OL97727W,José-Román Bravo Díaz,/authors/OL12603005A
+/works/OL97727W,Publio Ovidio Nasón,/authors/OL9950563A
+/works/OL97727W,Antonio Ruiz de Elvira Prieto,/authors/OL9943488A
+/works/OL97727W,Bartolomé Segura Ramos,/authors/OL9942694A
+/works/OL97727W,"OVIDIO; BONIFAZ NU;O, RUBEN INTRODUCION, VERSION",/authors/OL12705393A
+/works/OL97727W,"OVIDIO; BONIFAZ NU;O, RUBEN INTRODUCION, VERSION",/authors/OL12705394A
+/works/OL97727W,Publius Ovidius Naso Ovide,/authors/OL12836302A
+/works/OL97727W,OVIDE,/authors/OL12779201A
+/works/OL97727W,Stamperia del Seminario (Padua),/authors/OL9231138A
+/works/OL97727W,Publius Ovidius Publius Ovidius Naso,/authors/OL12912760A
+/works/OL97727W,Henry Thomas Riley,/authors/OL3690191A
+/works/OL97727W,Publi Ovidi Nasó,/authors/OL7575194A
+/works/OL97727W,Donald E. Hill,/authors/OL3572937A
+/works/OL97727W,J. R. Jenkinson,/authors/OL8134702A
+/works/OL97727W,K. Sara Myers,/authors/OL8189314A
+/works/OL97727W,Ovid Poet,/authors/OL14688503A
+/works/OL97727W,John Laney,/authors/OL10528065A
+/works/OL97727W,Hermann Breitenbach,/authors/OL4532681A
+/works/OL97727W,Rudolf Merkel,/authors/OL7398906A
+/works/OL97727W,Rudolf Ehwald,/authors/OL2503922A
+/works/OL97727W,Ange-François Fariau de Saint-Ange,/authors/OL11940363A
+/works/OL97727W,Pablo Picasso,/authors/OL44790A
+/works/OL97727W,Jean Gaspard Dubois-Fontanelle,/authors/OL159850A
+/works/OL97727W,Giuseppe Zocchi,/authors/OL1029670A
+/works/OL97727W,Joseph Chamonard,/authors/OL5646699A
+/works/OL97727W,Diedrich Ernest Bosselaar,/authors/OL15278622A
+/works/OL97727W,Thomas Farnaby,/authors/OL1637641A
+/works/OL97727W,Friedrich Polle,/authors/OL13941135A
+/works/OL97727W,Johannes Siebelis,/authors/OL1637449A
+/works/OL97727W,Bernardino Stagnino,/authors/OL15395789A
+/works/OL97727W,Carolus Vivianus,/authors/OL15395790A
+/works/OL97727W,Ovide (Ovid) ,/authors/OL15434738A
+/works/OL97727W, Georges Lafaye,/authors/OL15434739A
+/works/OL97727W,George Sandys,/authors/OL1742765A
+/works/OL97727W,Richard Badger,/authors/OL7643482A
+/works/OL97727W,Johann Raener,/authors/OL15488402A
+/works/OL97727W,Henricus Glareanus,/authors/OL2360550A
+/works/OL97727W,Thomas Purfoot,/authors/OL15490529A
+/works/OL97727W,Charles Simmons,/authors/OL2610203A
+/works/OL97727W,Lodovico Dolce,/authors/OL1092263A
+/works/OL97727W,Jakob Moltzer,/authors/OL12155485A
+/works/OL97727W,Ercole Ciofani,/authors/OL12836699A
+/works/OL97727W,Daniel Heinsius,/authors/OL735231A
+/works/OL97727W,Nicolaas Heinsius,/authors/OL2516169A
+/works/OL97727W,Pieter Burman,/authors/OL2523154A
+/works/OL97727W,Johann Wilhelm Capoferrius,/authors/OL15559124A
+/works/OL97727W,Charles de Massac,/authors/OL15576367A
+/works/OL97727W,Raymond de Massac,/authors/OL15576368A
+/works/OL97727W,George Sewell,/authors/OL15598470A
+/works/OL97727W,Raffaele Regio,/authors/OL6934694A
+/works/OL97727W,Giovanni de Buonsignore,/authors/OL15600112A
+/works/OL97727W,Luca-Antonio Giunta,/authors/OL11726124A
+/works/OL97727W,William Caxton,/authors/OL297618A
+/works/OL97727W,George Hibbert,/authors/OL5389924A
+/works/OL97727W,Roxburghe Club,/authors/OL4907034A
+/works/OL97727W,Erich Rösch,/authors/OL10002111A
+/works/OL97727W,Joseph Davidson,/authors/OL5128914A
+/works/OL97727W,Claude-Pierre Goujet,/authors/OL1172140A
+/works/OL97727W,Banier (Antoine),/authors/OL1799346A
+/works/OL97727W,Jean Matheus,/authors/OL15216439A
+/works/OL97727W,Isaac Briot,/authors/OL15888013A
+/works/OL97727W,Pierre Firens,/authors/OL15888014A
+/works/OL97727W,Michael Faulte,/authors/OL15888015A
+/works/OL97727W,Gerard Jean-Baptiste Scotin,/authors/OL15888016A
+/works/OL97727W,Antoine Humblot,/authors/OL15888017A
+/works/OL97727W,Virgil Solis,/authors/OL1091968A
+/works/OL97727W,Vasiliĭ Maĭkov,/authors/OL5120276A
+/works/OL97727W,Gerhard Lorich,/authors/OL15035272A
+/works/OL97727W,Marguerite Carnec,/authors/OL10075974A
+/works/OL97727W,Olivier Sers,/authors/OL3127657A
+/works/OL97727W,SparkNotes,/authors/OL2964716A
+/works/OL97727W,Georges Lafaye,/authors/OL1749170A
+/works/OL97727W,Raphaello Regius,/authors/OL15395814A
+/works/OL97727W,Josse Badius,/authors/OL807300A
+/works/OL97727W,Gottlieb Erdmann Gierig,/authors/OL15569826A
+/works/OL97727W,Almeno pseud,/authors/OL16062663A
+/works/OL97727W,Ēlias Tsirinkakēs,/authors/OL16184714A
+/works/OL97727W,Jordi Parramon Blasco,/authors/OL12563100A
+/works/OL97727W,John Clarke,/authors/OL15047581A
+/works/OL97727W,Jacobus Rubeus,/authors/OL13470275A
+/works/OL97727W,Henry N. Heale,/authors/OL15150595A
+/works/OL97727W,William Scovil Anderson,/authors/OL617013A
+/works/OL97727W,Gianpiero Rosati,/authors/OL1157648A
+/works/OL97727W,Giovanna Faranda Villa,/authors/OL16145160A
+/works/OL97727W,Rossella Corti,/authors/OL16145161A
+/works/OL97727W,Nicolas Renouard,/authors/OL15532335A
+/works/OL97727W,Publius Vergilius Maro,/authors/OL28294A
+/works/OL97727W,Henry King,/authors/OL895152A
+/works/OL97727W,Karl Hermann Weise,/authors/OL15026991A
+/works/OL97727W,Jorge de Bustamante,/authors/OL5987984A
+/works/OL97727W,Pierre Bellère,/authors/OL5987986A
+/works/OL97727W,"Fitzwilliam, William Charles de Meuron Earl",/authors/OL8527102A
+/works/OL97727W,Edward Glaser,/authors/OL15410145A
+/works/OL97727W,Giovanni de' Buonsignori,/authors/OL16483063A
+/works/OL97727W,Gregor Bersmann,/authors/OL4849490A
+/works/OL97727W,Pieter Rabus,/authors/OL13460931A
+/works/OL97727W,'Introductiones' Printer of Nebrissensis,/authors/OL16076375A
+/works/OL97727W,Hannibal Gamon,/authors/OL3618331A
+/works/OL97727W,"Clifden, Arthur Victor Agar-Robartes Viscount",/authors/OL15510906A
+/works/OL97727W,England) Lanhydrock House (Cornwall,/authors/OL15510909A
+/works/OL97727W,Giovanni Andrea dell' Anguillara,/authors/OL15554435A
+/works/OL97727W,Francesco Turchi,/authors/OL5690581A
+/works/OL97727W,"Clarke, John",/authors/OL2019167A
+/works/OL97727W,Karl Paul Otto Korn,/authors/OL16091596A
+/works/OL97727W,H. J. Müller,/authors/OL7415925A
+/works/OL97727W,Otto Korn,/authors/OL7992028A
+/works/OL97727W,Johann Balthasar Sedkezki,/authors/OL16118004A
+/works/OL97727W,Stephen Gaselee,/authors/OL2413662A
+/works/OL97727W,H. F. B. Brett-Smith,/authors/OL2591626A
+/works/OL97727W,Pepys Library,/authors/OL6958786A
+/works/OL97727W,Raphaello Regius,/authors/OL4283646A
+/works/OL97727W,Paul Brandt,/authors/OL16217380A
+/works/OL97727W,Pierre Du Ryer,/authors/OL496978A
+/works/OL97727W,Gwilym Aneurin Tudor Davies,/authors/OL16254146A
+/works/OL97727W,"Ovid, 43 BCE-18, 43 BCE-18",/authors/OL14644324A
+/works/OL36287W,Alexandre Dumas,/authors/OL18236A
+/works/OL47087W,Publius Vergilius Maro,/authors/OL28294A
+/works/OL361246W,William Shakespeare,/authors/OL9388A
+/works/OL361246W,John Fletcher,/authors/OL114291A
+/works/OL362679W,William Shakespeare,/authors/OL9388A
+/works/OL485504W,Zane Grey,/authors/OL30350A
+/works/OL7180368W,Giovanni Boccaccio,/authors/OL2055261A
+/works/OL152161W,Harriet Beecher Stowe,/authors/OL22157A
+/works/OL258744W,William Shakespeare,/authors/OL9388A
+/works/OL26492W,Benjamin Franklin,/authors/OL26170A
+/works/OL114967W,Upton Sinclair,/authors/OL19024A
+/works/OL85891W,Bram Stoker,/authors/OL31727A
+/works/OL99522W,Edith Nesbit,/authors/OL18053A
+/works/OL258713W,William Shakespeare,/authors/OL9388A
+/works/OL267171W,Leo Tolstoy,/authors/OL26783A
+/works/OL151411W,Lewis Carroll,/authors/OL22098A
+/works/OL20844W,Stephen Crane,/authors/OL24527A
+/works/OL361466W,William Shakespeare,/authors/OL9388A
+/works/OL20874W,George Eliot,/authors/OL24528A
+/works/OL20874W,John O'Connor,/authors/OL2661860A
+/works/OL20874W,Mary Anne Evans,/authors/OL2724567A
+/works/OL20874W,Hugh Thomson,/authors/OL1478696A
+/works/OL20874W,Julius Frese,/authors/OL9193880A
+/works/OL12795W,Willa Cather,/authors/OL22583A
+/works/OL86318W,James Joyce,/authors/OL31827A
+/works/OL890896W,Oliver Goldsmith,/authors/OL78841A
+/works/OL69630W,Frances Hodgson Burnett,/authors/OL23767A
+/works/OL1253285W,Emma Orczy,/authors/OL126562A
+/works/OL362697W,William Shakespeare,/authors/OL9388A
+/works/OL455512W,Nathaniel Hawthorne,/authors/OL26681A
+/works/OL1261147W,Titus Livius,/authors/OL127331A
+/works/OL3686133W,R. D. Blackmore,/authors/OL637216A
+/works/OL733285W,Stendhal,/authors/OL2786936A
+/works/OL38663W,Joseph Conrad,/authors/OL19441A
+/works/OL2775807W,Eleanor Hodgman Porter,/authors/OL408879A
+/works/OL2775807W,Porter,/authors/OL2649309A
+/works/OL2775807W,Neil Reed,/authors/OL2658623A
+/works/OL2775807W,Lee Giles,/authors/OL8402543A
+/works/OL76350W,Gilbert Keith Chesterton,/authors/OL18524A
+/works/OL76399W,Gilbert Keith Chesterton,/authors/OL18524A
+/works/OL769120W,Church of England,/authors/OL63387A
+/works/OL769120W,J. A. Maurault,/authors/OL6390289A
+/works/OL19870W,Rudyard Kipling,/authors/OL24461A
+/works/OL1548597W,Titus Lucretius Carus,/authors/OL164746A
+/works/OL23797W,Erskine Childers,/authors/OL25918A
+/works/OL177456W,J.-P Migne,/authors/OL2098592A
+/works/OL177456W,Theodor Hopfner,/authors/OL6033574A
+/works/OL177456W,Adalbert-G. Hamman,/authors/OL6083754A
+/works/OL177456W,Ambrose,/authors/OL6008663A
+/works/OL177456W,Bernard,/authors/OL5993827A
+/works/OL1063588W,Victor Hugo,/authors/OL107571A
+/works/OL17761452W,Louisa May Alcott,/authors/OL26680A
+/works/OL69179W,Frederick Douglass,/authors/OL23684A
+/works/OL77950W,James Fenimore Cooper,/authors/OL39524A
+/works/OL468362W,F. Scott Fitzgerald,/authors/OL27349A
+/works/OL69625W,Frances Hodgson Burnett,/authors/OL23767A
+/works/OL863808W,Sir Walter Scott,/authors/OL75235A
+/works/OL99541W,Edith Nesbit,/authors/OL18053A
+/works/OL76446W,Gilbert Keith Chesterton,/authors/OL18524A
+/works/OL7095112W,Okakura Kakuzō,/authors/OL840964A
+/works/OL63871W,Washington Irving,/authors/OL19725A
+/works/OL455288W,Nathaniel Hawthorne,/authors/OL26681A
+/works/OL1230613W,Albert Camus,/authors/OL124171A
+/works/OL362698W,William Shakespeare,/authors/OL9388A
+/works/OL629052W,Karl Marx,/authors/OL48230A
+/works/OL629052W,Friedrich Engels,/authors/OL1368A
+/works/OL63996W,Washington Irving,/authors/OL19725A
+/works/OL503424W,Henryk Sienkiewicz,/authors/OL33439A
+/works/OL39360W,Virginia Woolf,/authors/OL19450A
+/works/OL137872W,Augustine of Hippo,/authors/OL22060A
+/works/OL21023686W,Thomas Hughes,/authors/OL836318A
+/works/OL21023686W,Andrew Sanders,/authors/OL2662545A
+/works/OL21023686W,Tom Brown,/authors/OL873448A
+/works/OL21023686W,Charles Swain Thomas,/authors/OL10569284A
+/works/OL21023686W,E. J. Sullivan,/authors/OL3082696A
+/works/OL21023686W,Thomas Hughes,/authors/OL359798A
+/works/OL21023686W,Thomas Thomas Hughes,/authors/OL10892756A
+/works/OL21023686W,THOMAS HUGHES,/authors/OL11576814A
+/works/OL21023686W,Louis Rhead,/authors/OL8040165A
+/works/OL21023686W,Thomas Hughes,/authors/OL5161188A
+/works/OL21023686W,Louis John Rhead,/authors/OL8028700A
+/works/OL21023686W,William Dean Howells,/authors/OL23681A
+/works/OL93227W,Dante Alighieri,/authors/OL29303A
+/works/OL644246W,Alessandro Manzoni,/authors/OL49630A
+/works/OL85047W,Honoré de Balzac,/authors/OL29097A
+/works/OL99539W,Edith Nesbit,/authors/OL18053A
+/works/OL166925W,Фёдор Достоевский,/authors/OL22242A
+/works/OL45623W,Henry Fielding,/authors/OL18298A
+/works/OL357501W,Booker T. Washington,/authors/OL8686A
+/works/OL78009W,James Fenimore Cooper,/authors/OL39524A
+/works/OL44986W,Thomas Hardy,/authors/OL18277A
+/works/OL278001W,Alexis de Tocqueville,/authors/OL30442A
+/works/OL278001W,Gustave de Beaumont,/authors/OL231595A
+/works/OL258709W,William Shakespeare,/authors/OL9388A
+/works/OL14868510W,Charles Dickens,/authors/OL24638A
+/works/OL8273964W,Aristotle,/authors/OL22105A
+/works/OL1244914W,Madame de La Fayette,/authors/OL948700A
+/works/OL1244914W,Everett Carll Ladd,/authors/OL73419A
+/works/OL1244914W,Ann Gostyn Serow,/authors/OL2685845A
+/works/OL1244914W,Thomas Sergeant Perry,/authors/OL6022424A
+/works/OL1244914W,François duc de La Rochefoucauld,/authors/OL41560A
+/works/OL1244914W,Jean Mesnard,/authors/OL132568A
+/works/OL1244914W,Jérôme Lecompte,/authors/OL9693398A
+/works/OL1244914W,H. Ashton,/authors/OL4357323A
+/works/OL1244914W,Robin Buss,/authors/OL24258A
+/works/OL1244914W,Duas Duas Columnas,/authors/OL14603527A
+/works/OL1244914W,M. Philippe Ballin,/authors/OL9306048A
+/works/OL1244914W,Selina Hastings,/authors/OL330752A
+/works/OL1244914W,Nancy Mitford,/authors/OL288327A
+/works/OL1244914W,Alba Longa,/authors/OL8340340A
+/works/OL1244914W,Rostand Breck,/authors/OL10915866A
+/works/OL1244914W,Leonard Tancock,/authors/OL2658943A
+/works/OL1244914W,Jérémy Lasseaux,/authors/OL9080856A
+/works/OL1244914W,Li yu min,/authors/OL7708264A
+/works/OL1244914W,Josep Antoni Grimalt Gomila,/authors/OL10501201A
+/works/OL1244914W,Emma Calatayud,/authors/OL10612982A
+/works/OL1244914W,Nicole d'Amonville Alegría,/authors/OL9943962A
+/works/OL1244914W,Yvonne Jocks,/authors/OL1385261A
+/works/OL1244914W,Thomas Perry,/authors/OL21825A
+/works/OL1244914W,Jules Garnier,/authors/OL5159176A
+/works/OL1244914W,A. Lamotte,/authors/OL2509927A
+/works/OL28577W,W. E. B. Du Bois,/authors/OL26460A
+/works/OL1150547W,Gaius Julius Caesar,/authors/OL7178325A
+/works/OL2772023W,Charlotte Perkins Gilman,/authors/OL408063A
+/works/OL2772023W,Hannah Wilson,/authors/OL2953226A
+/works/OL12831W,Willa Cather,/authors/OL22583A
+/works/OL733640W,Stendhal,/authors/OL2786936A
+/works/OL77970W,James Fenimore Cooper,/authors/OL39524A
+/works/OL36854W,Alexandre Dumas,/authors/OL18236A
+/works/OL1262495W,Blaise Pascal,/authors/OL127510A
+/works/OL1262495W,Philippe Sellier,/authors/OL500848A
+/works/OL1262495W,William Finlayson Trotter,/authors/OL2348908A
+/works/OL1262495W,Thomas Stearns Eliot,/authors/OL116256A
+/works/OL1262495W,Blaise Perier,/authors/OL10553442A
+/works/OL1262495W,Margival Henri,/authors/OL10680476A
+/works/OL1262495W,H. F. Stewart,/authors/OL12183820A
+/works/OL10432709W,Фёдор Достоевский,/authors/OL22242A
+/works/OL74504W,Jack London,/authors/OL44633A
+/works/OL28623W,Harriet A. Jacobs,/authors/OL26467A
+/works/OL77788W,Lucy Maud Montgomery,/authors/OL39485A
+/works/OL239940W,Vatsyāyana,/authors/OL4328A
+/works/OL863587W,Sir Walter Scott,/authors/OL75235A
+/works/OL31616714W,Sir Walter Scott,/authors/OL75235A
+/works/OL77997W,James Fenimore Cooper,/authors/OL39524A
+/works/OL1159648W,James George Frazer,/authors/OL2689875A
+/works/OL1794685W,G. A. Henty,/authors/OL215689A
+/works/OL24156W,Robert Louis Stevenson,/authors/OL25963A
+/works/OL14868771W,Charles Dickens,/authors/OL24638A
+/works/OL14868771W,Pedro Tena,/authors/OL9163357A
+/works/OL455489W,Nathaniel Hawthorne,/authors/OL26681A
+/works/OL848771W,Luís de Camões,/authors/OL73347A
+/works/OL848771W,Souza Botelho,/authors/OL12405770A
+/works/OL1158921W,Charles Baudelaire,/authors/OL117429A
+/works/OL485527W,Zane Grey,/authors/OL30350A
+/works/OL267933W,Margaret Mitchell,/authors/OL151749A
+/works/OL1112413W,"Margaret Cavendish, Duchess of Newcastle",/authors/OL114329A
+/works/OL29970W,Louisa May Alcott,/authors/OL26680A
+/works/OL17531W,H. Rider Haggard,/authors/OL23326A
+/works/OL36738W,Alexandre Dumas,/authors/OL18236A
+/works/OL36738W,Auguste Maquet,/authors/OL2529442A
+/works/OL36738W,Auguste Maquet,/authors/OL2529442A
+/works/OL509889W,Ford Madox Ford,/authors/OL33842A
+/works/OL8300174W,Charles Dickens,/authors/OL24638A
+/works/OL8300174W,Eileen Warren Norris,/authors/OL11082328A
+/works/OL24166W,Robert Louis Stevenson,/authors/OL25963A
+/works/OL63893W,Washington Irving,/authors/OL19725A
+/works/OL284420W,Alexander Hamilton,/authors/OL363754A
+/works/OL284420W,James Madison,/authors/OL240767A
+/works/OL284420W,John Jay,/authors/OL936567A
+/works/OL65430W,Kate Chopin,/authors/OL35183A
+/works/OL12832W,Willa Cather,/authors/OL22583A
+/works/OL24161W,Robert Louis Stevenson,/authors/OL25963A
+/works/OL93568W,David Hume,/authors/OL29349A
+/works/OL22364W,Samuel Butler,/authors/OL24761A
+/works/OL413674W,Mark Twain,/authors/OL18319A
+/works/OL8444981W,Emma Orczy,/authors/OL126562A
+/works/OL502943W,Torquato Tasso,/authors/OL33406A
+/works/OL502943W,Marzio Pieri,/authors/OL752105A
+/works/OL2521179W,Plutarch,/authors/OL58120A
+/works/OL20165W,Rudyard Kipling,/authors/OL24461A
+/works/OL63862W,Washington Irving,/authors/OL19725A
+/works/OL45109W,Daniel Defoe,/authors/OL18283A
+/works/OL259017W,William Shakespeare,/authors/OL9388A
+/works/OL503861W,Petronius,/authors/OL33452A
+/works/OL503861W,Vittorio de Simone,/authors/OL15066257A
+/works/OL1797749W,Joseph Smith Fletcher,/authors/OL215843A
+/works/OL262455W,Arthur Conan Doyle,/authors/OL161167A
+/works/OL849186W,Mary Wollstonecraft,/authors/OL73405A
+/works/OL551668W,Edmond Rostand,/authors/OL39281A
+/works/OL20170W,Rudyard Kipling,/authors/OL24461A
+/works/OL39379W,Virginia Woolf,/authors/OL19450A
+/works/OL152238W,Charlotte Perkins Gilman,/authors/OL408063A
+/works/OL152238W,Sajad Hussain,/authors/OL10042951A
+/works/OL77559W,Thomas Bulfinch,/authors/OL39464A
+/works/OL743333W,Olaudah Equiano,/authors/OL60550A
+/works/OL59979W,Joshua Slocum,/authors/OL31371A
+/works/OL77775W,Lucy Maud Montgomery,/authors/OL39485A
+/works/OL1086528W,"Montaigne, Michel de",/authors/OL112816A
+/works/OL266178W,Anne Frank,/authors/OL446842A
+/works/OL244537W,孙武 (Sun Tzu),/authors/OL30553A
+/works/OL43024W,James Allen,/authors/OL9777A
+/works/OL54059W,Mark Twain,/authors/OL18319A
+/works/OL527464W,Napoleon Hill,/authors/OL37117A
+/works/OL891636W,P. T. Barnum,/authors/OL78901A
+/works/OL891636W,P. T. Barnum,/authors/OL13230235A
+/works/OL891636W,John Woods,/authors/OL1364029A
+/works/OL3920712W,Russell Herman Conwell,/authors/OL714046A
+/works/OL3920712W,Robert Shackleton - undifferentiated,/authors/OL1018943A
+/works/OL3920712W,John Wanamaker,/authors/OL2428183A
+/works/OL3920712W,Robert Collier,/authors/OL5833619A
+/works/OL3920712W,John Wanamaker,/authors/OL9098848A
+/works/OL8165007W,George S. Clason,/authors/OL2280043A
+/works/OL1868441W,Thorstein Veblen,/authors/OL223707A
+/works/OL4418043W,"Ford, Henry",/authors/OL874199A
+/works/OL4418043W,Henry Ford,/authors/OL2691017A
+/works/OL4418043W,Samuel Crowther,/authors/OL162004A
+/works/OL4418043W,"Henry, Ford",/authors/OL2993062A
+/works/OL4418043W,Ford Henry 1863-1947,/authors/OL9099325A
+/works/OL4418043W,Mrs Henry Ford,/authors/OL9189152A
+/works/OL4418043W,E. Kalita,/authors/OL10869702A
+/works/OL4418043W,"Ford, Henry, Crowther, Samuel",/authors/OL11493894A
+/works/OL4418043W,Henry Henry Ford,/authors/OL14439029A
+/works/OL4418043W,Samuel Crowther,/authors/OL6005533A
+/works/OL2041069W,Charles F. Haanel,/authors/OL247220A
+/works/OL2041069W,Ruth L. Miller,/authors/OL2976231A
+/works/OL2041069W,Donald Gordon Carty,/authors/OL2966129A
+/works/OL2041069W,Mauricio Chaves Mesén,/authors/OL7170684A
+/works/OL2041069W,Helmar Rudolph,/authors/OL14315663A
+/works/OL2041069W,Joe Vitale,/authors/OL1430176A
+/works/OL2041069W,Oliver Jesberger,/authors/OL14496031A
+/works/OL76827W,Adam Smith,/authors/OL39302A
+/works/OL11114078W,United States. Congress. Senate. Committee on Territories,/authors/OL4637321A
+/works/OL259549W,Alexandre Dumas,/authors/OL18236A
+/works/OL259549W,Jean Pierre Félicien Mallefille,/authors/OL2313697A
+/works/OL48136W,Carter Godwin Woodson,/authors/OL21231A
+/works/OL48136W,George G.M. James,/authors/OL8592729A
+/works/OL527383W,Napoleon Hill,/authors/OL37117A
+/works/OL259619W,Beryl T. Atkins,/authors/OL2622306A
+/works/OL259619W,HarperCollins,/authors/OL2622349A
+/works/OL259619W,Alain Duval,/authors/OL2622419A
+/works/OL259619W,Robert Collins - undifferentiated,/authors/OL2518732A
+/works/OL259619W,Collectif,/authors/OL3113071A
+/works/OL259619W,Robert Staff,/authors/OL3145320A
+/works/OL259619W,Frances Ilingworth,/authors/OL3145323A
+/works/OL259619W,Collins-Robert,/authors/OL3435484A
+/works/OL259619W,Collins Robert Staff,/authors/OL3532175A
+/works/OL259619W,Staff of Dictionnaires Robert,/authors/OL3532649A
+/works/OL259619W,Rosemary Milne,/authors/OL2632524A
+/works/OL259619W,Pierre-Henri Cousin,/authors/OL2622305A
+/works/OL259619W,Helene M. A. Lewis,/authors/OL2632525A
+/works/OL259619W,Lorna A. Sinclair,/authors/OL2632526A
+/works/OL259619W,Renee O. Birks,/authors/OL2632527A
+/works/OL259619W,Marie-Noelle Lamy,/authors/OL2632528A
+/works/OL259619W,B. T. S. Atkins,/authors/OL5124480A
+/works/OL259619W,Paul Robert,/authors/OL1016828A
+/works/OL259619W,Collins,/authors/OL2621505A
+/works/OL259619W,Collins Publishers,/authors/OL2623006A
+/works/OL259619W,Rosemary C. Milne,/authors/OL2622420A
+/works/OL259619W,Michela Clari,/authors/OL2622304A
+/works/OL259619W,Martyn Back,/authors/OL3145272A
+/works/OL259619W,Jean-François Allain,/authors/OL3145273A
+/works/OL259619W,Collectif Lorna Knight,/authors/OL3145274A
+/works/OL259619W,T,/authors/OL3371063A
+/works/OL259619W,-,/authors/OL2674344A
+/works/OL3472215W,Edwin Lefèvre,/authors/OL578783A
+/works/OL3472215W,Price Tim,/authors/OL7982930A
+/works/OL3472215W,Roger Lowenstein,/authors/OL8131845A
+/works/OL3472215W,Richard Richard Wyckoff,/authors/OL11295504A
+/works/OL3472215W,Richard D. Wyckoff,/authors/OL3126734A
+/works/OL3472215W,Richard D. Wyckoff,/authors/OL13119308A
+/works/OL1881226W,Jerry J. Weygandt,/authors/OL225203A
+/works/OL2629977W,Stephen R. Covey,/authors/OL383159A
+/works/OL1369822W,United States. Bureau of the Census,/authors/OL140127A
+/works/OL11316174W,United States. Congress. Senate. Committee on Education and Labor.,/authors/OL1211013A
+/works/OL278022W,Steven D. Levitt,/authors/OL1453058A
+/works/OL278022W,Stephen J. Dubner,/authors/OL6820538A
+/works/OL120672W,Claude M. Bristol,/authors/OL1237592A
+/works/OL2392324W,Brian Tracy,/authors/OL327356A
+/works/OL16085155W,Walter Isaacson,/authors/OL832299A
+/works/OL1868458W,Thorstein Veblen,/authors/OL223707A
+/works/OL273184W,Benjamin Graham,/authors/OL69672A
+/works/OL1968368W,Robert Greene,/authors/OL236414A
+/works/OL58233W,Kenneth C. Laudon,/authors/OL34717A
+/works/OL64843W,Edward G. Martin,/authors/OL34963A
+/works/OL64843W,Charles S. Parker,/authors/OL36476A
+/works/OL64843W,Charles E. Kee,/authors/OL480508A
+/works/OL2475103W,Arthur Hailey,/authors/OL345358A
+/works/OL1532804W,Andrew Carnegie,/authors/OL162596A
+/works/OL5749849W,Malcolm Gladwell,/authors/OL1398754A
+/works/OL272920W,Peter F. Drucker,/authors/OL4345625A
+/works/OL272920W,Joseph A. Maciariello,/authors/OL717679A
+/works/OL272920W,Jim Collins,/authors/OL1802361A
+/works/OL272920W,Tim Andres Pabon,/authors/OL8009750A
+/works/OL272920W,Zachary First,/authors/OL9348680A
+/works/OL1295306W,Joseph Alois Schumpeter,/authors/OL131442A
+/works/OL17930368W,James Clear,/authors/OL7422948A
+/works/OL15052267W,Stephen Haag,/authors/OL393878A
+/works/OL43413999W,Simone de Beauvoir,/authors/OL63285A
+/works/OL43413999W,Patrick O'Brian,/authors/OL24805A
+/works/OL43413999W,José Bianco,/authors/OL9176231A
+/works/OL43413999W,Joan Oliver,/authors/OL5047199A
+/works/OL43413999W,Margarete Kraft,/authors/OL1882394A
+/works/OL3353439W,Timothy Ferriss,/authors/OL2865846A
+/works/OL1878267W,Daniel Goleman,/authors/OL224907A
+/works/OL1974749W,James M. Kouzes,/authors/OL237290A
+/works/OL1974749W,Barry Z. Posner,/authors/OL2648679A
+/works/OL1974749W,Elaine Biech,/authors/OL218730A
+/works/OL1974749W,Barry Posner,/authors/OL4148975A
+/works/OL11375139W,Barbara Taylor Bradford,/authors/OL20987A
+/works/OL10833891W,United States. Congress. Senate. Committee on Agriculture and Forestry,/authors/OL4521847A
+/works/OL3863974W,Arthur Quiller-Couch,/authors/OL694360A
+/works/OL274337W,Peter F. Drucker,/authors/OL4345625A
+/works/OL3359455W,Lee G. Bolman,/authors/OL545889A
+/works/OL8921343W,The Arbinger Institute,/authors/OL3080130A
+/works/OL8921343W,Dick Ruhe,/authors/OL3010393A
+/works/OL272925W,Peter F. Drucker,/authors/OL4345625A
+/works/OL2693772W,"Perkins, John",/authors/OL393705A
+/works/OL2693772W,John Perkins,/authors/OL1542161A
+/works/OL2693772W,John Perkins,/authors/OL6078930A
+/works/OL2693772W,"Perkins, John",/authors/OL919011A
+/works/OL1868425W,Thorstein Veblen,/authors/OL223707A
+/works/OL274336W,Peter F. Drucker,/authors/OL4345625A
+/works/OL1980606W,Jody Blazek,/authors/OL238206A
+/works/OL5749847W,Malcolm Gladwell,/authors/OL1398754A
+/works/OL485408W,Zane Grey,/authors/OL30350A
+/works/OL273188W,Benjamin Graham,/authors/OL69672A
+/works/OL273188W,David Dodd,/authors/OL527481A
+/works/OL273188W,David Dodd,/authors/OL5533289A
+/works/OL273188W,Seth Klarman,/authors/OL12337306A
+/works/OL21077843W,M. Ronald Buckley,/authors/OL2650690A
+/works/OL21077843W,Jonathon R. B. Halbesleben,/authors/OL6742633A
+/works/OL21077843W,Anthony R. Wheeler,/authors/OL8064803A
+/works/OL1369815W,United States. Bureau of the Census,/authors/OL140127A
+/works/OL15723135W,John le Carré,/authors/OL2101074A
+/works/OL9800249W,Financial Training Company,/authors/OL3785967A
+/works/OL2720606W,Donald Trump,/authors/OL398175A
+/works/OL2720606W,Meredith McIver,/authors/OL2730315A
+/works/OL3407905W,Earl Nightingale,/authors/OL559179A
+/works/OL3407905W,Nightingale,/authors/OL2866902A
+/works/OL20194516W,Amy S. Kinser,/authors/OL7325319A
+/works/OL20194516W,Eric Kinser,/authors/OL7652683A
+/works/OL20194516W,Jennifer Paige Nightingale,/authors/OL7652684A
+/works/OL53677W,Bill Gates,/authors/OL34537A
+/works/OL53677W,Collins Hemingway,/authors/OL2658294A
+/works/OL17825802W,Phil Knight,/authors/OL6787957A
+/works/OL2010893W,Robert T. Kiyosaki,/authors/OL242220A
+/works/OL2010893W,Sharon L. Lechter,/authors/OL2711033A
+/works/OL3295030W,Nassim Nicholas Taleb,/authors/OL538956A
+/works/OL3295030W,David Chandler,/authors/OL7463233A
+/works/OL8414329W,IBM Redbooks,/authors/OL2805850A
+/works/OL532896W,Louis E. Boone,/authors/OL37561A
+/works/OL532896W,David L. Kurtz,/authors/OL392799A
+/works/OL1961996W,"Morris, Edmund",/authors/OL1392726A
+/works/OL1961996W,Edmund Morris,/authors/OL5998520A
+/works/OL1961996W,Morris Edmund Morris,/authors/OL10647252A
+/works/OL1961996W,Ralph C Miller,/authors/OL3834858A
+/works/OL1961996W,Robert Plamondon,/authors/OL8031180A
+/works/OL1961996W,"Roberts, Isaac Phillips",/authors/OL2406723A
+/works/OL1961996W,Lynn R. Miller,/authors/OL61168A
+/works/OL1961996W,Rebecca Perkins,/authors/OL8232760A
+/works/OL1961996W,Edmund Morris,/authors/OL235524A
+/works/OL1961996W,Isaac Phillips Roberts,/authors/OL6014274A
+/works/OL20810149W,Amy Kinser,/authors/OL6995893A
+/works/OL20707676W,Bing-lian Liu,/authors/OL7867744A
+/works/OL20707676W,Shao-ju Lee,/authors/OL7867745A
+/works/OL20707676W,Jian-hua Xiao,/authors/OL7867746A
+/works/OL20707676W,Ling Wang,/authors/OL3122179A
+/works/OL20707676W,Zhi-lun Jiao,/authors/OL7867747A
+/works/OL2673378W,Harold Kerzner,/authors/OL390077A
+/works/OL14909866W,Steven D. Levitt,/authors/OL1453058A
+/works/OL14909866W,Stephen J. Dubner,/authors/OL6820538A
+/works/OL278197W,Paul Mladjenovic,/authors/OL2631954A
+/works/OL8467198W,Francis Buttle,/authors/OL2825824A
+/works/OL3875841W,William Walker Atkinson,/authors/OL697822A
+/works/OL7299949W,Henry Williams Domett,/authors/OL2141584A
+/works/OL7299949W,Henry W. Domett,/authors/OL7460113A
+/works/OL4311501W,Richard W. Paul,/authors/OL2650792A
+/works/OL4311501W,Linda Elder,/authors/OL1431658A
+/works/OL2627166W,Alfred Marshall,/authors/OL382777A
+/works/OL30405352W,Daniel Defoe,/authors/OL18283A
+/works/OL2010894W,Robert T. Kiyosaki,/authors/OL242220A
+/works/OL2010894W,Sharon L. Lechter,/authors/OL2711033A
+/works/OL15830330W,Marsha Collier,/authors/OL1480541A
+/works/OL15830330W,Roland Woerner,/authors/OL35825A
+/works/OL531097W,O. C. Ferrell,/authors/OL37425A
+/works/OL531097W,Geoffrey Hirt,/authors/OL2635556A
+/works/OL531097W,Geoffrey A. Hirt,/authors/OL227548A
+/works/OL531097W,Linda Ferrell,/authors/OL2640453A
+/works/OL274330W,Peter F. Drucker,/authors/OL4345625A
+/works/OL4091759W,Chris Anderson,/authors/OL766383A
+/works/OL2634086W,Thomas J. Peters,/authors/OL383793A
+/works/OL2634086W,Tom Peters,/authors/OL777772A
+/works/OL2634086W,T Y PETERS,/authors/OL2686482A
+/works/OL2634086W,Tom Peters,/authors/OL6345645A
+/works/OL2634086W,T Peters,/authors/OL12795589A
+/works/OL1854816W,Robin S. Sharma,/authors/OL221968A
+/works/OL5876837W,Debra Johnson,/authors/OL1447690A
+/works/OL5876837W,Debra Johnson,/authors/OL6217544A
+/works/OL19884709W,Stuart A. Klugman,/authors/OL7574441A
+/works/OL762827W,Harold Adams Innis,/authors/OL62637A
+/works/OL762827W,Harold A. Innis,/authors/OL7426221A
+/works/OL762827W,Harold A. Innis,/authors/OL7745623A
+/works/OL762827W,Arthur J. Ray,/authors/OL275372A
+/works/OL762827W,Harold Adams Innis,/authors/OL9204519A
+/works/OL762827W,Innis H A,/authors/OL12520060A
+/works/OL1962169W,Tony Proctor,/authors/OL235541A
+/works/OL3538180W,Kim Klein,/authors/OL593896A
+/works/OL15173871W,Greg Harvey,/authors/OL35370A
+/works/OL15173871W,Martina Hesse-Hujber,/authors/OL4037660A
+/works/OL15173871W,Sabine Lambrich,/authors/OL7205838A
+/works/OL30695W,Geoffrey A. Moore,/authors/OL27614A
+/works/OL5749848W,Malcolm Gladwell,/authors/OL1398754A
+/works/OL272921W,Peter F. Drucker,/authors/OL4345625A
+/works/OL758362W,Gary B. Shelly,/authors/OL62134A
+/works/OL9450331W,Alice Schroeder,/authors/OL16825686A
+/works/OL7957316W,Inc. Wordware Pub.,/authors/OL2655160A
+/works/OL7957316W,Leonard Paul Kubiak,/authors/OL6148840A
+/works/OL6907462W,Peter Norton,/authors/OL1911299A
+/works/OL35786510W,"Infante-Reyes, Jenny, Jr.",/authors/OL12936185A
+/works/OL35786510W,Les Brown,/authors/OL2491828A
+/works/OL18574407W,Ronald J. Ebert,/authors/OL390259A
+/works/OL19859861W,Marc J. Epstein,/authors/OL245640A
+/works/OL19859861W,John Y. Lee,/authors/OL75765A
+/works/OL1532870W,Andrew Carnegie,/authors/OL162596A
+/works/OL19832673W,Witold Abramowicz,/authors/OL2682898A
+/works/OL2441976W,Robert Jacob Alexander Skidelsky,/authors/OL337948A
+/works/OL2441976W,Robert Skidelsky,/authors/OL2657967A
+/works/OL2441976W,Robert Skidelsky,/authors/OL4399748A
+/works/OL1951782W,Adrian Sargeant,/authors/OL234077A
+/works/OL3472216W,Edwin Lefèvre,/authors/OL578783A
+/works/OL13620420W,Jeff Jarvis,/authors/OL6478160A
+/works/OL13620420W,Silvia Cobo Juárez,/authors/OL12719155A
+/works/OL13620420W,Silvia Cobo Juárez,/authors/OL12719156A
+/works/OL1878297W,Daniel Goleman,/authors/OL224907A
+/works/OL2645732W,Hossein Bidgoli,/authors/OL385634A
+/works/OL17062332W,Naomi Klein,/authors/OL1510013A
+/works/OL1837566W,Roger Drummer Fisher,/authors/OL220090A
+/works/OL1837566W,Bruce Patton,/authors/OL2658259A
+/works/OL1837566W,William Ury,/authors/OL25374A
+/works/OL5362125W,Taylor Caldwell,/authors/OL1234731A
+/works/OL274332W,Peter F. Drucker,/authors/OL4345625A
+/works/OL34043578W,Parthiv Shah,/authors/OL6965343A
+/works/OL34043578W,Dan S. Kennedy,/authors/OL6950386A
+/works/OL11504530W,United States. Congress. Senate. Committee on Immigration,/authors/OL4836337A
+/works/OL3295029W,Nassim Nicholas Taleb,/authors/OL538956A
+/works/OL19801008W,David Lewin,/authors/OL2665007A
+/works/OL19801008W,Bruce E. Kaufman,/authors/OL35289A
+/works/OL17892614W,John Carreyrou,/authors/OL7421376A
+/works/OL6048509W,James R. Hitchner,/authors/OL1522810A
+/works/OL27847391W,Erik Seversen,/authors/OL9800950A
+/works/OL24784416W,Jordan Adler,/authors/OL7541185A
+/works/OL24784416W,Frazer Brookes,/authors/OL9347832A
+/works/OL17579303W,Greg Harvey,/authors/OL35370A
+/works/OL17579303W,Sabine Lambrich,/authors/OL7205838A
+/works/OL20914044W,Donald Scotten,/authors/OL7978760A
+/works/OL20679999W,Mohammad S. Obaidat,/authors/OL3230746A
+/works/OL20679999W,Joaquim Filipe,/authors/OL7202580A
+/works/OL5749846W,Malcolm Gladwell,/authors/OL1398754A
+/works/OL2010892W,Robert T. Kiyosaki,/authors/OL242220A
+/works/OL2010892W,Sharon L. Lechter,/authors/OL2711033A
+/works/OL2698457W,Martin S. Fridson,/authors/OL394397A
+/works/OL103552W,Anthony Mancuso,/authors/OL24213A
+/works/OL103552W,Nolo,/authors/OL2947412A
+/works/OL15188988W,Andrew Ross Sorkin,/authors/OL6729654A
+/works/OL1835386W,Patrick Lencioni,/authors/OL219764A
+/works/OL9290241W,Robert Greene,/authors/OL236414A
+/works/OL28043496W,Francis J. Hopcroft,/authors/OL860094A
+/works/OL28043496W,Abdulaziz I. Alturier,/authors/OL10461140A
+/works/OL45298W,Daniel Defoe,/authors/OL18283A
+/works/OL20045731W,Uma Sekaran,/authors/OL772081A
+/works/OL19832693W,Boris Shishkov,/authors/OL7304986A
+/works/OL1369812W,United States. Bureau of the Census,/authors/OL140127A
+/works/OL1866348W,Ricky W. Griffin,/authors/OL223415A
+/works/OL19832674W,Witold Abramowicz,/authors/OL2682898A
+/works/OL20816891W,Robert S. Kemp,/authors/OL1096375A
+/works/OL13806374W,Simon Sinek,/authors/OL6645079A
+/works/OL3936258W,Richard H. Thaler,/authors/OL717241A
+/works/OL3936258W,Cass R. Sunstein,/authors/OL234141A
+/works/OL282391W,Kerry Patterson,/authors/OL2636524A
+/works/OL282391W,Joseph Grenny,/authors/OL2636525A
+/works/OL282391W,Ron McMillan,/authors/OL2636526A
+/works/OL282391W,Al Switzler,/authors/OL2636527A
+/works/OL8037866W,Princeton Review,/authors/OL2675576A
+/works/OL19744000W,Ichirō Kishimi,/authors/OL7536525A
+/works/OL19744000W,Fumitake Koga,/authors/OL8001807A
+/works/OL3518429W,Wilfrid Sheed,/authors/OL589051A
+/works/OL3518429W,Wilfrid Sheed,/authors/OL12767601A
+/works/OL3518429W,Gerald Howard,/authors/OL2748477A
+/works/OL20820046W,Mehmet Huseyin Bilgin,/authors/OL7852781A
+/works/OL20820046W,Hakan Danis,/authors/OL7852782A
+/works/OL20820046W,Ender Demir,/authors/OL7852783A
+/works/OL20820046W,Ahmet Faruk Aysan,/authors/OL7949335A
+/works/OL1618052W,Daniel Knower,/authors/OL177385A
+/works/OL1618012W,Walter Colton,/authors/OL177377A
+/works/OL3498124W,William J. O'Neil,/authors/OL584401A
+/works/OL8208697W,Marno Verbeek,/authors/OL2732202A
+/works/OL1821223W,David Pressman,/authors/OL218346A
+/works/OL6048508W,James R. Hitchner,/authors/OL1522810A
+/works/OL2734279W,Jack Welch,/authors/OL400657A
+/works/OL103557W,Anthony Mancuso,/authors/OL24213A
+/works/OL30691W,Geoffrey A. Moore,/authors/OL27614A
+/works/OL1618601W,Alonzo Delano,/authors/OL177465A
+/works/OL20319944W,Mary Anne Poatsy,/authors/OL2652756A
+/works/OL20319944W,Keith Mulbery,/authors/OL247267A
+/works/OL20319944W,Jason Davidson,/authors/OL1435100A
+/works/OL20319944W,Robert T. Grauer,/authors/OL32678A
+/works/OL2720608W,Donald Trump,/authors/OL398175A
+/works/OL2720608W,Bill Zanker,/authors/OL3353042A
+/works/OL6442847W,Robert C. Appleby,/authors/OL1708216A
+/works/OL2721823W,Peter F. Drucker,/authors/OL4345625A
+/works/OL2392330W,Brian Tracy,/authors/OL327356A
+/works/OL1879162W,Donald A. Norman,/authors/OL224976A
+/works/OL8414328W,IBM Redbooks,/authors/OL2805850A
+/works/OL28973W,James A. O'Brien,/authors/OL26542A
+/works/OL25474748W,K. C. Creative,/authors/OL9626654A
+/works/OL236051W,S. W. Crittenden,/authors/OL2517016A
+/works/OL36856944W,Julie Jackson-Forsberg,/authors/OL10042668A
+/works/OL36856944W,Defy Ventures Inc.,/authors/OL10042667A
+/works/OL39151361W,Francis Hopcroft,/authors/OL7646665A
+/works/OL39151361W,Varatyong Tariyo,/authors/OL10461172A
+/works/OL1865014W,William Stallings,/authors/OL223256A
+/works/OL20814480W,David M. Kroenke,/authors/OL578323A
+/works/OL20015555W,Ken Bluttman,/authors/OL1396367A
+/works/OL24324083W,Jacques Bastien,/authors/OL2301601A
+/works/OL24324083W,Dahcia Lyons-Bastien,/authors/OL9149371A
+/works/OL24324083W,Wendi Hendra Saputra,/authors/OL9149372A
+/works/OL530338W,William M. Pride,/authors/OL37393A
+/works/OL15184542W,Alan Barker,/authors/OL2178985A
+/works/OL1869672W,Russell Wild,/authors/OL223850A
+/works/OL5827037W,Mitch Anthony,/authors/OL1428099A
+/works/OL1866938W,Lou Adler,/authors/OL223516A
+/works/OL3485078W,"Townsend, Robert",/authors/OL581511A
+/works/OL3485078W,Robert Townsend,/authors/OL1386621A
+/works/OL3485078W,R. Townsend,/authors/OL2836840A
+/works/OL3485078W,ROBERT TOWNSEND,/authors/OL3474256A
+/works/OL13111W,Frederick W. Daily,/authors/OL22621A
+/works/OL13111W,Bethany K. Laurence,/authors/OL2968101A
+/works/OL8552971W,Rob Gifford,/authors/OL2865798A
+/works/OL15170814W,John Walkenbach,/authors/OL28550A
+/works/OL8423528W,Chip Heath,/authors/OL2812382A
+/works/OL8423528W,Dan Heath,/authors/OL2812383A
+/works/OL8423528W,ʻAlizah Raʻanan,/authors/OL15208937A
+/works/OL4479438W,Judith H. McQuown,/authors/OL893860A
+/works/OL15168112W,Jason Fried,/authors/OL2804440A
+/works/OL15168112W,David Heinemeier Hansson,/authors/OL7618544A
+/works/OL1966483W,Richard Dawkins,/authors/OL236174A
+/works/OL15016965W,Daniel H. Pink,/authors/OL1509544A
+/works/OL17796380W,Scott Galloway,/authors/OL7401030A
+/works/OL17796380W,Scott Galloway,/authors/OL458937A
+/works/OL17796380W,GALLOWAY  SCOTT,/authors/OL9250139A
+/works/OL1974414W,Ralph R. Roberts,/authors/OL237235A
+/works/OL1974414W,Joseph Kraynak,/authors/OL8200358A
+/works/OL1974414W,Ralph Roberts,/authors/OL4891442A
+/works/OL16806686W,Gene Kim,/authors/OL3030720A
+/works/OL16806686W,Kevin Behr,/authors/OL3030719A
+/works/OL16806686W,George Spafford,/authors/OL3030721A
+/works/OL8001364W,David Grant,/authors/OL2662977A
+/works/OL28972W,James A. O'Brien,/authors/OL26542A
+/works/OL58231W,Kenneth C. Laudon,/authors/OL34717A
+/works/OL58231W,Michael Banino,/authors/OL2633530A
+/works/OL58231W,Evan Kantor,/authors/OL2633529A
+/works/OL58231W,Arron Mendelsohn,/authors/OL2634325A
+/works/OL2463051W,Eliyahu M. Goldratt,/authors/OL2794070A
+/works/OL2463051W,Jeff Cox,/authors/OL2710924A
+/works/OL2463051W,Ensemble cast,/authors/OL7983758A
+/works/OL2463051W,Dwight Jon Zimmerman,/authors/OL497472A
+/works/OL10726053W,United States. Dept. of the Treasury.,/authors/OL154976A
+/works/OL3936523W,John G. Burch,/authors/OL717334A
+/works/OL3936523W,G. Grudnitski,/authors/OL3321299A
+/works/OL1904622W,John R. Schermerhorn,/authors/OL228002A
+/works/OL21392865W,Leonard Jessup,/authors/OL2652897A
+/works/OL21392865W,Joseph Valacich,/authors/OL2652682A
+/works/OL20810104W,John Zietlow,/authors/OL2740873A
+/works/OL20810104W,Terry Maness,/authors/OL7942273A
+/works/OL20810104W,Matthew Hill,/authors/OL13952009A
+/works/OL20600W,Jonathan Swift,/authors/OL24522A
+/works/OL503666W,Miguel de Cervantes Saavedra,/authors/OL66452A
+/works/OL362702W,William Shakespeare,/authors/OL9388A
+/works/OL93082W,Dante Alighieri,/authors/OL29303A
+/works/OL77746W,Lucy Maud Montgomery,/authors/OL39485A
+/works/OL55649W,Henry David Thoreau,/authors/OL19690A
+/works/OL69178W,Frederick Douglass,/authors/OL23684A
+/works/OL78871W,Solomon Northup,/authors/OL39732A
+/works/OL86320W,James Joyce,/authors/OL31827A
+/works/OL362685W,William Shakespeare,/authors/OL9388A
+/works/OL19842W,Rudyard Kipling,/authors/OL24461A
+/works/OL1527356W,Carlo Collodi,/authors/OL162098A
+/works/OL1527356W,Enrico Mazzanti,/authors/OL10030511A
+/works/OL1527356W,Gioia Fiammenghi,/authors/OL2660065A
+/works/OL1527356W,Charles Copeland,/authors/OL6014133A
+/works/OL1527356W,Patti Mortensen,/authors/OL7554509A
+/works/OL1527356W,Margo Lundell,/authors/OL406175A
+/works/OL1527356W,Stephanie Laslett,/authors/OL365010A
+/works/OL1527356W,Sidney G. Firman,/authors/OL8180929A
+/works/OL1527356W,Carlo Chiostri,/authors/OL9656602A
+/works/OL1527356W,C. Collodi,/authors/OL9165432A
+/works/OL1527356W,Maria Czedik-Eysenberg,/authors/OL3142407A
+/works/OL1527356W,Leslie H. Morrill,/authors/OL6969249A
+/works/OL1527356W,W. S. Craig,/authors/OL5554560A
+/works/OL1527356W,GraphicBooks,/authors/OL9143572A
+/works/OL1527356W,Katie Dicker,/authors/OL3288225A
+/works/OL1527356W,Stephanie Dragone,/authors/OL10065001A
+/works/OL1527356W,David Cutts,/authors/OL201197A
+/works/OL1527356W,Oscar Weigle,/authors/OL1146870A
+/works/OL1527356W,Walter S. Cramp,/authors/OL10083978A
+/works/OL1527356W,Mary Alice Murray,/authors/OL10083979A
+/works/OL1527356W,C. Mazzanti,/authors/OL10083980A
+/works/OL1527356W,Louise R. Bull,/authors/OL10094900A
+/works/OL1527356W,Maria L. Kirk,/authors/OL8335368A
+/works/OL1527356W,Charles Folkard,/authors/OL10096744A
+/works/OL1527356W,Chiesa Della,/authors/OL10201758A
+/works/OL1527356W,Jacopo Gorini,/authors/OL8349057A
+/works/OL1527356W,Carol Chiesa,/authors/OL14287772A
+/works/OL1527356W,Alice Carsey,/authors/OL6061328A
+/works/OL1527356W,Tranzlaty,/authors/OL14722600A
+/works/OL1527356W,Ancient Ink Press,/authors/OL16570664A
+/works/OL1527356W,W. T. Robinson,/authors/OL3084108A
+/works/OL1527356W,Carol Della Chiesa,/authors/OL2307162A
+/works/OL1527356W,Shelia Lane,/authors/OL3811400A
+/works/OL1527356W,Marion Kemp,/authors/OL2764772A
+/works/OL1527356W,L. Frank Baum,/authors/OL23431A
+/works/OL1527356W,Roger Grass,/authors/OL9656601A
+/works/OL1527356W,F. Chiappelli,/authors/OL10038246A
+/works/OL1527356W,G. Vagnelli,/authors/OL10038247A
+/works/OL1527356W,Mary Murray,/authors/OL2693669A
+/works/OL1527356W,Soren Filipski,/authors/OL10273360A
+/works/OL1527356W,Carol Della Chiesa,/authors/OL8069600A
+/works/OL1527356W,J. M. Barrie,/authors/OL26997A
+/works/OL1527356W,James Palmer,/authors/OL6017482A
+/works/OL1527356W,Frank La Marra,/authors/OL11265024A
+/works/OL1527356W,Alice Carsby,/authors/OL14651177A
+/works/OL1527356W,Emilio Goggio,/authors/OL15712092A
+/works/OL1527356W,Attilio Mussino,/authors/OL9106455A
+/works/OL1527356W,Lewis Carroll,/authors/OL22098A
+/works/OL1527356W,Nora Rutanen,/authors/OL16681572A
+/works/OL1527356W,Kirjalito (yhtiö),/authors/OL16655331A
+/works/OL1527356W,Marjatta Kurenniemi,/authors/OL16674286A
+/works/OL1527356W,Tammi (yhtiö),/authors/OL16652499A
+/works/OL1527356W,Rafael Calleja,/authors/OL6629814A
+/works/OL1527356W,E. T. Griffiths,/authors/OL15337672A
+/works/OL1527356W,Ivor Owen,/authors/OL1887584A
+/works/OL1527356W,徐亞倩,/authors/OL15647585A
+/works/OL1527356W,Antonio José Restrepo,/authors/OL5882535A
+/works/OL1527356W,Maija Halonen,/authors/OL16683335A
+/works/OL1527356W,Maij Halonen,/authors/OL16683336A
+/works/OL1527356W,"Karisto, kustannusosakeyhtiö",/authors/OL16651998A
+/works/OL1527356W,Pdraig Ó Buachalla,/authors/OL3810705A
+/works/OL1527356W,Franco STAINO,/authors/OL12909662A
+/works/OL1527356W,Emily Gray,/authors/OL7172858A
+/works/OL1527356W,Stella Gurney,/authors/OL1435769A
+/works/OL1527356W,Collodi,/authors/OL10347298A
+/works/OL1527356W,et al Bob Blaisdell,/authors/OL11584092A
+/works/OL1527356W,Collodi Charles,/authors/OL12238484A
+/works/OL1527356W,Translated from the Romanian By Andreea Gheorghitoiu; Illustreted By Val Munteanu,/authors/OL12515401A
+/works/OL1527356W,Charles Collodi,/authors/OL11515417A
+/works/OL1527356W,C. Collidi,/authors/OL12989015A
+/works/OL1527356W,C. COLLODI,/authors/OL15252083A
+/works/OL1527356W,c. collodi and fritz kredel,/authors/OL15252085A
+/works/OL1527356W,J. J. Gardner,/authors/OL439434A
+/works/OL1527356W,Neil Morris,/authors/OL31573A
+/works/OL1527356W,Fabiana Attanasio,/authors/OL7956990A
+/works/OL1527356W,Gabriella Ballarin,/authors/OL9009454A
+/works/OL1527356W,Giulio Peranzoni,/authors/OL10817695A
+/works/OL1527356W,Howard Pyle C. Collodi ,/authors/OL11573163A
+/works/OL1527356W,G. Ballarin,/authors/OL12276154A
+/works/OL1527356W,PublikumArt,/authors/OL7974911A
+/works/OL1527356W,W. T. ROBINSON,/authors/OL9649410A
+/works/OL1527356W,ALASTAIR GRAHAM,/authors/OL9649411A
+/works/OL1527356W,KATHRYN KNIGHT,/authors/OL9649412A
+/works/OL1527356W,CAROL DELLA CHIESA,/authors/OL9649413A
+/works/OL1527356W,Stuart Ackerman,/authors/OL10720444A
+/works/OL1527356W,Mabel Powers,/authors/OL2410100A
+/works/OL1527356W,Giorgio Agamben,/authors/OL7466200A
+/works/OL1527356W,Adam Kotsko,/authors/OL7487847A
+/works/OL1527356W,Piera M. Weiss,/authors/OL11081284A
+/works/OL1527356W,Anne de la Vergne Weiss,/authors/OL3716154A
+/works/OL1527356W,Walt Disney Productions,/authors/OL161317A
+/works/OL1527356W,Walt Disney Productions Staff,/authors/OL7517119A
+/works/OL1527356W,Campbell (adapted by) Collodi; Grant,/authors/OL13488835A
+/works/OL1527356W,Rongrong Ren,/authors/OL7545919A
+/works/OL1527356W,Rafael Diaz Santander,/authors/OL4235781A
+/works/OL1527356W,Giada Francia,/authors/OL3224778A
+/works/OL1527356W,Pep Montserrat,/authors/OL1432828A
+/works/OL1527356W,Celia Filipetto,/authors/OL4220838A
+/works/OL1527356W,Carmen Guerra,/authors/OL4223971A
+/works/OL1527356W,Miquel Izquierdo Ramón,/authors/OL9948838A
+/works/OL1527356W,José Sánchez López,/authors/OL7979685A
+/works/OL1527356W,Books,/authors/OL3351705A
+/works/OL1527356W,Miguel Jimenez Hernandez,/authors/OL4234184A
+/works/OL1527356W,Laura Devetach,/authors/OL476960A
+/works/OL1527356W,Gustavo Roldan,/authors/OL3209251A
+/works/OL1527356W,Mireya Fonseca Leal,/authors/OL4170646A
+/works/OL1527356W,Felipe Garrido,/authors/OL70958A
+/works/OL1527356W,Germán Berdiales,/authors/OL5455357A
+/works/OL1527356W,ʻAṭarah Ofeḳ,/authors/OL6752097A
+/works/OL1527356W,Binah Ofeḳ,/authors/OL6406799A
+/works/OL12791W,Willa Cather,/authors/OL22583A
+/works/OL16333W,Walt Whitman,/authors/OL23178A
+/works/OL15449W,George MacDonald,/authors/OL23082A
+/works/OL97727W,Ovid,/authors/OL18770A
+/works/OL97727W,William S. Anderson,/authors/OL2431096A
+/works/OL97727W,Mary Frederick,/authors/OL2801828A
+/works/OL97727W,Rolfe Humphries,/authors/OL769571A
+/works/OL97727W,John Dryden,/authors/OL113177A
+/works/OL97727W,Samuel Garth,/authors/OL2981493A
+/works/OL97727W,Jack Shapiro,/authors/OL3600558A
+/works/OL97727W,Ovid,/authors/OL10458322A
+/works/OL97727W,Robert Squillace,/authors/OL10611916A
+/works/OL97727W,Frank Justus Miller,/authors/OL9292777A
+/works/OL97727W,Ovidio,/authors/OL8475091A
+/works/OL97727W,Julius Ziehen,/authors/OL8214692A
+/works/OL97727W,Banier (Antoine,/authors/OL9208775A
+/works/OL97727W,M L'Abbe),/authors/OL9208776A
+/works/OL97727W,Niklas Holzberg,/authors/OL296914A
+/works/OL97727W,Lee Fratantuono,/authors/OL3481480A
+/works/OL97727W,A D Melville,/authors/OL9956470A
+/works/OL97727W,Emeritus Kennedy Professor of Latin Fellow E J Kenney,/authors/OL9956471A
+/works/OL97727W,Ovide,/authors/OL8625014A
+/works/OL97727W,William Scovil Anderson,/authors/OL10070406A
+/works/OL97727W,Stephanie McCarter,/authors/OL7906406A
+/works/OL97727W,Gerhard Fink,/authors/OL2682939A
+/works/OL97727W,Alexander Pope,/authors/OL13426312A
+/works/OL97727W,Joseph Addison,/authors/OL8074143A
+/works/OL97727W,William Congreve,/authors/OL139838A
+/works/OL97727W,Gottlieb Erdmann Gierig,/authors/OL5993478A
+/works/OL97727W,Jan Minell,/authors/OL9277820A
+/works/OL97727W,Pieter Rabus,/authors/OL9277821A
+/works/OL97727W,Alexander Pope,/authors/OL39826A
+/works/OL97727W,Sir Samuel Garth,/authors/OL9348182A
+/works/OL97727W,John Godwin,/authors/OL4400050A
+/works/OL97727W,OVIDIO,/authors/OL9944168A
+/works/OL97727W,Publio Nasone Ovidio,/authors/OL7956624A
+/works/OL97727W,Ovidi,/authors/OL9384940A
+/works/OL97727W,Xavier Mata Oroval,/authors/OL9384941A
+/works/OL97727W,Claude-Pierre Goujet,/authors/OL6010373A
+/works/OL97727W,Claude-Pierre Banier,/authors/OL10554577A
+/works/OL97727W,Publius Ovidius Naso,/authors/OL10521023A
+/works/OL97727W,Edward Brooks,/authors/OL1383812A
+/works/OL97727W,Edward Ovid,/authors/OL10569262A
+/works/OL97727W,Ovidius,/authors/OL9901820A
+/works/OL97727W,Ernest Ensor Publius Ovidius Naso,/authors/OL12249729A
+/works/OL97727W,Ovídio,/authors/OL12597943A
+/works/OL97727W,Pierre Du Ryer,/authors/OL6028528A
+/works/OL97727W,Publio Ovidio Nason,/authors/OL12537402A
+/works/OL97727W,Johannes Minellius,/authors/OL15122503A
+/works/OL97727W,"J., F., and C. Rivington (Firm)",/authors/OL11948272A
+/works/OL97727W,"G. G. J. and J. Robinson (Paternoster-Row, London, England)",/authors/OL15491657A
+/works/OL97727W,Scatcherd and Whitaker,/authors/OL15491658A
+/works/OL97727W,Publius Ovidius Naso,/authors/OL9883356A
+/works/OL97727W,Mathieu Guillaume Thérès de Villenave,/authors/OL10546132A
+/works/OL97727W,Rudolf Merkel,/authors/OL6014992A
+/works/OL97727W,Ovid Giovanni Andrea Dell' Anguillara,/authors/OL12404774A
+/works/OL97727W,C. Luke Soucy,/authors/OL12918673A
+/works/OL97727W,Publius Ovidius Naso,/authors/OL7643052A
+/works/OL97727W,Joseph Gaspard Dubois-Fontanelle,/authors/OL13540944A
+/works/OL97727W,Villenave,/authors/OL3980386A
+/works/OL97727W,Moriz Haupt,/authors/OL6077250A
+/works/OL97727W,Otto Korn,/authors/OL6079644A
+/works/OL97727W,Otto Ovid,/authors/OL10534355A
+/works/OL97727W,J. J. J.J. Howard,/authors/OL14507118A
+/works/OL97727W,Henry Riley,/authors/OL10688883A
+/works/OL97727W,Théodose Burette,/authors/OL9205779A
+/works/OL97727W,Etienne Gros,/authors/OL10680518A
+/works/OL97727W,John Clarke,/authors/OL1825967A
+/works/OL97727W,John Ovid,/authors/OL9974876A
+/works/OL97727W,William Thane Peck,/authors/OL13578610A
+/works/OL97727W,Moriz Haupt,/authors/OL1226756A
+/works/OL97727W,Hermann Johannes Müller,/authors/OL12866472A
+/works/OL97727W,Otto Korn,/authors/OL15026955A
+/works/OL97727W,Henry T. Riley,/authors/OL4476090A
+/works/OL97727W,Banier M. l'abbé,/authors/OL2272636A
+/works/OL97727W,Bernard Picart,/authors/OL6897206A
+/works/OL97727W,Arthur Golding,/authors/OL4430634A
+/works/OL97727W,William White,/authors/OL226610A
+/works/OL97727W,William Seres,/authors/OL15491144A
+/works/OL97727W,J. H. Haydon,/authors/OL15134164A
+/works/OL97727W,Maximus Planudes,/authors/OL691699A
+/works/OL97727W,Jean François Boissonade,/authors/OL2156320A
+/works/OL97727W,"Garth, Samuel Sir",/authors/OL9194784A
+/works/OL97727W,Joseph Addison,/authors/OL118521A
+/works/OL97727W,Laurence Eusden,/authors/OL4269382A
+/works/OL97727W,Arthur Maynwaring,/authors/OL4269356A
+/works/OL97727W,Samuel Croxall,/authors/OL11635538A
+/works/OL97727W,Nahum Tate,/authors/OL18671A
+/works/OL97727W,John Gay,/authors/OL116858A
+/works/OL97727W,Freigius,/authors/OL15779623A
+/works/OL97727W,Moritz Haupt,/authors/OL16338209A
+/works/OL97727W,Otto Korn,/authors/OL12866416A
+/works/OL97727W,Ovide Ovide,/authors/OL8369390A
+/works/OL97727W,George Sewell,/authors/OL15121642A
+/works/OL97727W,Ovid Vergil,/authors/OL11414274A
+/works/OL97727W,Ovide (Ovid) ; Georges Lafaye,/authors/OL11566918A
+/works/OL97727W,Rolfe (Translated by) Ovid and Humphries,/authors/OL12510930A
+/works/OL97727W,Ernst Karl Christian Bach,/authors/OL5995120A
+/works/OL97727W,Rudolf Ehwald,/authors/OL5641608A
+/works/OL97727W,Ovidb C -17 or 18 a D,/authors/OL13552061A
+/works/OL97727W,Daniel Crespin,/authors/OL6006379A
+/works/OL97727W,Anton Zingerle,/authors/OL5884698A
+/works/OL97727W,Heinrich Stefan Sedlmayer,/authors/OL6668142A
+/works/OL97727W,José Carlos Fernández Corte,/authors/OL7601456A
+/works/OL97727W,María Josefa Cantó Llorca,/authors/OL9949731A
+/works/OL97727W,Charles Martin,/authors/OL533100A
+/works/OL97727W,Emily R. Wilson,/authors/OL1388850A
+/works/OL97727W,Ovide,/authors/OL10646257A
+/works/OL97727W,Henry T. Riley,/authors/OL9195383A
+/works/OL97727W,translated by frank jsutus miller Ovid,/authors/OL11416995A
+/works/OL97727W,Moriz Haupt P. Ovidius Naso,/authors/OL12337551A
+/works/OL97727W,N. C. (Nathan Covington) 180 Brooks,/authors/OL12382259A
+/works/OL97727W,José-Román Bravo Díaz,/authors/OL12603005A
+/works/OL97727W,Publio Ovidio Nasón,/authors/OL9950563A
+/works/OL97727W,Antonio Ruiz de Elvira Prieto,/authors/OL9943488A
+/works/OL97727W,Bartolomé Segura Ramos,/authors/OL9942694A
+/works/OL97727W,"OVIDIO; BONIFAZ NU;O, RUBEN INTRODUCION, VERSION",/authors/OL12705393A
+/works/OL97727W,"OVIDIO; BONIFAZ NU;O, RUBEN INTRODUCION, VERSION",/authors/OL12705394A
+/works/OL97727W,Publius Ovidius Naso Ovide,/authors/OL12836302A
+/works/OL97727W,OVIDE,/authors/OL12779201A
+/works/OL97727W,Stamperia del Seminario (Padua),/authors/OL9231138A
+/works/OL97727W,Publius Ovidius Publius Ovidius Naso,/authors/OL12912760A
+/works/OL97727W,Henry Thomas Riley,/authors/OL3690191A
+/works/OL97727W,Publi Ovidi Nasó,/authors/OL7575194A
+/works/OL97727W,Donald E. Hill,/authors/OL3572937A
+/works/OL97727W,J. R. Jenkinson,/authors/OL8134702A
+/works/OL97727W,K. Sara Myers,/authors/OL8189314A
+/works/OL97727W,Ovid Poet,/authors/OL14688503A
+/works/OL97727W,John Laney,/authors/OL10528065A
+/works/OL97727W,Hermann Breitenbach,/authors/OL4532681A
+/works/OL97727W,Rudolf Merkel,/authors/OL7398906A
+/works/OL97727W,Rudolf Ehwald,/authors/OL2503922A
+/works/OL97727W,Ange-François Fariau de Saint-Ange,/authors/OL11940363A
+/works/OL97727W,Pablo Picasso,/authors/OL44790A
+/works/OL97727W,Jean Gaspard Dubois-Fontanelle,/authors/OL159850A
+/works/OL97727W,Giuseppe Zocchi,/authors/OL1029670A
+/works/OL97727W,Joseph Chamonard,/authors/OL5646699A
+/works/OL97727W,Diedrich Ernest Bosselaar,/authors/OL15278622A
+/works/OL97727W,Thomas Farnaby,/authors/OL1637641A
+/works/OL97727W,Friedrich Polle,/authors/OL13941135A
+/works/OL97727W,Johannes Siebelis,/authors/OL1637449A
+/works/OL97727W,Bernardino Stagnino,/authors/OL15395789A
+/works/OL97727W,Carolus Vivianus,/authors/OL15395790A
+/works/OL97727W,Ovide (Ovid) ,/authors/OL15434738A
+/works/OL97727W, Georges Lafaye,/authors/OL15434739A
+/works/OL97727W,George Sandys,/authors/OL1742765A
+/works/OL97727W,Richard Badger,/authors/OL7643482A
+/works/OL97727W,Johann Raener,/authors/OL15488402A
+/works/OL97727W,Henricus Glareanus,/authors/OL2360550A
+/works/OL97727W,Thomas Purfoot,/authors/OL15490529A
+/works/OL97727W,Charles Simmons,/authors/OL2610203A
+/works/OL97727W,Lodovico Dolce,/authors/OL1092263A
+/works/OL97727W,Jakob Moltzer,/authors/OL12155485A
+/works/OL97727W,Ercole Ciofani,/authors/OL12836699A
+/works/OL97727W,Daniel Heinsius,/authors/OL735231A
+/works/OL97727W,Nicolaas Heinsius,/authors/OL2516169A
+/works/OL97727W,Pieter Burman,/authors/OL2523154A
+/works/OL97727W,Johann Wilhelm Capoferrius,/authors/OL15559124A
+/works/OL97727W,Charles de Massac,/authors/OL15576367A
+/works/OL97727W,Raymond de Massac,/authors/OL15576368A
+/works/OL97727W,George Sewell,/authors/OL15598470A
+/works/OL97727W,Raffaele Regio,/authors/OL6934694A
+/works/OL97727W,Giovanni de Buonsignore,/authors/OL15600112A
+/works/OL97727W,Luca-Antonio Giunta,/authors/OL11726124A
+/works/OL97727W,William Caxton,/authors/OL297618A
+/works/OL97727W,George Hibbert,/authors/OL5389924A
+/works/OL97727W,Roxburghe Club,/authors/OL4907034A
+/works/OL97727W,Erich Rösch,/authors/OL10002111A
+/works/OL97727W,Joseph Davidson,/authors/OL5128914A
+/works/OL97727W,Claude-Pierre Goujet,/authors/OL1172140A
+/works/OL97727W,Banier (Antoine),/authors/OL1799346A
+/works/OL97727W,Jean Matheus,/authors/OL15216439A
+/works/OL97727W,Isaac Briot,/authors/OL15888013A
+/works/OL97727W,Pierre Firens,/authors/OL15888014A
+/works/OL97727W,Michael Faulte,/authors/OL15888015A
+/works/OL97727W,Gerard Jean-Baptiste Scotin,/authors/OL15888016A
+/works/OL97727W,Antoine Humblot,/authors/OL15888017A
+/works/OL97727W,Virgil Solis,/authors/OL1091968A
+/works/OL97727W,Vasiliĭ Maĭkov,/authors/OL5120276A
+/works/OL97727W,Gerhard Lorich,/authors/OL15035272A
+/works/OL97727W,Marguerite Carnec,/authors/OL10075974A
+/works/OL97727W,Olivier Sers,/authors/OL3127657A
+/works/OL97727W,SparkNotes,/authors/OL2964716A
+/works/OL97727W,Georges Lafaye,/authors/OL1749170A
+/works/OL97727W,Raphaello Regius,/authors/OL15395814A
+/works/OL97727W,Josse Badius,/authors/OL807300A
+/works/OL97727W,Gottlieb Erdmann Gierig,/authors/OL15569826A
+/works/OL97727W,Almeno pseud,/authors/OL16062663A
+/works/OL97727W,Ēlias Tsirinkakēs,/authors/OL16184714A
+/works/OL97727W,Jordi Parramon Blasco,/authors/OL12563100A
+/works/OL97727W,John Clarke,/authors/OL15047581A
+/works/OL97727W,Jacobus Rubeus,/authors/OL13470275A
+/works/OL97727W,Henry N. Heale,/authors/OL15150595A
+/works/OL97727W,William Scovil Anderson,/authors/OL617013A
+/works/OL97727W,Gianpiero Rosati,/authors/OL1157648A
+/works/OL97727W,Giovanna Faranda Villa,/authors/OL16145160A
+/works/OL97727W,Rossella Corti,/authors/OL16145161A
+/works/OL97727W,Nicolas Renouard,/authors/OL15532335A
+/works/OL97727W,Publius Vergilius Maro,/authors/OL28294A
+/works/OL97727W,Henry King,/authors/OL895152A
+/works/OL97727W,Karl Hermann Weise,/authors/OL15026991A
+/works/OL97727W,Jorge de Bustamante,/authors/OL5987984A
+/works/OL97727W,Pierre Bellère,/authors/OL5987986A
+/works/OL97727W,"Fitzwilliam, William Charles de Meuron Earl",/authors/OL8527102A
+/works/OL97727W,Edward Glaser,/authors/OL15410145A
+/works/OL97727W,Giovanni de' Buonsignori,/authors/OL16483063A
+/works/OL97727W,Gregor Bersmann,/authors/OL4849490A
+/works/OL97727W,Pieter Rabus,/authors/OL13460931A
+/works/OL97727W,'Introductiones' Printer of Nebrissensis,/authors/OL16076375A
+/works/OL97727W,Hannibal Gamon,/authors/OL3618331A
+/works/OL97727W,"Clifden, Arthur Victor Agar-Robartes Viscount",/authors/OL15510906A
+/works/OL97727W,England) Lanhydrock House (Cornwall,/authors/OL15510909A
+/works/OL97727W,Giovanni Andrea dell' Anguillara,/authors/OL15554435A
+/works/OL97727W,Francesco Turchi,/authors/OL5690581A
+/works/OL97727W,"Clarke, John",/authors/OL2019167A
+/works/OL97727W,Karl Paul Otto Korn,/authors/OL16091596A
+/works/OL97727W,H. J. Müller,/authors/OL7415925A
+/works/OL97727W,Otto Korn,/authors/OL7992028A
+/works/OL97727W,Johann Balthasar Sedkezki,/authors/OL16118004A
+/works/OL97727W,Stephen Gaselee,/authors/OL2413662A
+/works/OL97727W,H. F. B. Brett-Smith,/authors/OL2591626A
+/works/OL97727W,Pepys Library,/authors/OL6958786A
+/works/OL97727W,Raphaello Regius,/authors/OL4283646A
+/works/OL97727W,Paul Brandt,/authors/OL16217380A
+/works/OL97727W,Pierre Du Ryer,/authors/OL496978A
+/works/OL97727W,Gwilym Aneurin Tudor Davies,/authors/OL16254146A
+/works/OL97727W,"Ovid, 43 BCE-18, 43 BCE-18",/authors/OL14644324A
+/works/OL531767W,Geoffrey Chaucer,/authors/OL37436A
+/works/OL531767W,John E. Cunningham,/authors/OL2222460A
+/works/OL531767W,Peter Ackroyd,/authors/OL21220A
+/works/OL531767W,Ted Stearn,/authors/OL3043138A
+/works/OL531767W,V. A. Kolve,/authors/OL1658616A
+/works/OL531767W,Glending Olson,/authors/OL1455051A
+/works/OL107195W,John Bunyan,/authors/OL18112A
+/works/OL26492W,Benjamin Franklin,/authors/OL26170A
+/works/OL362706W,William Shakespeare,/authors/OL9388A
+/works/OL361466W,William Shakespeare,/authors/OL9388A
+/works/OL19926W,Rudyard Kipling,/authors/OL24461A
+/works/OL1261147W,Titus Livius,/authors/OL127331A
+/works/OL260101W,Anne Brontë,/authors/OL342487A
+/works/OL76350W,Gilbert Keith Chesterton,/authors/OL18524A
+/works/OL76399W,Gilbert Keith Chesterton,/authors/OL18524A
+/works/OL19870W,Rudyard Kipling,/authors/OL24461A
+/works/OL38684W,Joseph Conrad,/authors/OL19441A
+/works/OL69179W,Frederick Douglass,/authors/OL23684A
+/works/OL15292640W,Ovid,/authors/OL18770A
+/works/OL15451W,George MacDonald,/authors/OL23082A
+/works/OL15437W,George MacDonald,/authors/OL23082A
+/works/OL63871W,Washington Irving,/authors/OL19725A
+/works/OL20112W,Rudyard Kipling,/authors/OL24461A
+/works/OL629052W,Karl Marx,/authors/OL48230A
+/works/OL629052W,Friedrich Engels,/authors/OL1368A
+/works/OL503424W,Henryk Sienkiewicz,/authors/OL33439A
+/works/OL137872W,Augustine of Hippo,/authors/OL22060A
+/works/OL357501W,Booker T. Washington,/authors/OL8686A
+/works/OL54059W,Mark Twain,/authors/OL18319A
+/works/OL810991W,John Milton,/authors/OL68333A
+/works/OL28623W,Harriet A. Jacobs,/authors/OL26467A
+/works/OL15692719W,Friedrich Nietzsche,/authors/OL20157A
+/works/OL1815550W,Richard Henry Dana,/authors/OL217736A
+/works/OL1158921W,Charles Baudelaire,/authors/OL117429A
+/works/OL22364W,Samuel Butler,/authors/OL24761A
+/works/OL2521179W,Plutarch,/authors/OL58120A
+/works/OL505730W,William Somerset Maugham,/authors/OL33585A
+/works/OL551668W,Edmond Rostand,/authors/OL39281A
+/works/OL743333W,Olaudah Equiano,/authors/OL60550A
+/works/OL59979W,Joshua Slocum,/authors/OL31371A
+/works/OL266178W,Anne Frank,/authors/OL446842A
+/works/OL766052W,Robert Burns,/authors/OL63008A
+/works/OL54147W,Mark Twain,/authors/OL18319A
+/works/OL3920712W,Russell Herman Conwell,/authors/OL714046A
+/works/OL3920712W,Robert Shackleton - undifferentiated,/authors/OL1018943A
+/works/OL3920712W,John Wanamaker,/authors/OL2428183A
+/works/OL3920712W,Robert Collier,/authors/OL5833619A
+/works/OL3920712W,John Wanamaker,/authors/OL9098848A
+/works/OL849217W,Mary Wollstonecraft,/authors/OL73405A
+/works/OL849217W,William Godwin,/authors/OL34194A
+/works/OL55631W,Henry David Thoreau,/authors/OL19690A
+/works/OL362289W,William Shakespeare,/authors/OL9388A
+/works/OL687015W,Xenophon,/authors/OL54128A
+/works/OL239849W,Mary White Rowlandson,/authors/OL414109A
+/works/OL239849W,Joseph Rowlandson,/authors/OL9168175A
+/works/OL239849W,Larvae Editions,/authors/OL9363929A
+/works/OL239849W,Timothy Harrington,/authors/OL6009932A
+/works/OL239849W,Caroline D. Grimm,/authors/OL11015250A
+/works/OL239849W,Henry S. Nourse,/authors/OL942277A
+/works/OL239849W,John Eliot Thayer,/authors/OL9244420A
+/works/OL239849W,John Williams,/authors/OL419835A
+/works/OL239849W,Henry S. (Henry Stedman) 183 Nourse,/authors/OL12361401A
+/works/OL239849W,John Eliot 1862-1933 Edt Thayer,/authors/OL12361402A
+/works/OL4558936W,Samuel Johnson,/authors/OL21070A
+/works/OL878774W,John Galsworthy,/authors/OL77081A
+/works/OL13087243W,Jared Sparks,/authors/OL5987850A
+/works/OL28429W,Stefan Zweig,/authors/OL26439A
+/works/OL80592W,Jean-Jacques Rousseau,/authors/OL29048A
+/works/OL145191W,Pablo Picasso,/authors/OL44790A
+/works/OL145191W,Jean-Louis Andral,/authors/OL3225101A
+/works/OL145191W,Pierre Daix,/authors/OL139551A
+/works/OL16234621W,James Boswell,/authors/OL348127A
+/works/OL30060W,Louisa May Alcott,/authors/OL26680A
+/works/OL3946622W,Miyamoto Musashi,/authors/OL2716232A
+/works/OL8300173W,Charles Dickens,/authors/OL24638A
+/works/OL8300173W,Diana C. Archibald,/authors/OL1477921A
+/works/OL26131W,Samuel Taylor Coleridge,/authors/OL26099A
+/works/OL69032W,William Dean Howells,/authors/OL23681A
+/works/OL102748W,Herman Melville,/authors/OL29497A
+/works/OL55661W,Henry David Thoreau,/authors/OL19690A
+/works/OL723491W,Plutarch,/authors/OL58120A
+/works/OL10215W,Евгений Иванович Замятин,/authors/OL30241A
+/works/OL39320W,Virginia Woolf,/authors/OL19450A
+/works/OL39320W,Eileen Atkins,/authors/OL2659499A
+/works/OL39320W,Katyuli Lloyd,/authors/OL10383295A
+/works/OL39320W,Jose KING,/authors/OL10697504A
+/works/OL39320W,Jordi Fernando,/authors/OL92598A
+/works/OL39320W,Rafael Vázquez Zamora,/authors/OL12561168A
+/works/OL1144827W,John Henry Newman,/authors/OL116295A
+/works/OL240210W,Lew Wallace,/authors/OL317518A
+/works/OL1455259W,John Keats,/authors/OL153488A
+/works/OL53918W,Mark Twain,/authors/OL18319A
+/works/OL2339752W,Edward Everett Hale,/authors/OL316805A
+/works/OL2339752W,Florence Maria Miller,/authors/OL160247A
+/works/OL100234W,Theodore Dreiser,/authors/OL32271A
+/works/OL461995W,J. M. Barrie,/authors/OL26997A
+/works/OL1067314W,Adolf Hitler,/authors/OL108070A
+/works/OL528094W,Yogananda Paramahansa,/authors/OL37185A
+/works/OL24220W,Henry Adams,/authors/OL25966A
+/works/OL63072W,Ernest Hemingway,/authors/OL13640A
+/works/OL1168169W,George Orwell,/authors/OL118077A
+/works/OL1168169W,Jaron Murphy,/authors/OL10540872A
+/works/OL1168169W,ORWELL,/authors/OL9945303A
+/works/OL284349W,John Dryden,/authors/OL113177A
+/works/OL284349W,John Mitford,/authors/OL5989120A
+/works/OL76454W,Gilbert Keith Chesterton,/authors/OL18524A
+/works/OL76454W,Sam Sullivan,/authors/OL9217536A
+/works/OL76454W,Robert Browning,/authors/OL48850A
+/works/OL109236W,Arnold Bennett,/authors/OL29586A
+/works/OL2899874W,Lodovico Ariosto,/authors/OL441262A
+/works/OL193961W,Samuel Pepys,/authors/OL2111876A
+/works/OL4418043W,"Ford, Henry",/authors/OL874199A
+/works/OL4418043W,Henry Ford,/authors/OL2691017A
+/works/OL4418043W,Samuel Crowther,/authors/OL162004A
+/works/OL4418043W,"Henry, Ford",/authors/OL2993062A
+/works/OL4418043W,Ford Henry 1863-1947,/authors/OL9099325A
+/works/OL4418043W,Mrs Henry Ford,/authors/OL9189152A
+/works/OL4418043W,E. Kalita,/authors/OL10869702A
+/works/OL4418043W,"Ford, Henry, Crowther, Samuel",/authors/OL11493894A
+/works/OL4418043W,Henry Henry Ford,/authors/OL14439029A
+/works/OL4418043W,Samuel Crowther,/authors/OL6005533A
+/works/OL498434W,Franz Kafka,/authors/OL33146A
+/works/OL1223677W,Cesare Beccaria,/authors/OL123501A
+/works/OL244675W,George Henry Borrow,/authors/OL113881A
+/works/OL244675W,Nelson Jack Boswell,/authors/OL9982685A
+/works/OL244675W,Theodore Watts-Dunton,/authors/OL13545691A
+/works/OL244674W,George Henry Borrow,/authors/OL113881A
+/works/OL244674W,Ulick Ralph Burke,/authors/OL5726101A
+/works/OL244674W,Ulick Ralph Burke,/authors/OL2387481A
+/works/OL244674W,Manuel Azaña,/authors/OL149031A
+/works/OL244674W,Francisco Gijon,/authors/OL9345599A
+/works/OL244674W,Gloria Lopez De los santos,/authors/OL9345598A
+/works/OL244674W,Manuel Azaña,/authors/OL14692248A
+/works/OL93833W,Guy de Maupassant,/authors/OL29388A
+/works/OL2319947W,Robert Michael Ballantyne,/authors/OL2570949A
+/works/OL2319947W,Thomas Nelson and Sons,/authors/OL11447555A
+/works/OL144798W,Jack London,/authors/OL44633A
+/works/OL16915826W,Nellie Bly,/authors/OL217723A
+/works/OL16915826W,BookCaps,/authors/OL7732074A
+/works/OL53959W,Mark Twain,/authors/OL18319A
+/works/OL33207850W,Kokuritsu Kokkai Toshokan (Japan),/authors/OL1265214A
+/works/OL830503W,T. E. Lawrence,/authors/OL70857A
+/works/OL3482612W,Sima Qian,/authors/OL581007A
+/works/OL3482612W,Burton Watson,/authors/OL5472422A
+/works/OL3482612W,裴駰,/authors/OL15030523A
+/works/OL3482612W,司馬貞,/authors/OL15030524A
+/works/OL3482612W,張守節,/authors/OL15030525A
+/works/OL3482612W,中華再造善本工程規劃指導委員會,/authors/OL15022516A
+/works/OL3482612W,中華再造善本工程編纂出版委員會,/authors/OL15022517A
+/works/OL3482612W,"Ikkai, Tomoyoshi",/authors/OL1356413A
+/works/OL972930W,Paul Klee,/authors/OL88710A
+/works/OL812798W,Suetonius,/authors/OL68512A
+/works/OL1073898W,Will Durant,/authors/OL109674A
+/works/OL1073898W,讀書新聞社,/authors/OL15226554A
+/works/OL247088W,Richard Harding Davis,/authors/OL113271A
+/works/OL1001044W,David Sylvester,/authors/OL4423513A
+/works/OL1001044W,Henry Moore,/authors/OL92987A
+/works/OL1001044W,John Hedgecoe,/authors/OL73532A
+/works/OL1001044W,Alan Bowness,/authors/OL581289A
+/works/OL1001044W,Herbert Edward Read,/authors/OL117497A
+/works/OL1001044W,Ann Garrould,/authors/OL955821A
+/works/OL1238284W,Saint Ignatius of Loyola,/authors/OL124962A
+/works/OL1238284W,Aloysio R.P Bellecio,/authors/OL5453611A
+/works/OL1238284W,Ignatius.,/authors/OL941299A
+/works/OL1238284W,"William, S.J. Reiser",/authors/OL2850039A
+/works/OL1972840W,Elizabeth von Arnim,/authors/OL2657570A
+/works/OL1972840W,Ulrich Baer,/authors/OL7908367A
+/works/OL63859W,Washington Irving,/authors/OL19725A
+/works/OL63859W,Benjamin Louis Eulalie De Bonneville,/authors/OL3115199A
+/works/OL3800761W,Rainer Maria Rilke,/authors/OL673325A
+/works/OL1077449W,Bernardin de Saint-Pierre,/authors/OL110608A
+/works/OL298031W,Mohandas Karamchand Gandhi,/authors/OL891A
+/works/OL4242154W,Jacob Abbott,/authors/OL2762522A
+/works/OL55151W,Benjamin Constant,/authors/OL19638A
+/works/OL55151W,B. Constant,/authors/OL3113436A
+/works/OL55151W,Benjamin Constant,/authors/OL6788809A
+/works/OL55151W,Harold Nicolson,/authors/OL117223A
+/works/OL55151W,Carl Wildman,/authors/OL10605348A
+/works/OL455248W,Nathaniel Hawthorne,/authors/OL26681A
+/works/OL16048229W,William Shakespeare,/authors/OL9388A
+/works/OL63979W,Washington Irving,/authors/OL19725A
+/works/OL6322288W,Clifford Whittingham Beers,/authors/OL1652501A
+/works/OL67551W,Cicero,/authors/OL28743A
+/works/OL10267W,Antoine de Saint-Exupéry,/authors/OL31901A
+/works/OL27468135W,Houghton Mifflin Company Staff,/authors/OL8139182A
+/works/OL1573592W,Theodor Herzl,/authors/OL169398A
+/works/OL244676W,George Henry Borrow,/authors/OL113881A
+/works/OL51784W,Plato,/authors/OL12823A
+/works/OL1103197W,Elizabeth Cleghorn Gaskell,/authors/OL113828A
+/works/OL86701W,Antoine de Saint-Exupéry,/authors/OL31901A
+/works/OL687224W,Xenophon,/authors/OL54128A
+/works/OL8305641W,George Murray Smith,/authors/OL6847045A
+/works/OL8305641W,Sir Sidney Lee,/authors/OL163442A
+/works/OL8305641W,Sir Leslie Stephen,/authors/OL112127A
+/works/OL107194W,John Bunyan,/authors/OL18112A
+/works/OL69167W,William Dean Howells,/authors/OL23681A
+/works/OL630881W,André Gide,/authors/OL48458A
+/works/OL630881W,Laura Freixas,/authors/OL6431429A
+/works/OL630881W,Ignacio Vidal-Folch Balanzo,/authors/OL12696098A
+/works/OL630881W,Ignacio Vidal-Folch Balanzo,/authors/OL12696099A
+/works/OL20531W,Theodore Roosevelt,/authors/OL24502A
+/works/OL194623W,Edwin Arnold,/authors/OL2109A
+/works/OL15249113W,Horace,/authors/OL20088A
+/works/OL63945W,Washington Irving,/authors/OL19725A
+/works/OL1106688W,Jane Addams,/authors/OL114007A
+/works/OL518262W,Vincent van Gogh,/authors/OL36119A
+/works/OL518262W,Colta Ives,/authors/OL2937773A
+/works/OL518262W,Sjraar van Heugten,/authors/OL81305A
+/works/OL518262W,Marije Vellekoop,/authors/OL2916849A
+/works/OL518262W,Ingo F. Walther,/authors/OL480054A
+/works/OL518262W,Rainer Metzger,/authors/OL413247A
+/works/OL518262W,Louis van Tilborgh,/authors/OL608215A
+/works/OL518262W,Johannes von Uitert,/authors/OL2750291A
+/works/OL518262W,"Schapiro, Meyer",/authors/OL28600A
+/works/OL15584860W,Marco Polo,/authors/OL2689878A
+/works/OL2248600W,Max Ernst,/authors/OL291650A
+/works/OL2248600W,Werner Spies,/authors/OL53763A
+/works/OL2248600W,Fabrice Hergott,/authors/OL421104A
+/works/OL2248600W,Doris Krystof,/authors/OL197420A
+/works/OL2248600W,Günter Metken,/authors/OL3194099A
+/works/OL82925W,William Faulkner,/authors/OL21831A
+/works/OL2290420W,John Foxe,/authors/OL301192A
+/works/OL2290420W,"Foxe, John, and King, Marie Gentert (editor)",/authors/OL11553126A
+/works/OL2290420W,M G (Ed) King,/authors/OL12488592A
+/works/OL2290420W,G A (Ed) Williamson,/authors/OL12773697A
+/works/OL2290420W,g. a. williamson,/authors/OL15379819A
+/works/OL860066W,Primo Levi,/authors/OL74802A
+/works/OL55721W,Henry David Thoreau,/authors/OL19690A
+/works/OL52470W,Johann Wolfgang von Goethe,/authors/OL13193A
+/works/OL4459213W,Felix Salten,/authors/OL888706A
+/works/OL1268413W,Viktor Emil Frankl,/authors/OL128213A
+/works/OL134267W,Winston S. Churchill,/authors/OL21970A
+/works/OL2802649W,Catherine Parr Traill,/authors/OL415781A
+/works/OL2802649W,Michael A. Peterman,/authors/OL68007A
+/works/OL21694912W,W. R. Bion,/authors/OL3245488A
+/works/OL21694912W,Chris Mawson,/authors/OL3147159A
+/works/OL15854658W,Anna Sewell,/authors/OL25123A
+/works/OL5478557W,Zitkála-Šá,/authors/OL1296523A
+/works/OL5478557W,Desmond gahan,/authors/OL14401463A
+/works/OL244092W,Maria Monk,/authors/OL1914719A
+/works/OL244092W,Hoyte Hoyte,/authors/OL10680606A
+/works/OL15116693W,Johann Wolfgang von Goethe,/authors/OL13193A
+/works/OL267791W,Ian Fleming,/authors/OL29227A
+/works/OL1156251W,Giacomo Casanova,/authors/OL117267A
+/works/OL766042W,Robert Burns,/authors/OL63008A
+/works/OL1822313W,Mitch Albom,/authors/OL218444A
+/works/OL28276W,Thomas Wentworth Higginson,/authors/OL26431A
+/works/OL20402741W,James Boswell,/authors/OL348127A
+/works/OL1088816W,Andrew Lang,/authors/OL3152608A
+/works/OL3069840W,Cornelius Nepos,/authors/OL477937A
+/works/OL687223W,Xenophon,/authors/OL54128A
+/works/OL27634W,Frank McCourt,/authors/OL26363A
+/works/OL26034W,Samuel Taylor Coleridge,/authors/OL26099A
+/works/OL1105384W,Peter Kropotkin,/authors/OL978276A
+/works/OL2470915W,Mason Locke Weems,/authors/OL6631573A
+/works/OL2470915W,William Holmes McGuffey,/authors/OL226956A
+/works/OL14869503W,Charles Dickens,/authors/OL24638A
+/works/OL15698346W,Leo Tolstoy,/authors/OL26783A
+/works/OL362672W,William Shakespeare,/authors/OL9388A
+/works/OL5413630W,Jacques Cazotte,/authors/OL1264399A
+/works/OL4875453W,Marc Chagall,/authors/OL1038967A
+/works/OL4875453W,Evgenija Petrova,/authors/OL2986959A
+/works/OL4875453W,Aleksandra Shatskikh,/authors/OL2986960A
+/works/OL2100998W,"Pierre de Bourdeille, seigneur de Brantôme",/authors/OL259689A
+/works/OL813733W,Jacobus de Voragine,/authors/OL68554A
+/works/OL813733W,William Caxton,/authors/OL297618A
+/works/OL215084W,Robert E. Lee,/authors/OL2433175A
+/works/OL215084W,Robert E. Lee,/authors/OL392108A
+/works/OL69176W,Frederick Douglass,/authors/OL23684A
+/works/OL69176W,Mr.George L. Ruffin,/authors/OL9339620A
+/works/OL69176W,Celeste-Marie Bernier,/authors/OL5097262A
+/works/OL69176W,Andrew Taylor,/authors/OL525558A
+/works/OL1091251W,Benvenuto Cellini,/authors/OL113044A
+/works/OL2974718W,Bernal Díaz del Castillo,/authors/OL4279798A
+/works/OL1068072W,John Stuart Mill,/authors/OL108289A
+/works/OL38815W,Joseph Conrad,/authors/OL19441A
+/works/OL1618182W,John Muir,/authors/OL2345042A
+/works/OL35676W,Babur,/authors/OL9422A
+/works/OL35676W,Wheeler M. Thackston,/authors/OL2663505A
+/works/OL35676W,Annette S. Beveridge,/authors/OL3455712A
+/works/OL35676W,William Dalrymple,/authors/OL310865A
+/works/OL35676W,Nurmukhammet Andalyp,/authors/OL6996793A
+/works/OL35676W,Talbot Frederick Gilbert,/authors/OL9162981A
+/works/OL35676W,Abel Pavet De Courteille,/authors/OL10546076A
+/works/OL35676W,M.F. Akhundov adyna Azarbaijan Respublika Dovlat Kitabkhanasy Staff,/authors/OL14055140A
+/works/OL35676W,N. I. Ilʹminskii,/authors/OL15212750A
+/works/OL24124W,Robert Louis Stevenson,/authors/OL25963A
+/works/OL890984W,Oliver Goldsmith,/authors/OL78841A
+/works/OL1089014W,Andrew Lang,/authors/OL3152608A
+/works/OL518261W,Federico Zeri,/authors/OL142211A
+/works/OL1298151W,Giorgio Vasari,/authors/OL131793A
+/works/OL1298151W,Peter Murray,/authors/OL300945A
+/works/OL2856850W,Josiah Henson,/authors/OL430193A
+/works/OL2856850W,George Sturge,/authors/OL7333864A
+/works/OL2856850W,"Eliot, Samuel Atkins",/authors/OL2515566A
+/works/OL2856850W,Samuel Eliot,/authors/OL2326143A
+/works/OL2856850W,Eric Ashley Hairston,/authors/OL8260421A
+/works/OL100671W,Voltaire,/authors/OL32293A
+/works/OL1227094W,Henri Matisse,/authors/OL123770A
+/works/OL1227094W,Olivier Berggruen,/authors/OL3029189A
+/works/OL1227094W,Max Hollein,/authors/OL3197942A
+/works/OL136192W,Edvard Munch,/authors/OL44144A
+/works/OL136192W,Christoph Asendorf,/authors/OL441115A
+/works/OL136192W,Marian Bisanz-Prakken,/authors/OL67796A
+/works/OL136192W,Albrecht Schröder,/authors/OL4097123A
+/works/OL136192W,Albertina Wien,/authors/OL4097124A
+/works/OL136192W,Dieter Buchhart,/authors/OL3286369A
+/works/OL136192W,Antonia Hoerschelmann,/authors/OL912237A
+/works/OL136192W,Frank Hoifodt,/authors/OL3286370A
+/works/OL136192W,Iris Müller-Westermann,/authors/OL3286371A
+/works/OL136192W,Gerd Woll,/authors/OL1508740A
+/works/OL136192W,Arne Eggum,/authors/OL50960A
+/works/OL136192W,Reinhold Heller,/authors/OL285193A
+/works/OL136192W,Carla Lathe,/authors/OL1554929A
+/works/OL2290422W,John Foxe,/authors/OL301192A
+/works/OL63910W,Washington Irving,/authors/OL19725A
+/works/OL695408W,Leonardo da Vinci,/authors/OL54736A
+/works/OL695408W,Kunster,/authors/OL3197787A
+/works/OL695408W,Erfinder,/authors/OL3197788A
+/works/OL695408W,Wissenschaftler,/authors/OL3197789A
+/works/OL695408W,Michael Desmond,/authors/OL337819A
+/works/OL695408W,Carlo Pedretti,/authors/OL135568A
+/works/OL1133483W,Richard Jefferies,/authors/OL118929A
+/works/OL272388W,Александр Солженицын,/authors/OL222507A
