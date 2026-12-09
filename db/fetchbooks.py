@@ -1,6 +1,6 @@
 import marimo
 
-__generated_with = "0.25.1"
+__generated_with = "0.25.2"
 app = marimo.App(width="medium")
 
 
@@ -101,31 +101,6 @@ def _():
     if __name__ == "__main__":
         main()
     return
-
-
-app._unparsable_cell(
-    r"""
-    DROP TABLE IF EXISTS book_authors;
-    DROP TABLE IF EXISTS books;
-
-    CREATE TABLE books (
-        book_key             VARCHAR NOT NULL,
-        title                VARCHAR NOT NULL,
-        subject              VARCHAR NOT NULL,
-        first_publish_year   INTEGER,
-        edition_count        INTEGER,
-        cover_id             VARCHAR,
-        PRIMARY KEY (book_key, subject)
-    );
-
-    CREATE TABLE book_authors (
-        book_key      VARCHAR NOT NULL,
-        author_name   VARCHAR,
-        author_key    VARCHAR
-    );
-    """,
-    name="_"
-)
 
 
 if __name__ == "__main__":

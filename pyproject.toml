@@ -5,6 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14,<3.15"
 dependencies = [
+    "duckdb>=1.6.0",
     "marimo[recommended]",
     "python-dotenv",
     "requests",
