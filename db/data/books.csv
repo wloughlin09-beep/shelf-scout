@@ -190,8 +190,8 @@ book_key,title,subject,first_publish_year,edition_count,cover_id
 /works/OL59482W,Strangers On a Train,mystery,1950,41,250171
 /works/OL460795W,Death in a White Tie,mystery,1938,40,5887
 /works/OL510896W,The Murder Room,mystery,1775,40,3328948
-/works/OL1797196W,An African Millionaire,mystery,1897,40,4486194
 /works/OL460814W,Death at the Bar,mystery,1940,40,5847
+/works/OL1797196W,An African Millionaire,mystery,1897,40,4486194
 /works/OL510905W,Original Sin,mystery,1994,39,418257
 /works/OL38989W,The Bungalow Mystery,mystery,1930,39,15150725
 /works/OL15178392W,Isprinsessan,mystery,2005,39,6716209
@@ -1284,8 +1284,8 @@ book_key,title,subject,first_publish_year,edition_count,cover_id
 /works/OL461995W,"Margaret Ogilvy, and others",biography,1896,186,5748062
 /works/OL1067314W,Mein Kampf,biography,1922,185,12724015
 /works/OL528094W,Autobiography of a Yogi,biography,1946,183,805448
-/works/OL24220W,The education of Henry Adams,biography,1777,181,8232012
 /works/OL63072W,A Farewell to Arms,biography,1929,181,7226599
+/works/OL24220W,The education of Henry Adams,biography,1777,181,8232012
 /works/OL1168169W,Homage to Catalonia,biography,1938,179,7282177
 /works/OL284349W,The Poetical Works of John Dryden,biography,1777,177,1817022
 /works/OL76454W,Robert Browning,biography,1903,176,1758204
