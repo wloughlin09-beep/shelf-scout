@@ -23,16 +23,11 @@ def _():
     from dotenv import load_dotenv
 
     load_dotenv()
-
-    # Only print which keys exist, never their values
-    _env_keys = [k for k in os.environ.keys() if "KEY" in k.upper() or "OPENROUTER" in k.upper()]
-    print(_env_keys)
     return mo, os
 
 
 @app.cell
 def _(mo):
-
     import duckdb
     import requests
     import json
@@ -47,72 +42,109 @@ def _(mo):
 
 @app.cell
 def _(mo):
+    # Cell 3: Search Form Input + Sales Window Selector
+    time_window_ui = mo.ui.dropdown(
+        options={
+            "Last 30 Days": 30,
+            "Last 90 Days (Quarter)": 90,
+            "Last 6 Months": 180,
+            "Full 12 Months": 365,
+        },
+        value="Full 12 Months",
+        label="Sales Lookback Window:",
+    )
+
     query_form = (
         mo.ui.text(
             label="What are you looking to stock?",
-            placeholder="e.g., classic mystery books from before 1990 with lots of editions",
+            placeholder="e.g., What should I stock next based on the last month's sales?",
             full_width=True,
         )
-        .form(submit_button_label="Search Inventory & Open Library")
+        .form(submit_button_label="Search Inventory & Hardcover")
     )
-    query_form
-    return (query_form,)
+
+    mo.hstack([time_window_ui, query_form], widths=[1, 3], align="end")
+    return query_form, time_window_ui
 
 
 @app.cell
-def _(con, json, mo, os, query_form, requests, valid_subjects):
-    mo.stop(not query_form.value, mo.md("*Enter an inventory question above and click **Search Inventory & Open Library**.*"))
+def _(con, json, mo, os, query_form, requests, time_window_ui, valid_subjects):
+    mo.stop(not query_form.value, mo.md("*Enter an inventory question above and click **Search Inventory & Hardcover**.*"))
 
-    # 1. Summarize store sales & inventory health to inform the AI's recommendation
-    genre_perf = con.sql("""
-        SELECT 
-            i.genre,
-            COUNT(DISTINCT i.isbn_13) AS titles_carried,
-            SUM(i.stock_on_hand) AS total_stock,
-            SUM(CASE WHEN i.stock_on_hand <= i.reorder_point + 1 THEN 1 ELSE 0 END) AS low_stock_titles,
-            COALESCE(SUM(s.quantity), 0) AS units_sold_12m,
-            ROUND(COALESCE(SUM(s.line_subtotal), 0), 2) AS revenue_12m
-        FROM books_inventory i
-        LEFT JOIN store_sales s ON i.isbn_13 = s.isbn_13
-        GROUP BY i.genre
-        ORDER BY units_sold_12m DESC
-    """).pl()
+    # Detect if the user's prompt specifies a timeframe; otherwise use the dropdown
+    prompt_lower = query_form.value.lower()
+    if any(k in prompt_lower for k in ["last month", "past month", "30 days", "this month"]):
+        lookback_days = 30
+    elif any(k in prompt_lower for k in ["last quarter", "past quarter", "90 days", "3 months"]):
+        lookback_days = 90
+    elif any(k in prompt_lower for k in ["6 months", "half year", "180 days"]):
+        lookback_days = 180
+    else:
+        lookback_days = time_window_ui.value
 
-    top_books = con.sql("""
-        SELECT title, author, genre, SUM(quantity) AS units_sold
-        FROM store_sales
-        GROUP BY title, author, genre
-        ORDER BY units_sold DESC
-        LIMIT 8
-    """).pl()
+    with con.cursor() as cur:
+        genre_perf = cur.sql(f"""
+            WITH bounds AS (
+                SELECT MAX(CAST(order_date AS DATE)) AS max_date FROM store_sales
+            ),
+            filtered_sales AS (
+                SELECT s.*
+                FROM store_sales s, bounds b
+                WHERE CAST(s.order_date AS DATE) > b.max_date - INTERVAL '{lookback_days} days'
+            )
+            SELECT 
+                i.genre,
+                COUNT(DISTINCT i.isbn_13) AS titles_carried,
+                SUM(i.stock_on_hand) AS total_stock,
+                SUM(CASE WHEN i.stock_on_hand <= i.reorder_point + 1 THEN 1 ELSE 0 END) AS low_stock_titles,
+                COALESCE(SUM(s.quantity), 0) AS units_sold,
+                ROUND(COALESCE(SUM(s.line_subtotal), 0), 2) AS revenue
+            FROM books_inventory i
+            LEFT JOIN filtered_sales s ON i.isbn_13 = s.isbn_13
+            GROUP BY i.genre
+            ORDER BY units_sold DESC
+        """).pl()
+
+        top_books = cur.sql(f"""
+            WITH bounds AS (
+                SELECT MAX(CAST(order_date AS DATE)) AS max_date FROM store_sales
+            )
+            SELECT s.title, s.author, s.genre, SUM(s.quantity) AS units_sold
+            FROM store_sales s, bounds b
+            WHERE CAST(s.order_date AS DATE) > b.max_date - INTERVAL '{lookback_days} days'
+            GROUP BY s.title, s.author, s.genre
+            ORDER BY units_sold DESC
+            LIMIT 8
+        """).pl()
 
     store_context = (
-        f"Store 12-Month Genre Performance:\n{genre_perf.to_dicts()}\n\n"
-        f"Top 8 Best-Selling Store Titles:\n{top_books.to_dicts()}"
+        f"Active Sales Window: Trailing {lookback_days} days\n"
+        f"Store Genre Performance (Trailing {lookback_days} Days):\n{genre_perf.to_dicts()}\n\n"
+        f"Top 8 Best-Selling Store Titles (Trailing {lookback_days} Days):\n{top_books.to_dicts()}"
     )
 
     system_prompt = f"""
     You are an inventory buyer assistant for an independent bookstore.
-    Use the store's real sales and inventory summary below to influence your recommendations—especially when the user asks open-ended questions like "what should I stock?" or "what's selling well?".
+    Use the store's real sales and inventory summary for the trailing {lookback_days} days below to influence your recommendations.
 
     {store_context}
 
     Translate the user's request into JSON SQL filter parameters. Return ONLY valid JSON with these exact keys:
-    - "genre": one of {valid_subjects} or null (if unspecified, pick the strongest performing genre from the store data that fits their prompt, or null for all genres)
+    - "genre": one of {valid_subjects} or null (if unspecified, pick the strongest performing genre from the trailing {lookback_days}-day store data that fits their prompt, or null for all genres)
     - "min_year": integer publication year or null
     - "max_year": integer publication year or null
-    - "min_editions": integer minimum Open Library edition count (default 10 if looking for proven demand, or null)
+    - "min_readers": integer minimum Hardcover reader count (default 500 if looking for proven reader demand, or null)
     - "stock_mode": one of:
-        - "new_to_stock" (Open Library titles NOT currently in books_inventory—best for expanding a strong genre)
+        - "new_to_stock" (Hardcover titles NOT currently in books_inventory—best for expanding a strong genre)
         - "restock_existing" (titles already in books_inventory, sorted by store sales velocity & low stock)
-        - "all" (combine both Open Library candidates and existing store catalog)
-    - "reasoning": 1-2 sentences referencing actual store sales/stock numbers to explain why you chose these filters.
+        - "all" (combine both Hardcover candidates and existing store catalog)
+    - "reasoning": 1-2 sentences referencing the actual trailing {lookback_days}-day store sales/stock numbers to explain why you chose these filters.
     """
 
     response = requests.post(
         "https://openrouter.ai/api/v1/chat/completions",
         headers={
-            "Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY']}",
+            "Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY'].strip()}",
             "Content-Type": "application/json",
         },
         json={
@@ -125,74 +157,85 @@ def _(con, json, mo, os, query_form, requests, valid_subjects):
         },
         timeout=30,
     )
-    response.raise_for_status()
-    filters = json.loads(response.json()["choices"][0]["message"]["content"])
+    if not response.ok:
+        raise RuntimeError(f"OpenRouter error {response.status_code}: {response.text}")
+
+    raw_content = response.json()["choices"][0]["message"]["content"].strip()
+    if raw_content.startswith("```"):
+        raw_content = raw_content.strip("`").removeprefix("json").strip()
+
+    filters = json.loads(raw_content)
 
     mo.callout(
-        mo.md(f"**AI Buyer Recommendation:** {filters.get('reasoning', '')}\n\n`{filters}`"),
+        mo.md(f"**AI Buyer Recommendation (Trailing {lookback_days} Days):** {filters.get('reasoning', '')}\n\n`{filters}`"),
         kind="info",
     )
-    return filters, genre_perf
+    return filters, genre_perf, lookback_days
 
 
 @app.cell
-def _(alt, con, filters, mo):
+def _(alt, con, filters, mo, time_window_ui):
     genre_val = filters.get("genre")
     min_year = filters.get("min_year")
     max_year = filters.get("max_year")
-    min_editions = filters.get("min_editions") or 1
+    min_readers = filters.get("min_readers") or 1
     stock_mode = filters.get("stock_mode", "all")
+    lookback_days = int(time_window_ui.value)
 
-    sql = """
-    WITH ol_books AS (
+    sql = f"""
+    WITH hc_books AS (
         SELECT
             b.book_key,
             b.title,
             b.subject AS genre,
             b.first_publish_year,
-            b.edition_count,
+            b.edition_count AS hc_users_count,
             STRING_AGG(DISTINCT ba.author_name, ', ') AS author
         FROM books b
         LEFT JOIN book_authors ba ON b.book_key = ba.book_key
         GROUP BY b.book_key, b.title, b.subject, b.first_publish_year, b.edition_count
     ),
+    bounds AS (
+        SELECT MAX(CAST(order_date AS DATE)) AS max_date FROM store_sales
+    ),
     sales_summary AS (
         SELECT
-            isbn_13,
-            SUM(quantity) AS units_sold_12m,
-            ROUND(SUM(line_subtotal), 2) AS revenue_12m
-        FROM store_sales
-        GROUP BY isbn_13
+            s.isbn_13,
+            SUM(s.quantity) AS units_sold_period,
+            ROUND(SUM(s.line_subtotal), 2) AS revenue_period
+        FROM store_sales s, bounds b
+        WHERE CAST(s.order_date AS DATE) > b.max_date - INTERVAL '{lookback_days} days'
+        GROUP BY s.isbn_13
     )
     SELECT
-        COALESCE(inv.title, ol.title) AS title,
-        COALESCE(inv.author, ol.author) AS author,
-        COALESCE(inv.genre, ol.genre) AS genre,
-        COALESCE(inv.publication_year, ol.first_publish_year) AS pub_year,
-        COALESCE(ol.edition_count, inv.openlibrary_edition_count) AS ol_editions,
+        COALESCE(inv.title, hc.title) AS title,
+        COALESCE(inv.author, hc.author) AS author,
+        COALESCE(inv.genre, hc.genre) AS genre,
+        COALESCE(inv.publication_year, hc.first_publish_year) AS pub_year,
+        COALESCE(hc.hc_users_count, 0) AS hc_readers,
         COALESCE(inv.stock_on_hand, 0) AS stock_on_hand,
-        COALESCE(s.units_sold_12m, 0) AS units_sold_12m,
-        COALESCE(s.revenue_12m, 0.0) AS revenue_12m,
+        COALESCE(s.units_sold_period, 0) AS units_sold_period,
+        COALESCE(s.revenue_period, 0.0) AS revenue_period,
         CASE
-            WHEN inv.isbn_13 IS NULL THEN 'Not in Store (Open Library)'
+            WHEN inv.isbn_13 IS NULL THEN 'Not in Store (Hardcover)'
             WHEN inv.stock_on_hand <= inv.reorder_point + 1 THEN 'Low Stock - Reorder'
             ELSE 'In Stock'
         END AS status
-    FROM ol_books ol
+    FROM hc_books hc
     FULL OUTER JOIN books_inventory inv
-        ON LOWER(TRIM(ol.title)) = LOWER(TRIM(inv.title))
+        ON LOWER(TRIM(hc.title)) = LOWER(TRIM(inv.title))
     LEFT JOIN sales_summary s
         ON inv.isbn_13 = s.isbn_13
-    WHERE (? IS NULL OR COALESCE(inv.genre, ol.genre) = ?)
-      AND (? IS NULL OR COALESCE(inv.publication_year, ol.first_publish_year) >= ?)
-      AND (? IS NULL OR COALESCE(inv.publication_year, ol.first_publish_year) <= ?)
-      AND COALESCE(ol.edition_count, inv.openlibrary_edition_count, 0) >= ?
+    WHERE (? IS NULL OR COALESCE(inv.genre, hc.genre) = ?)
+      AND (? IS NULL OR COALESCE(inv.publication_year, hc.first_publish_year) >= ?)
+      AND (? IS NULL OR COALESCE(inv.publication_year, hc.first_publish_year) <= ?)
+      AND COALESCE(hc.hc_users_count, 0) >= ?
       AND (
           ? = 'all'
           OR (? = 'new_to_stock' AND inv.isbn_13 IS NULL)
           OR (? = 'restock_existing' AND inv.isbn_13 IS NOT NULL)
       )
-    ORDER BY units_sold_12m DESC, ol_editions DESC
+    ORDER BY units_sold_period DESC, hc_readers DESC
     LIMIT 25
     """
 
@@ -200,22 +243,23 @@ def _(alt, con, filters, mo):
         genre_val, genre_val,
         min_year, min_year,
         max_year, max_year,
-        min_editions,
+        min_readers,
         stock_mode, stock_mode, stock_mode,
     ]
 
-    results_df = con.sql(sql, params=params).pl()
+    with con.cursor() as curs:
+        results_df = curs.sql(sql, params=params).pl()
 
     chart = (
         alt.Chart(results_df.head(12))
         .mark_bar()
         .encode(
-            x=alt.X("ol_editions:Q", title="Open Library Edition Count (Global Demand)"),
+            x=alt.X("hc_readers:Q", title="Hardcover Reader Count (Community Demand)"),
             y=alt.Y("title:N", sort="-x", title="Book Title"),
             color=alt.Color("status:N", title="Store Inventory Status"),
-            tooltip=["title", "author", "genre", "pub_year", "ol_editions", "stock_on_hand", "units_sold_12m", "status"],
+            tooltip=["title", "author", "genre", "pub_year", "hc_readers", "stock_on_hand", "units_sold_period", "status"],
         )
-        .properties(title="Recommended Titles: Global Editions vs. Store Status", width=600, height=350)
+        .properties(title="Recommended Titles: Hardcover Reader Demand vs. Store Status", width=600, height=350)
     )
 
     mo.vstack([
@@ -223,13 +267,24 @@ def _(alt, con, filters, mo):
         mo.ui.altair_chart(chart),
         mo.ui.table(results_df),
     ])
-    return (results_df,)
+    return lookback_days, results_df
 
 
 @app.cell
-def _(genre_perf, json, mo, os, query_form, requests, results_df):
-    # Cell 5: AI Specific Book Pick grounded in the SQL query results
-    mo.stop(results_df.is_empty(), mo.md("*No matching titles found to recommend—try broadening your request.*"))
+def _(
+    genre_perf,
+    json,
+    lookback_days,
+    mo,
+    os,
+    query_form,
+    requests,
+    results_df,
+):
+    mo.stop(
+        results_df.is_empty(),
+        mo.md("*No matching titles found to recommend—try broadening your request.*"),
+    )
 
     candidates = results_df.head(15).to_dicts()
 
@@ -237,16 +292,16 @@ def _(genre_perf, json, mo, os, query_form, requests, results_df):
     You are a senior book buyer for an independent bookstore.
     The owner asked: "{query_form.value}"
 
-    Here is the store's 12-month genre performance:
-    {genre_perf.to_dicts()}
+    Here is the store's trailing {lookback_days}-day genre performance:
+    {json.dumps(genre_perf.to_dicts(), default=float)}
 
-    Here are the exact matching titles returned from our database (Open Library + Store Inventory/POS):
-    {json.dumps(candidates, indent=2)}
+    Here are the exact matching titles returned from our database (Hardcover + Store Inventory/POS):
+    {json.dumps(candidates, indent=2, default=float)}
 
     Pick the SINGLE best specific book from the list above for the owner to order or feature right now, plus one strong runner-up.
     Rules:
     - You MUST only recommend titles present in the JSON list above.
-    - Cite the exact numbers from the data (Open Library edition count, publication year, current stock on hand, or 12-month units sold).
+    - Cite the exact numbers from the data (Hardcover reader count, publication year, current stock on hand, or {lookback_days}-day units sold).
     - Suggest a recommended order quantity (e.g., 4–8 copies) and a brief merchandising tip (e.g., staff pick table, front-of-store display).
     - Format cleanly in short Markdown bullet points.
     """
@@ -269,9 +324,8 @@ def _(genre_perf, json, mo, os, query_form, requests, results_df):
         raise RuntimeError(f"OpenRouter error {pick_resp.status_code}: {pick_resp.text}")
 
     ai_book_pick = pick_resp.json()["choices"][0]["message"]["content"]
-
     mo.callout(
-        mo.md(f"### Top Buyer Pick from Matching Results\n\n{ai_book_pick}"),
+        mo.md(f"### Top Buyer Pick (Trailing {lookback_days} Days)\n\n{ai_book_pick}"),
         kind="success",
     )
     return
