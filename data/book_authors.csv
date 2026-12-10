@@ -1,3 +1,246 @@
 book_key,author_name,author_key
-/books/106050,Agatha Christie,/authors/106050-0
-/books/353770,Tana French,/authors/353770-0
+/books/379760,George Orwell,/authors/379760-0
+/books/379760,Shepard Fairey,/authors/379760-1
+/books/379760,Peter Hobley Davison,/authors/379760-2
+/books/427578,Andy Weir,/authors/427578-0
+/books/328491,J.K. Rowling,/authors/328491-0
+/books/328491,Mary GrandPré,/authors/328491-1
+/books/312460,Frank Herbert,/authors/312460-0
+/books/88639,Suzanne Collins,/authors/88639-0
+/books/429306,J.K. Rowling,/authors/429306-0
+/books/429306,Mary GrandPré,/authors/429306-1
+/books/446681,Matt Dinniman,/authors/446681-0
+/books/446681,Will Staehle,/authors/446681-1
+/books/2459845,J.R.R. Tolkien,/authors/2459845-0
+/books/376219,J.K. Rowling,/authors/376219-0
+/books/383236,Mary GrandPré,/authors/383236-0
+/books/383236,J.K. Rowling,/authors/383236-1
+/books/427473,Pierce Brown,/authors/427473-0
+/books/369692,Brandon Sanderson,/authors/369692-0
+/books/427798,Douglas Adams,/authors/427798-0
+/books/428465,J.K. Rowling,/authors/428465-0
+/books/428465,Mary GrandPré,/authors/428465-1
+/books/375938,Ray Bradbury,/authors/375938-0
+/books/428506,J.K. Rowling,/authors/428506-0
+/books/428506,Mary GrandPré,/authors/428506-1
+/books/382143,J.K. Rowling,/authors/382143-0
+/books/292354,Andy Weir,/authors/292354-0
+/books/139773,J.R.R. Tolkien,/authors/139773-0
+/books/644,George R.R. Martin,/authors/644-0
+/books/208339,Cixin Liu,/authors/208339-0
+/books/208339,Ken Liu,/authors/208339-1
+/books/377193,F. Scott Fitzgerald,/authors/377193-0
+/books/377193,Jesmyn Ward,/authors/377193-1
+/books/386446,Brandon Sanderson,/authors/386446-0
+/books/427971,Martha Wells,/authors/427971-0
+/books/374328,Aldous Huxley,/authors/374328-0
+/books/175780,Suzanne Collins,/authors/175780-0
+/books/26363,Ernest Cline,/authors/26363-0
+/books/463683,Suzanne Collins,/authors/463683-0
+/books/175280,Susanna Clarke,/authors/175280-0
+/books/714600,Rebecca Yarros,/authors/714600-0
+/books/379217,Patrick Rothfuss,/authors/379217-0
+/books/158268,Orson Scott Card,/authors/158268-0
+/books/377799,Margaret Atwood,/authors/377799-0
+/books/428018,Matt Haig,/authors/428018-0
+/books/427383,Brandon Sanderson,/authors/427383-0
+/books/57214,Blake Crouch,/authors/57214-0
+/books/446680,Matt Dinniman,/authors/446680-0
+/books/80378,Madeline Miller,/authors/80378-0
+/books/337236,Paulo Coelho,/authors/337236-0
+/books/383598,Madeline Miller,/authors/383598-0
+/books/379631,J.R.R. Tolkien,/authors/379631-0
+/books/122240,Kurt Vonnegut,/authors/122240-0
+/books/427621,James S. A. Corey,/authors/427621-0
+/books/428290,Sarah J. Maas,/authors/428290-0
+/books/103241,Brandon Sanderson,/authors/103241-0
+/books/657,Neil Gaiman,/authors/657-0
+/books/479910,Gabrielle Zevin,/authors/479910-0
+/books/313448,William Gibson,/authors/313448-0
+/books/313448,Giampaolo Cossato,/authors/313448-1
+/books/313448,Sandro Sandrelli,/authors/313448-2
+/books/446730,Matt Dinniman,/authors/446730-0
+/books/427460,Dan Simmons,/authors/427460-0
+/books/378949,Susan Shillinglaw,/authors/378949-0
+/books/378949,John Steinbeck,/authors/378949-1
+/books/188628,Isaac Asimov,/authors/188628-0
+/books/219252,Rick Riordan,/authors/219252-0
+/books/496492,R.F. Kuang,/authors/496492-0
+/books/427825,N. K. Jemisin,/authors/427825-0
+/books/428023,James Clear,/authors/428023-0
+/books/594985,James Islington,/authors/594985-0
+/books/36087,Cormac McCarthy,/authors/36087-0
+/books/378044,Pierce Brown,/authors/378044-0
+/books/300042,Markus Zusak,/authors/300042-0
+/books/373163,Dan Brown,/authors/373163-0
+/books/249097,Amal El-Mohtar,/authors/249097-0
+/books/249097,Max Gladstone,/authors/249097-1
+/books/375634,Yuval Noah Harari,/authors/375634-0
+/books/268150,Philip K. Dick,/authors/268150-0
+/books/340654,Taylor Jenkins Reid,/authors/340654-0
+/books/1218611,Stieg Larsson,/authors/1218611-0
+/books/143200,R.F. Kuang,/authors/143200-0
+/books/2008536,Agatha Christie,/authors/2008536-0
+/books/427456,Pierce Brown,/authors/427456-0
+/books/99422,Andy Weir,/authors/99422-0
+/books/427393,Frank Herbert,/authors/427393-0
+/books/480139,Daniel Keyes,/authors/480139-0
+/books/166849,Donna Tartt,/authors/166849-0
+/books/123621,Dan Brown,/authors/123621-0
+/books/187993,Alex Michaelides,/authors/187993-0
+/books/302088,Stephenie Meyer,/authors/302088-0
+/books/197990,John Green,/authors/197990-0
+/books/338117,John Steinbeck,/authors/338117-0
+/books/70825,Joseph Heller,/authors/70825-0
+/books/590689,R.F. Kuang,/authors/590689-0
+/books/1145808,Gillian Flynn,/authors/1145808-0
+/books/71101,Khaled Hosseini,/authors/71101-0
+/books/242987,Mark Manson,/authors/242987-0
+/books/467600,Jennette McCurdy,/authors/467600-0
+/books/495645,Viktor E. Frankl,/authors/495645-0
+/books/495645,Gordon W. Allport,/authors/495645-1
+/books/242841,Daniel Kahneman,/authors/242841-0
+/books/342142,Sylvia Plath,/authors/342142-0
+/books/61787,Sally Rooney,/authors/61787-0
+/books/469437,Otto H. Frank,/authors/469437-0
+/books/469437,Mirjam Pressler,/authors/469437-1
+/books/469437,Susan Massotty,/authors/469437-2
+/books/478556,Anthony Doerr,/authors/478556-0
+/books/776952,Haruki Murakami,/authors/776952-0
+/books/776952,Jay Rubin,/authors/776952-1
+/books/44186,Tara Westover,/authors/44186-0
+/books/44186,Julia Whelan,/authors/44186-1
+/books/182003,Paula Hawkins,/authors/182003-0
+/books/511526,Freida McFadden,/authors/511526-0
+/books/428261,Delia Owens,/authors/428261-0
+/books/382641,Mark Haddon,/authors/382641-0
+/books/1363747,Cormac McCarthy,/authors/1363747-0
+/books/437572,Richard Osman,/authors/437572-0
+/books/385032,Bill Bryson,/authors/385032-0
+/books/127044,Min Jin Lee,/authors/127044-0
+/books/375534,Agatha Christie,/authors/375534-0
+/books/427812,Dale Carnegie,/authors/427812-0
+/books/547,Stephen King,/authors/547-0
+/books/382513,Holly Jackson,/authors/382513-0
+/books/261931,Fredrik Backman,/authors/261931-0
+/books/261931,Henning Koch,/authors/261931-1
+/books/481892,Shelby Van Pelt,/authors/481892-0
+/books/375470,Lucia Graves,/authors/375470-0
+/books/375470,Carlos Ruiz Zafón,/authors/375470-1
+/books/432760,Colleen Hoover,/authors/432760-0
+/books/428778,Ali Hazelwood,/authors/428778-0
+/books/98094,Ken Follett,/authors/98094-0
+/books/444639,Stephenie Meyer,/authors/444639-0
+/books/447329,Taylor Jenkins Reid,/authors/447329-0
+/books/1708426,Stuart Turton,/authors/1708426-0
+/books/512106,Barbara Kingsolver,/authors/512106-0
+/books/490300,Bonnie Garmus,/authors/490300-0
+/books/454009,Emily Henry,/authors/454009-0
+/books/375422,John Williams,/authors/375422-0
+/books/375422,John McGahern,/authors/375422-1
+/books/375422,Alfred Molina,/authors/375422-2
+/books/342900,Stephenie Meyer,/authors/342900-0
+/books/433405,Fredrik Backman,/authors/433405-0
+/books/221025,Larry McMurtry,/authors/221025-0
+/books/212769,Kristin Hannah,/authors/212769-0
+/books/654,Stephenie Meyer,/authors/654-0
+/books/381772,Casey McQuiston,/authors/381772-0
+/books/368817,John Green,/authors/368817-0
+/books/444640,Reg Keeland,/authors/444640-0
+/books/444640,Stieg Larsson,/authors/444640-1
+/books/263530,Daphne du Maurier,/authors/263530-0
+/books/465017,Stephen Hawking,/authors/465017-0
+/books/374018,Walter Isaacson,/authors/374018-0
+/books/180646,Amor Towles,/authors/180646-0
+/books/378059,Stephen J. Dubner,/authors/378059-0
+/books/378059,Steven D. Levitt,/authors/378059-1
+/books/428546,Jennifer Lynn Barnes,/authors/428546-0
+/books/429002,Emily Henry,/authors/429002-0
+/books/382805,Bret Easton Ellis,/authors/382805-0
+/books/357003,Sayaka Murata,/authors/357003-0
+/books/357003,Ginny Tapley Takemori,/authors/357003-1
+/books/428211,Michelle Zauner,/authors/428211-0
+/books/66795,Malcolm Gladwell,/authors/66795-0
+/books/365331,William Weaver,/authors/365331-0
+/books/365331,Umberto Eco,/authors/365331-1
+/books/817984,Susan Cain,/authors/817984-0
+/books/306986,Cal Newport,/authors/306986-0
+/books/555,Dan Brown,/authors/555-0
+/books/379737,Colleen Hoover,/authors/379737-0
+/books/1148409,Liz Moore,/authors/1148409-0
+/books/432661,Emily Henry,/authors/432661-0
+/books/130839,Gillian Flynn,/authors/130839-0
+/books/1941363,Caro Claire Burke,/authors/1941363-0
+/books/39920,Gail Honeyman,/authors/39920-0
+/books/429258,Veronica Roth,/authors/429258-0
+/books/2010782,Patrick Süskind,/authors/2010782-0
+/books/429559,Truman Capote,/authors/429559-0
+/books/35078,Elie Wiesel,/authors/35078-0
+/books/35078,François Mauriac,/authors/35078-1
+/books/35078,Stella Rodway,/authors/35078-2
+/books/136692,Kazuo Ishiguro,/authors/136692-0
+/books/82069,Arthur Golden,/authors/82069-0
+/books/211614,Erik Larson,/authors/211614-0
+/books/32698,Matthew Walker,/authors/32698-0
+/books/32698,Steve West,/authors/32698-1
+/books/431486,Morgan Housel,/authors/431486-0
+/books/427440,Jared Diamond,/authors/427440-0
+/books/374373,A.S. Byatt,/authors/374373-0
+/books/374373,Toni Morrison,/authors/374373-1
+/books/429099,Jennifer L. Armentrout,/authors/429099-0
+/books/1222090,Charles Duhigg,/authors/1222090-0
+/books/433209,Michael Henry Heim,/authors/433209-0
+/books/433209,Milan Kundera,/authors/433209-1
+/books/368611,Jon Krakauer,/authors/368611-0
+/books/825221,Emily Henry,/authors/825221-0
+/books/427404,Diana Gabaldon,/authors/427404-0
+/books/1577527,John Green,/authors/1577527-0
+/books/375699,Trevor Noah,/authors/375699-0
+/books/381825,Abraham Verghese,/authors/381825-0
+/books/381825,Paul Kalanithi,/authors/381825-1
+/books/358355,Bessel van der Kolk,/authors/358355-0
+/books/431113,James Baldwin,/authors/431113-0
+/books/431113,Caryl Phillips,/authors/431113-1
+/books/216957,John Green,/authors/216957-0
+/books/149844,Albert Camus,/authors/149844-0
+/books/149844,Stuart Gilbert,/authors/149844-1
+/books/180214,Stephen King,/authors/180214-0
+/books/801806,Ali Hazelwood,/authors/801806-0
+/books/524206,Emily Henry,/authors/524206-0
+/books/231710,Alice Oseman,/authors/231710-0
+/books/253778,Stephen R. Covey,/authors/253778-0
+/books/336232,Benjamin Alire Sáenz,/authors/336232-0
+/books/361299,Mitch Albom,/authors/361299-0
+/books/429888,Tahl Raz,/authors/429888-0
+/books/429888,Chris Voss,/authors/429888-1
+/books/427347,Art Spiegelman,/authors/427347-0
+/books/427391,Malcolm Gladwell,/authors/427391-0
+/books/427444,Oliver Burkeman,/authors/427444-0
+/books/385932,John Carreyrou,/authors/385932-0
+/books/337,Michelle Obama,/authors/337-0
+/books/1162890,Jon Krakauer,/authors/1162890-0
+/books/383308,Ta-Nehisi Coates,/authors/383308-0
+/books/192351,Cal Newport,/authors/192351-0
+/books/429799,Hunter S. Thompson,/authors/429799-0
+/books/429799,Ralph Steadman,/authors/429799-1
+/books/191614,Malcolm Gladwell,/authors/191614-0
+/books/265529,Anthony Bourdain,/authors/265529-0
+/books/428153,Raymond Todd,/authors/428153-0
+/books/428153,Richard P. Feynman,/authors/428153-1
+/books/510471,Rebecca Skloot,/authors/510471-0
+/books/427777,Ichiro Kishimi,/authors/427777-0
+/books/427777,Fumitake Koga,/authors/427777-1
+/books/427448,Malcolm Gladwell,/authors/427448-0
+/books/210881,Robert M. Pirsig,/authors/210881-0
+/books/267674,Robin Wall Kimmerer,/authors/267674-0
+/books/12666,Jeannette Walls,/authors/12666-0
+/books/463072,Oliver Sacks,/authors/463072-0
+/books/172036,Hans Rosling,/authors/172036-0
+/books/305395,Tina Fey,/authors/305395-0
+/books/272075,Jordan B. Peterson,/authors/272075-0
+/books/330490,Robert Greene,/authors/330490-0
+/books/330490,Joost Elffers,/authors/330490-1
+/books/428232,Richard Dawkins,/authors/428232-0
+/books/185229,Robert T. Kiyosaki,/authors/185229-0
+/books/185229,Sharon L. Lechter,/authors/185229-1
+/books/427572,Barack Obama,/authors/427572-0

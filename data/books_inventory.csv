@@ -1,3 +1,141 @@
 isbn_13,title,author,genre,format,unit_price,publication_year,publisher,page_count,cost_price,stock_on_hand,reorder_point,shelf_location,days_since_last_sale
-9781429534314,In the Woods,Tana French,mystery,Paperback,16.99,2007,Penguin Press,464,9.34,8,3,MY-A2,7
-9789792283679,The Seven Dials Mystery,Agatha Christie,mystery,Paperback,16.99,1929,Penguin Press,222,9.34,0,6,MY-A2,33
+9785550155189,The Da Vinci Code,Dan Brown,mystery,Paperback,16.99,2003,Penguin Press,480,9.34,8,3,MY-A2,7
+9781847245458,The Girl with the Dragon Tattoo,Stieg Larsson,mystery,Paperback,16.99,2005,Penguin Press,465,9.34,0,6,MY-A2,33
+9780007275328,And Then There Were None,Agatha Christie,mystery,Paperback,16.99,1939,Atria Books,116,9.34,14,4,MY-A2,29
+9781400031702,The Secret History,Donna Tartt,mystery,Paperback,18.99,1992,Harper,578,10.44,7,3,MY-B2,22
+9780552150736,Angels & Demons,Dan Brown,mystery,Paperback,18.99,2000,Tor Books,496,10.44,2,4,MY-A1,25
+9788858430774,The Silent Patient,Alex Michaelides,mystery,Paperback,16.99,2019,Ballantine Books,290,9.34,16,5,MY-A1,30
+9780063250833,Yellowface,R.F. Kuang,mystery,Paperback,16.99,2023,Harper,326,9.34,2,6,MY-B1,37
+9781780228662,Gone Girl,Gillian Flynn,mystery,Paperback,17.99,2012,Ballantine Books,415,9.89,1,3,MY-A1,15
+9781594633669,The Girl on the Train,Paula Hawkins,mystery,Paperback,16.99,2011,Penguin Press,325,9.34,13,6,MY-B1,23
+9781803144382,The Housemaid,Freida McFadden,mystery,Paperback,17.99,2022,Riverhead Books,334,9.89,8,5,MY-A2,35
+9781984827616,Where the Crawdads Sing,Delia Owens,mystery,Paperback,17.99,2018,Harper,379,9.89,10,4,MY-A2,44
+9780099563167,The Curious Incident of the Dog in the Night-Time,Mark Haddon,mystery,Paperback,18.99,2003,Ballantine Books,226,10.44,0,3,MY-B2,18
+9780241425442,The Thursday Murder Club,Richard Osman,mystery,Paperback,16.99,2020,Harper,377,9.34,15,4,MY-B1,14
+9780007282630,Murder on the Orient Express,Agatha Christie,mystery,Paperback,19.99,1934,Penguin Press,232,10.99,15,6,MY-B1,9
+9781473662070,Misery,Stephen King,mystery,Paperback,17.99,1987,Riverhead Books,384,9.89,13,5,MY-B2,24
+9781405293181,A Good Girl's Guide to Murder,Holly Jackson,mystery,Paperback,17.99,2019,Tor Books,370,9.89,7,4,MY-A1,10
+9781526649669,Remarkably Bright Creatures,Shelby Van Pelt,mystery,Paperback,17.99,2022,Atria Books,360,9.89,14,6,MY-B2,34
+9780752859545,The Shadow of the Wind,Lucia Graves,mystery,Paperback,18.99,2001,Harper,487,10.44,6,3,MY-B1,42
+9789896687403,Verity,Colleen Hoover,mystery,Paperback,18.99,2018,Atria Books,338,10.44,7,3,MY-A1,17
+9780001708426,The 7 1/2 Deaths of Evelyn Hardcastle,Stuart Turton,mystery,Paperback,17.99,2018,Harper,480,9.89,9,3,MY-A2,10
+9780141036144,1984,George Orwell,science_fiction,Paperback,18.99,1949,Tor Books,336,10.44,14,4,SF-B1,32
+9780593135204,Project Hail Mary,Andy Weir,science_fiction,Paperback,16.99,2021,Penguin Press,476,9.34,9,3,SF-A1,16
+9780441172719,Dune,Frank Herbert,science_fiction,Paperback,16.99,1965,Riverhead Books,528,9.34,6,3,SF-A2,9
+9780439023481,The Hunger Games,Suzanne Collins,science_fiction,Paperback,19.99,2008,Atria Books,374,10.99,15,4,SF-A2,35
+9780345539809,Red Rising,Pierce Brown,science_fiction,Paperback,17.99,2014,Atria Books,382,9.89,12,5,SF-B2,8
+9781529034523,The Hitchhiker's Guide to the Galaxy,Douglas Adams,science_fiction,Paperback,17.99,1979,Riverhead Books,199,9.89,0,4,SF-A2,38
+9780007491568,Fahrenheit 451,Ray Bradbury,science_fiction,Paperback,17.99,1963,Penguin Press,227,9.89,0,3,SF-A1,3
+9780804139021,The Martian,Andy Weir,science_fiction,Paperback,18.99,2011,Harper,385,10.44,9,3,SF-B2,14
+9780765382030,The Three-Body Problem,Cixin Liu,science_fiction,Paperback,17.99,2006,Atria Books,400,9.89,3,6,SF-A2,7
+9781250214713,All Systems Red,Martha Wells,science_fiction,Paperback,16.99,2017,Atria Books,176,9.34,14,6,SF-A1,44
+9791035819149,Brave New World,Aldous Huxley,science_fiction,Paperback,16.99,1932,Tor Books,332,9.34,10,3,SF-A2,13
+9780439023498,Catching Fire,Suzanne Collins,science_fiction,Paperback,17.99,2009,Ballantine Books,391,9.89,1,6,SF-B2,16
+9780099560432,Ready Player One,Ernest Cline,science_fiction,Paperback,16.99,2011,Tor Books,384,9.34,16,6,SF-A1,42
+9780439023511,Mockingjay,Suzanne Collins,science_fiction,Paperback,16.99,2010,Penguin Press,390,9.34,8,3,SF-B2,32
+9780812550702,Ender's Game,Orson Scott Card,science_fiction,Paperback,19.99,1985,Penguin Press,256,10.99,6,4,SF-B2,1
+9780385490818,The Handmaid’s Tale,Margaret Atwood,science_fiction,Paperback,19.99,1985,Ballantine Books,324,10.99,14,5,SF-B2,45
+9781101904220,Dark Matter,Blake Crouch,science_fiction,Paperback,19.99,2016,Tor Books,340,10.99,1,4,SF-A1,21
+9780440180296,"Slaughterhouse-Five, or The Children's Crusade: A Duty-Dance with Death",Kurt Vonnegut,science_fiction,Paperback,16.99,1969,Riverhead Books,215,9.34,13,3,SF-A2,4
+9780316333429,Leviathan Wakes,James S. A. Corey,science_fiction,Paperback,16.99,2011,Harper,561,9.34,0,4,SF-A2,26
+9780441569595,Neuromancer,William Gibson,science_fiction,Paperback,16.99,1984,Riverhead Books,271,9.34,6,4,SF-A1,27
+9781408855652,Harry Potter and the Philosopher's Stone,J.K. Rowling,fantasy,Paperback,18.99,1997,Ballantine Books,309,10.44,5,5,FN-A2,17
+9780439064866,Harry Potter and the Chamber of Secrets,J.K. Rowling,fantasy,Paperback,19.99,1998,Atria Books,341,10.99,10,4,FN-B1,5
+9798217287161,Dungeon Crawler Carl,Matt Dinniman,fantasy,Paperback,16.99,2020,Tor Books,450,9.34,9,6,FN-A2,33
+9780618260300,"The Hobbit, or There and Back Again",J.R.R. Tolkien,fantasy,Paperback,18.99,1937,Penguin Press,320,10.44,7,4,FN-B1,19
+9780439655484,Harry Potter and the Prisoner of Azkaban,J.K. Rowling,fantasy,Paperback,17.99,1999,Riverhead Books,448,9.89,12,6,FN-A1,43
+9780439139595,Harry Potter and the Goblet of Fire,Mary GrandPré,fantasy,Paperback,18.99,2000,Ballantine Books,734,10.44,7,3,FN-A1,7
+9780765311788,Mistborn: The Final Empire,Brandon Sanderson,fantasy,Paperback,17.99,2006,Harper,541,9.89,10,5,FN-B1,14
+9780439358064,Harry Potter and the Order of the Phoenix,J.K. Rowling,fantasy,Paperback,18.99,2003,Tor Books,896,10.44,8,6,FN-B2,18
+9780439784542,Harry Potter and the Half-Blood Prince,J.K. Rowling,fantasy,Paperback,16.99,2005,Harper,672,9.34,7,3,FN-B1,11
+9780545010221,Harry Potter and the Deathly Hallows,J.K. Rowling,fantasy,Paperback,19.99,2007,Tor Books,784,10.99,9,6,FN-A2,35
+0345253434195,The Fellowship of the Ring,J.R.R. Tolkien,fantasy,Paperback,16.99,1937,Atria Books,407,9.34,9,5,FN-A2,3
+9780553588484,A Game of Thrones,George R.R. Martin,fantasy,Paperback,18.99,1996,Ballantine Books,694,10.44,7,5,FN-A2,44
+9780765326355,The Way of Kings,Brandon Sanderson,fantasy,Paperback,17.99,2010,Atria Books,1007,9.89,13,3,FN-A2,16
+9781635575637,Piranesi,Susanna Clarke,fantasy,Paperback,17.99,2019,Penguin Press,245,9.89,6,4,FN-B1,27
+9781649374042,Fourth Wing,Rebecca Yarros,fantasy,Paperback,17.99,2023,Tor Books,517,9.89,5,5,FN-B2,3
+9780756404079,The Name of the Wind,Patrick Rothfuss,fantasy,Paperback,19.99,2007,Ballantine Books,661,10.99,3,4,FN-B1,15
+9781786892720,The Midnight Library,Matt Haig,fantasy,Paperback,17.99,2020,Ballantine Books,304,9.89,11,3,FN-B1,5
+9780765356130,The Well of Ascension,Brandon Sanderson,fantasy,Paperback,18.99,2007,Harper,590,10.44,13,5,FN-B1,2
+9780593820278,Carl's Doomsday Scenario,Matt Dinniman,fantasy,Paperback,16.99,2021,Tor Books,385,9.34,2,5,FN-A1,39
+9780060887964,The Alchemist,Paulo Coelho,fantasy,Paperback,19.99,1988,Atria Books,181,10.99,12,5,FN-A1,25
+9781108426800,The Great Gatsby,F. Scott Fitzgerald,romance,Paperback,17.99,1925,Tor Books,180,9.89,3,5,RM-A2,24
+9780062060617,The Song of Achilles,Madeline Miller,romance,Paperback,19.99,2011,Riverhead Books,384,10.99,10,3,RM-B1,43
+9781529115543,"Tomorrow, and Tomorrow, and Tomorrow",Gabrielle Zevin,romance,Paperback,16.99,2022,Ballantine Books,496,9.34,13,5,RM-B2,45
+9781501139239,The Seven Husbands of Evelyn Hugo,Taylor Jenkins Reid,romance,Paperback,18.99,2017,Harper,389,10.44,3,4,RM-A2,40
+9780316015844,Twilight,Stephenie Meyer,romance,Paperback,18.99,2005,Ballantine Books,544,10.44,8,6,RM-B1,14
+9780525478812,The Fault in Our Stars,John Green,romance,Paperback,19.99,2012,Harper,332,10.99,14,5,RM-A2,33
+9781984822178,Normal People,Sally Rooney,romance,Paperback,19.99,2018,Riverhead Books,273,10.99,10,4,RM-B1,6
+9780375704024,Norwegian Wood,Haruki Murakami,romance,Paperback,17.99,1987,Penguin Press,298,9.89,1,5,RM-A1,3
+9781476738024,A Man Called Ove,Fredrik Backman,romance,Paperback,17.99,2012,Atria Books,295,9.89,9,6,RM-B2,41
+9781408725764,The Love Hypothesis,Ali Hazelwood,romance,Paperback,17.99,2021,Penguin Press,356,9.89,11,6,RM-A1,7
+9781904233879,New Moon,Stephenie Meyer,romance,Paperback,19.99,2006,Atria Books,497,10.99,4,4,RM-A1,36
+9780593553770,Book Lovers,Emily Henry,romance,Paperback,17.99,2022,Harper,338,9.89,12,3,RM-B1,29
+9781904233916,Eclipse,Stephenie Meyer,romance,Paperback,19.99,2007,Atria Books,628,10.99,15,6,RM-B1,16
+9780316067928,Breaking Dawn,Stephenie Meyer,romance,Paperback,18.99,2008,Atria Books,756,10.44,12,6,RM-A1,19
+9781250316776,"Red, White & Royal Blue",Casey McQuiston,romance,Paperback,17.99,2017,Tor Books,448,9.89,15,5,RM-A2,10
+9781423324492,Looking for Alaska,John Green,romance,Paperback,17.99,2005,Tor Books,263,9.89,11,6,RM-B2,27
+9781984806734,Beach Read,Emily Henry,romance,Paperback,18.99,2020,Atria Books,400,10.44,11,6,RM-B2,38
+9780802128256,Convenience Store Woman,Sayaka Murata,romance,Paperback,16.99,2016,Ballantine Books,163,9.34,13,6,RM-B2,27
+9781432899790,It Ends With Us,Colleen Hoover,romance,Paperback,17.99,2016,Atria Books,352,9.89,3,6,RM-A1,25
+9781984806758,People We Meet on Vacation,Emily Henry,romance,Paperback,18.99,2021,Penguin Press,400,10.44,15,6,RM-A1,26
+9780140186420,Of Mice and Men,Susan Shillinglaw,history,Paperback,16.99,1937,Atria Books,144,9.34,7,3,HS-A2,4
+9781439589052,The Book Thief,Markus Zusak,history,Paperback,18.99,2005,Ballantine Books,552,10.44,15,6,HS-B1,25
+9781846558245,Sapiens: A Brief History of Humankind,Yuval Noah Harari,history,Paperback,18.99,2011,Atria Books,443,10.44,9,6,HS-A1,35
+9780062662583,The Poppy War,R.F. Kuang,history,Paperback,16.99,2018,Harper,527,9.34,0,5,HS-A1,2
+9780140186390,East of Eden,John Steinbeck,history,Paperback,17.99,1952,Penguin Press,601,9.89,15,4,HS-A2,9
+9780684833392,Catch-22,Joseph Heller,history,Paperback,19.99,1961,Atria Books,472,10.99,8,3,HS-B1,24
+9781526604743,The Kite Runner,Khaled Hosseini,history,Paperback,17.99,2003,Ballantine Books,336,9.89,7,3,HS-A1,38
+9781476746586,All the Light We Cannot See,Anthony Doerr,history,Paperback,16.99,2014,Atria Books,531,9.34,13,5,HS-A2,5
+9780679641049,Blood Meridian: Or the Evening Redness in the West,Cormac McCarthy,history,Paperback,17.99,1985,Harper,365,9.89,9,3,HS-A1,37
+9780767923224,A Short History of Nearly Everything,Bill Bryson,history,Paperback,16.99,2003,Tor Books,705,9.34,12,5,HS-B1,1
+9781455563920,Pachinko,Min Jin Lee,history,Paperback,19.99,2017,Harper,484,10.99,2,6,HS-B2,10
+9780452280106,The Pillars of the Earth,Ken Follett,history,Paperback,19.99,1989,Ballantine Books,1008,10.99,16,4,HS-B2,30
+9781524798628,Daisy Jones & The Six,Taylor Jenkins Reid,history,Paperback,19.99,2019,Tor Books,422,10.99,10,5,HS-B1,29
+9780063251922,Demon Copperhead,Barbara Kingsolver,history,Paperback,17.99,2022,Ballantine Books,556,9.89,14,6,HS-A1,32
+9780385547345,Lessons in Chemistry,Bonnie Garmus,history,Paperback,18.99,2021,Ballantine Books,400,10.44,11,4,HS-B1,18
+9780099561545,Stoner,John Williams,history,Paperback,18.99,1965,Tor Books,320,10.44,8,3,HS-A2,27
+9781439195260,Lonesome Dove,Larry McMurtry,history,Paperback,19.99,1985,Harper,866,10.99,16,4,HS-B2,29
+9780312577223,The Nightingale,Kristin Hannah,history,Paperback,16.99,2015,Harper,448,9.34,11,3,HS-A2,20
+9780553380163,A Brief History of Time,Stephen Hawking,history,Paperback,18.99,1988,Atria Books,240,10.44,13,6,HS-B1,23
+9780143110439,A Gentleman in Moscow,Amor Towles,history,Paperback,19.99,2016,Tor Books,462,10.99,10,5,HS-A2,21
+9780735211292,Atomic habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones,James Clear,business,Paperback,16.99,2018,Ballantine Books,305,9.34,3,4,BZ-B1,7
+9781441711410,The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life,Mark Manson,business,Paperback,17.99,2016,Ballantine Books,224,9.89,1,5,BZ-A1,35
+9781448177684,Man's Search for Meaning,Viktor E. Frankl,business,Paperback,17.99,1946,Riverhead Books,240,9.89,0,5,BZ-B1,45
+9780374275631,"Thinking, Fast and Slow",Daniel Kahneman,business,Paperback,17.99,2011,Riverhead Books,499,9.89,0,6,BZ-B1,31
+9780060837020,The Bell Jar,Sylvia Plath,business,Paperback,19.99,1963,Ballantine Books,234,10.99,8,6,BZ-B2,8
+9780671027032,How to Win Friends and Influence People,Dale Carnegie,business,Paperback,16.99,1936,Penguin Press,276,9.34,8,6,BZ-A2,37
+9780061234002,Freakonomics: A Rogue Economist Explores the Hidden Side of Everything,Stephen J. Dubner,business,Paperback,18.99,2005,Riverhead Books,340,10.44,6,3,BZ-B2,39
+9780316024976,Outliers: The Story of Success,Malcolm Gladwell,business,Paperback,17.99,2008,Ballantine Books,321,9.89,15,6,BZ-B2,20
+9780141029191,Quiet : The Power of Introverts in a World That Can't Stop Talking,Susan Cain,business,Paperback,16.99,2011,Harper,370,9.34,8,3,BZ-A2,17
+9781455586691,Deep Work: Rules for Focused Success in a Distracted World,Cal Newport,business,Paperback,16.99,2016,Tor Books,304,9.34,4,4,BZ-A2,1
+9781501144325,Why We Sleep: Unlocking the Power of Sleep and Dreams,Matthew Walker,business,Paperback,19.99,2017,Ballantine Books,360,10.99,15,6,BZ-A1,15
+9789390166268,The Psychology of Money,Morgan Housel,business,Paperback,18.99,2020,Tor Books,256,10.44,14,5,BZ-A2,17
+9780385669764,The Power of Habit: Why We Do What We do in Life and Business,Charles Duhigg,business,Paperback,17.99,2012,Harper,304,9.89,1,6,BZ-A2,18
+9780143127741,"The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma",Bessel van der Kolk,business,Paperback,17.99,1994,Riverhead Books,466,9.89,2,3,BZ-B1,29
+9780141045511,The Plague,Albert Camus,business,Paperback,16.99,1947,Ballantine Books,296,9.34,14,6,BZ-B2,29
+9780606323185,The 7 Habits of Highly Effective People,Stephen R. Covey,business,Paperback,16.99,2003,Ballantine Books,432,9.34,16,3,BZ-B1,2
+9780062407801,Never Split the Difference: Negotiating As If Your Life Depended On It,Tahl Raz,business,Paperback,16.99,2016,Riverhead Books,288,9.34,15,4,BZ-A1,44
+9781587243936,The Tipping Point: How Little Things Can Make a Big Difference,Malcolm Gladwell,business,Paperback,18.99,2000,Atria Books,279,10.44,7,3,BZ-B2,18
+9781784704001,Four Thousand Weeks: Time and How to Use It,Oliver Burkeman,business,Paperback,17.99,2021,Tor Books,273,9.89,15,6,BZ-B2,23
+9780593081648,Bad Blood: Secrets and Lies in a Silicon Valley Startup,John Carreyrou,business,Paperback,19.99,2018,Penguin Press,320,10.99,8,5,BZ-B1,27
+9781668022849,I'm Glad My Mom Died,Jennette McCurdy,biography,Paperback,19.99,2022,Riverhead Books,290,10.99,13,5,BG-A1,30
+9780141315195,The Diary of a Young Girl,Otto H. Frank,biography,Paperback,16.99,1947,Atria Books,333,9.34,8,5,BG-A1,43
+9780399590504,Educated: A Memoir,Tara Westover,biography,Paperback,19.99,2018,Ballantine Books,352,10.99,4,6,BG-B2,41
+9788184834239,Steve Jobs,Walter Isaacson,biography,Paperback,19.99,2011,Ballantine Books,656,10.99,1,3,BG-B2,45
+9780525657743,Crying in H Mart,Michelle Zauner,biography,Paperback,19.99,2021,Harper,257,10.99,1,3,BG-A2,20
+9780006128960,Night,Elie Wiesel,biography,Paperback,16.99,1955,Tor Books,126,9.34,6,6,BG-B2,8
+9780330453677,Into the Wild,Jon Krakauer,biography,Paperback,17.99,1996,Riverhead Books,228,9.89,12,6,BG-B1,27
+9781473635289,Born A Crime: Stories from a South African Childhood,Trevor Noah,biography,Paperback,19.99,2016,Penguin Press,288,10.99,4,6,BG-B2,13
+9780812988406,When Breath Becomes Air,Abraham Verghese,biography,Paperback,17.99,2016,Ballantine Books,256,9.89,11,3,BG-B1,1
+9780743455961,On Writing: A Memoir of the Craft,Stephen King,biography,Paperback,18.99,1999,Harper,288,10.44,16,5,BG-B2,10
+9780385484510,"Tuesdays with Morrie: An Old Man, a Young Man and Life's Greatest Lesson",Mitch Albom,biography,Paperback,19.99,1990,Riverhead Books,198,10.99,16,6,BG-B2,30
+9780141014081,The Complete Maus,Art Spiegelman,biography,Paperback,18.99,1992,Riverhead Books,295,10.44,9,4,BG-B2,15
+9781524763138,Becoming,Michelle Obama,biography,Paperback,19.99,2018,Harper,426,10.99,12,3,BG-B2,25
+9780385494786,Into Thin Air: A Personal Account of the Mt. Everest Disaster,Jon Krakauer,biography,Paperback,17.99,1997,Riverhead Books,332,9.89,10,6,BG-B1,7
+9780812983814,Between the World and Me,Ta-Nehisi Coates,biography,Paperback,19.99,2015,Tor Books,337,10.99,12,3,BG-A2,27
+9780679785897,Fear and Loathing in Las Vegas: A Savage Journey to the Heart of the American Dream,Hunter S. Thompson,biography,Paperback,17.99,1971,Ballantine Books,206,9.89,9,3,BG-B2,42
+9780060934910,Kitchen Confidential: Adventures in the Culinary Underbelly,Anthony Bourdain,biography,Paperback,16.99,2000,Atria Books,328,9.34,15,5,BG-B1,41
+9780393019216,"Surely You're Joking, Mr. Feynman!: Adventures of a Curious Character",Raymond Todd,biography,Paperback,19.99,1985,Harper,320,10.99,8,3,BG-B1,15
+9781400052172,The Immortal Life of Henrietta Lacks,Rebecca Skloot,biography,Paperback,16.99,2009,Atria Books,402,9.34,9,6,BG-A2,45
+9780552101660,Zen and the Art of Motorcycle Maintenance: An Inquiry into Values,Robert M. Pirsig,biography,Paperback,18.99,1974,Ballantine Books,417,10.44,0,3,BG-B1,24
