@@ -1,1401 +1,205 @@
 book_key,title,subject,first_publish_year,edition_count,cover_id
-/works/OL262454W,The Hound of the Baskervilles,mystery,1900,1309,8063264
-/works/OL166894W,Преступление и наказание,mystery,1866,1178,9411873
-/works/OL262421W,The Adventures of Sherlock Holmes [12 stories],mystery,1892,1134,6717853
-/works/OL76487W,The Man Who Was Thursday,mystery,1908,1105,8242857
-/works/OL472715W,The Mysterious Affair at Styles,mystery,1920,1092,13699667
-/works/OL471789W,The Secret Adversary,mystery,1922,800,14590159
-/works/OL8763148W,The mystery of Edwin Drood,mystery,1870,598,8243336
-/works/OL262452W,His Last Bow [8 stories],mystery,1917,583,8243267
-/works/OL38663W,Heart of Darkness,mystery,1899,553,12307847
-/works/OL23797W,The Riddle of the Sands,mystery,1903,532,2293974
-/works/OL76501W,Greenmantle,mystery,1915,521,93023
-/works/OL176086W,Basil,mystery,1852,417,12968342
-/works/OL82563W,Harry Potter and the Philosopher's Stone,mystery,1997,401,15155833
-/works/OL176081W,The Law and the Lady,mystery,1875,384,6396941
-/works/OL1315930W,Trent's Last Case,mystery,1900,356,118583
-/works/OL76595W,Prester John,mystery,1900,339,5981967
-/works/OL2234917W,Whose Body?,mystery,1923,319,8311819
-/works/OL176068W,The Black Robe,mystery,1881,303,1759983
-/works/OL472073W,Murder on the Links,mystery,1923,273,14582832
-/works/OL176085W,Armadale,mystery,1866,261,780215
-/works/OL6438811W,Fifty Candles,mystery,1926,258,1956467
-/works/OL1518053W,The Angel of Terror,mystery,1923,254,1814681
-/works/OL471576W,Murder on the Orient Express,mystery,1933,250,11100465
-/works/OL176090W,No name,mystery,1862,236,103261
-/works/OL250352W,The Amateur Cracksman,mystery,1899,223,2895793
-/works/OL471932W,The Murder of Roger Ackroyd,mystery,1926,221,13151356
-/works/OL471940W,Poirot investigates,mystery,1924,216,13670505
-/works/OL176076W,The legacy of Cain,mystery,1859,212,494040
-/works/OL137397W,The After House,mystery,1914,203,2757973
-/works/OL76837W,The Da Vinci Code,mystery,2003,203,9255229
-/works/OL472549W,The Man in the Brown Suit,mystery,1924,201,11153508
-/works/OL471724W,Death on the Nile,mystery,1937,188,14066646
-/works/OL137396W,The Circular Staircase,mystery,1908,182,2761207
-/works/OL1797752W,The Paradise Mystery,mystery,1920,174,1814712
-/works/OL262586W,Tales of Terror and Mystery,mystery,1963,168,8311421
-/works/OL176087W,The dead secret,mystery,1857,167,14305247
-/works/OL1172118W,The Lodger,mystery,1913,163,696674
-/works/OL176073W,The Queen of Hearts,mystery,1859,161,1861500
-/works/OL1868679W,R. Holmes & Co.,mystery,1906,156,5716647
-/works/OL1546094W,L'affaire Lerouge,mystery,1800,148,4486242
-/works/OL82586W,Harry Potter and the Deathly Hallows,mystery,2007,144,15158660
-/works/OL471509W,The A.B.C. Murders,mystery,1936,142,14573514
-/works/OL471500W,4:50 from Paddington,mystery,1957,140,13151352
-/works/OL1517945W,The daffodil murder,mystery,1921,137,2895230
-/works/OL30040W,The Mysterious Key And What It Opened,mystery,2004,129,1815112
-/works/OL250350W,Dead Men Tell No Tales,mystery,1899,128,2890645
-/works/OL471771W,A Murder Is Announced,mystery,1950,127,14578204
-/works/OL471610W,The Body in the Library,mystery,1942,127,12855259
-/works/OL471895W,The Murder at the Vicarage,mystery,1930,127,12996560
-/works/OL471990W,The Mirror Crack'd from Side to Side,mystery,1960,126,10561150
-/works/OL176066W,The Guilty River,mystery,1886,126,5723048
-/works/OL471603W,The Mystery of the Blue Train,mystery,1928,124,14575533
-/works/OL471947W,The Big Four,mystery,1927,121,12996529
-/works/OL472542W,The Secret of Chimneys,mystery,1925,121,12996574
-/works/OL1992198W,In Cold Blood,mystery,1965,121,228066
-/works/OL472049W,Evil Under the Sun,mystery,1941,120,13671433
-/works/OL472250W,Sleeping Murder,mystery,1940,118,10247294
-/works/OL2895540W,The house by the church-yard,mystery,1863,118,3950063
-/works/OL471905W,The Moving Finger,mystery,1942,116,13672855
-/works/OL1797757W,The Talleyrand Maxim,mystery,1920,115,1845490
-/works/OL471891W,Crooked House,mystery,1949,115,14570595
-/works/OL265415W,At Bertram's Hotel,mystery,1965,114,6379981
-/works/OL471943W,After the Funeral,mystery,1953,114,12996535
-/works/OL471871W,They Do It with Mirrors,mystery,1952,114,10249524
-/works/OL176060W,The Dead Alive,mystery,1874,114,2908796
-/works/OL472470W,Curtain,mystery,1975,113,12387503
-/works/OL471767W,Lord Edgware Dies,mystery,1933,113,9492111
-/works/OL471666W,Five Little Pigs,mystery,1942,111,14578138
-/works/OL471667W,Appointment with Death,mystery,1938,111,14561660
-/works/OL471841W,Hercule Poirot's Christmas,mystery,1939,111,12855074
-/works/OL472165W,Peril at End House,mystery,1932,111,12996556
-/works/OL176082W,The two destinies,mystery,1876,110,2037146
-/works/OL471776W,Elephants Can Remember,mystery,1969,110,11165070
-/works/OL2965102W,The Curious Incident of the Dog in the Night-Time,mystery,2002,108,7890719
-/works/OL472572W,Murder in Mesopotamia,mystery,1936,108,12855104
-/works/OL532399W,"At the Villa Rose, in Four acts",mystery,1900,108,2009344
-/works/OL472526W,The Hollow,mystery,1946,108,13679064
-/works/OL472324W,Death in the Clouds,mystery,1935,107,11433305
-/works/OL176023W,"I Say No Or, The Love-Letter Answered And Other Stories",mystery,1800,107,2866196
-/works/OL472458W,A Caribbean Mystery,mystery,1964,107,14578132
-/works/OL471637W,Cards on the Table,mystery,1936,107,6469172
-/works/OL80946W,The Franchise Affair (Inspector Alan Grant #3),mystery,1948,105,14104
-/works/OL471702W,"One, Two, Buckle My Shoe",mystery,1940,104,14586349
-/works/OL472594W,Nemesis,mystery,1970,104,10249139
-/works/OL471765W,Murder in Three Acts,mystery,1934,103,6874620
-/works/OL176021W,The Evil Genius. A Domestis Story,mystery,1800,103,2739893
-/works/OL176072W,My Lady's Money,mystery,1870,100,1760008
-/works/OL471832W,Hallowe'en Party,mystery,1969,100,11160095
-/works/OL471670W,The Clocks,mystery,1963,99,12996554
-/works/OL176074W,The Frozen Deep,mystery,1800,99,892414
-/works/OL472536W,Third Girl,mystery,1966,99,14577913
-/works/OL176075W,Jezebel's Daughter,mystery,1880,98,2037140
-/works/OL4322161W,The Four Pools Mystery,mystery,1908,98,2981587
-/works/OL472189W,Dumb Witness,mystery,1937,97,14578123
-/works/OL471713W,Dead Man's Folly,mystery,1956,96,6985969
-/works/OL471641W,Cat Among the Pigeons,mystery,1959,96,12852588
-/works/OL472215W,They Came to Baghdad,mystery,1951,95,12846782
-/works/OL81629W,The Green Mile,mystery,1996,94,9334567
-/works/OL4072567W,The Bobbsey Twins,mystery,1904,94,9330264
-/works/OL471921W,The Thirteen Problems,mystery,1932,93,11163587
-/works/OL76972W,The Firm,mystery,1991,93,9330593
-/works/OL471784W,The Seven Dials Mystery,mystery,1920,92,14575632
-/works/OL471664W,The Sittaford Mystery,mystery,1931,90,13151831
-/works/OL471948W,The Labours of Hercules,mystery,1947,89,10247192
-/works/OL472044W,Mrs. McGinty's Dead,mystery,1951,89,10249324
-/works/OL471898W,Death Comes as the End,mystery,1944,87,6486149
-/works/OL24656586W,The Boxcar Children,mystery,1924,87,11349395
-/works/OL471870W,Sad Cypress,mystery,1939,86,6559532
-/works/OL472279W,Taken at the Flood,mystery,1948,85,13670254
-/works/OL2288670W,The Devil Doctor,mystery,1916,84,2011138
-/works/OL471619W,By the Pricking of My Thumbs,mystery,1968,84,6522833
-/works/OL80941W,A Shilling for Candles (Inspector Alan Grant #2),mystery,1936,84,14357
-/works/OL472508W,Endless Night,mystery,1905,84,12855084
-/works/OL471928W,Partners in Crime,mystery,1929,83,14577916
-/works/OL76984W,The Runaway Jury,mystery,1996,82,9322902
-/works/OL76965W,The Pelican Brief,mystery,1992,82,10578479
-/works/OL77022W,The Client,mystery,1993,80,8443273
-/works/OL471738W,Destination Unknown,mystery,1954,79,6487762
-/works/OL5784622W,Män som hatar kvinnor,mystery,2005,78,9274740
-/works/OL472130W,N or M?,mystery,1941,78,14589804
-/works/OL8479867W,The Name of the Wind,mystery,2007,76,11480483
-/works/OL77002W,The Chamber,mystery,1994,75,9255662
-/works/OL471919W,The Pale Horse,mystery,1952,73,12996562
-/works/OL2234912W,Unnatural Death,mystery,1927,73,6572555
-/works/OL77004W,The Partner,mystery,1997,72,9323420
-/works/OL176077W,Miss or Mrs.?,mystery,1891,71,494041
-/works/OL472043W,The mysterious Mr Quin,mystery,1930,71,14586400
-/works/OL1682133W,The New York Trilogy,mystery,1987,70,1013756
-/works/OL2234946W,The Nine Tailors,mystery,1934,70,482463
-/works/OL98484W,Player Piano,mystery,1952,70,280246
-/works/OL472884W,Parker Pyne Investigates,mystery,1933,69,11171205
-/works/OL2288682W,Tales of Chinatown,mystery,1922,67,2838553
-/works/OL81608W,Night Shift,mystery,1960,66,14651337
-/works/OL167178W,Along Came a Spider,mystery,1993,65,189680
-/works/OL24477958W,Killing Floor,mystery,1997,64,11089125
-/works/OL471915W,Poirot's Early Cases,mystery,1963,63,7884978
-/works/OL2234926W,Lord Peter Views the Body,mystery,1928,63,2210487
-/works/OL98485W,The Sirens of Titan,mystery,1959,62,1364468
-/works/OL510865W,An Unsuitable Job for a Woman,mystery,1972,60,2010897
-/works/OL992605W,Los mares del Sur,mystery,1979,60,3752631
-/works/OL77014W,The Street Lawyer,mystery,1989,59,9323391
-/works/OL81596W,Black house,mystery,2001,59,14652973
-/works/OL3295514W,"Farewell, My Lovely",mystery,1940,58,6460991
-/works/OL3899224W,Roseanna,mystery,1967,58,420683
-/works/OL2460908W,The drowning pool,mystery,1950,57,4344869
-/works/OL2004314W,The Tiger in the Smoke,mystery,1952,57,76297
-/works/OL167157W,2nd Chance,mystery,2002,56,189671
-/works/OL532435W,The House in Lordship Lane,mystery,1946,56,8134660
-/works/OL510867W,The Black Tower,mystery,1975,56,4483041
-/works/OL77016W,The Summons,mystery,2002,55,9323409
-/works/OL4321141W,The Secret History,mystery,1992,54,744854
-/works/OL510869W,A Certain Justice,mystery,1997,54,5076647
-/works/OL17211W,Mystic river,mystery,2001,53,432349
-/works/OL510913W,Shroud for a Nightingale,mystery,1971,53,95080
-/works/OL510887W,The Skull Beneath the Skin,mystery,1982,51,13472030
-/works/OL1798843W,"Raffles, Further Adventures of the Amateur Cracksman",mystery,1901,51,5962788
-/works/OL26398W,Memento Mori,mystery,1958,51,94644
-/works/OL80763W,Stormbreaker,mystery,2000,51,5081706
-/works/OL4092518W,A Blunt Instrument,mystery,1938,50,6924145
-/works/OL472416W,The Adventure of the Christmas Pudding,mystery,1960,50,12855353
-/works/OL510879W,A Taste for Death,mystery,1986,50,2203594
-/works/OL1881658W,Master of the Game,mystery,1982,50,4672
-/works/OL79325W,Drop Shot,mystery,1996,49,4245765
-/works/OL510881W,A Mind to Murder,mystery,1963,49,3217302
-/works/OL84778W,Point Blanc,mystery,2001,49,259930
-/works/OL472540W,The Listerdale Mystery,mystery,1934,48,13961792
-/works/OL1948587W,The magic Faraway Tree,mystery,1943,48,14605635
-/works/OL16820059W,Mr. Mercedes,mystery,2013,47,14653120
-/works/OL2004298W,The Crime at Black Dudley (Albert Campion #1),mystery,1929,46,9285668
-/works/OL47915W,The tower treasure,mystery,1927,46,13180737
-/works/OL510942W,Death in Holy Orders,mystery,2001,45,2203586
-/works/OL5204285W,The cask,mystery,1920,45,14857416
-/works/OL46877W,Disclosure,mystery,1993,45,9253430
-/works/OL532449W,The witness for the defence,mystery,1913,45,5642735
-/works/OL1914086W,Lie Down With Lions,mystery,1985,44,4147865
-/works/OL39160W,The Hidden Staircase,mystery,1930,43,15150728
-/works/OL12690629W,Sweet danger,mystery,1933,43,7152605
-/works/OL22903W,The gold coast,mystery,1990,43,12903493
-/works/OL17210W,"Gone, Baby, Gone",mystery,1998,43,235422
-/works/OL158674W,Mördare utan ansikte,mystery,1993,42,10826467
-/works/OL2288678W,Dope,mystery,1919,42,2980898
-/works/OL3899216W,Mannen som gick upp i rök,mystery,1966,42,420682
-/works/OL79329W,Promise Me,mystery,2006,42,1407263
-/works/OL28319W,The Stepford Wives,mystery,1972,42,8409254
-/works/OL4092687W,Why shoot a butler?,mystery,1933,41,6921909
-/works/OL4092679W,Duplicate Death,mystery,1951,41,7002657
-/works/OL39275W,The Secret of the Old Clock,mystery,1930,41,15150724
-/works/OL39394W,The Secret at Shadow Ranch,mystery,1931,41,15148693
-/works/OL59482W,Strangers On a Train,mystery,1950,41,250171
-/works/OL460795W,Death in a White Tie,mystery,1938,40,5887
-/works/OL510896W,The Murder Room,mystery,1775,40,3328948
-/works/OL460814W,Death at the Bar,mystery,1940,40,5847
-/works/OL1797196W,An African Millionaire,mystery,1897,40,4486194
-/works/OL510905W,Original Sin,mystery,1994,39,418257
-/works/OL38989W,The Bungalow Mystery,mystery,1930,39,15150725
-/works/OL15178392W,Isprinsessan,mystery,2005,39,6716209
-/works/OL167162W,Lifeguard,mystery,2005,39,187758
-/works/OL463350W,Bonecrack,mystery,1971,39,6918732
-/works/OL4516527W,Fantômas,mystery,1900,39,4164795
-/works/OL115528W,DEVIL IN A BLUE DRESS (Easy Rawlins Mysteries),mystery,1990,39,403944
-/works/OL138052W,Alice's Adventures in Wonderland,science_fiction,1865,3549,10527843
-/works/OL450063W,"Frankenstein; or, The Modern Prometheus",science_fiction,1818,2187,12356249
-/works/OL18417W,The Wonderful Wizard of Oz,science_fiction,1899,2049,552443
-/works/OL52267W,The Time Machine,science_fiction,1895,1148,9009316
-/works/OL262460W,The Lost World,science_fiction,1900,747,8231444
-/works/OL1168083W,1984,science_fiction,1949,731,9267242
-/works/OL64365W,Brave New World,science_fiction,1932,723,8231823
-/works/OL85891W,The Jewel of Seven Stars,science_fiction,1902,653,2760301
-/works/OL74502W,The Iron Heel,science_fiction,1907,597,8243314
-/works/OL118388W,Flatland,science_fiction,1884,585,10069547
-/works/OL52266W,The Invisible Man,science_fiction,0,563,6419199
-/works/OL15448W,The Princess and Curdie,science_fiction,1832,487,14357835
-/works/OL52114W,The War of the Worlds,science_fiction,0,457,36314
-/works/OL1418187W,A Princess of Mars,science_fiction,1912,456,207226
-/works/OL76473W,The Napoleon of Notting Hill,science_fiction,1904,454,6980094
-/works/OL450124W,The Last Man,science_fiction,1826,430,882662
-/works/OL1100007W,Le Tour du Monde en Quatre-Vingts Jours,science_fiction,1872,427,6976035
-/works/OL1418137W,The warlord of Mars #3,science_fiction,1914,420,207141
-/works/OL1099280W,Vingt mille lieues sous les mers,science_fiction,1870,384,6573517
-/works/OL24156W,The Strange Case of Dr. Jekyll and Mr. Hyde,science_fiction,1875,373,295773
-/works/OL1112413W,The description of a new world,science_fiction,1666,361,103235
-/works/OL47721W,"News from nowhere, or, An epoch of rest, being some chapters from a utopian romance",science_fiction,1890,347,338173
-/works/OL262596W,The Poison Belt,science_fiction,1913,345,5788361
-/works/OL1417942W,The Gods of Mars,science_fiction,1918,315,207132
-/works/OL1418244W,The Chessmen of Mars,science_fiction,1922,313,1930755
-/works/OL88800W,The Machine Stops,science_fiction,1909,311,7793883
-/works/OL381550W,The Island of Dr. Moreau,science_fiction,1896,295,968312
-/works/OL5960415W,Gullivar of Mars,science_fiction,1964,290,573770
-/works/OL1176822W,After London,science_fiction,1885,280,2841895
-/works/OL103123W,Fahrenheit 451,science_fiction,1953,266,12993656
-/works/OL61825W,The Coming Race,science_fiction,1871,262,2751882
-/works/OL47752W,The wood beyond the world,science_fiction,1894,251,5895767
-/works/OL88599W,"The king of the Golden River; or, The black brothers",science_fiction,1839,236,5884126
-/works/OL4104767W,The Moon Pool,science_fiction,1919,230,9317374
-/works/OL1417907W,At the Earth's Core,science_fiction,1914,219,9317372
-/works/OL52252W,In the days of the comet,science_fiction,1906,213,5783892
-/works/OL10215W,Мы,science_fiction,1924,210,5484189
-/works/OL1099479W,De la terre à la lune,science_fiction,1865,209,5943556
-/works/OL1418128W,"Thuvia, Maid of Mars",science_fiction,1916,206,284442
-/works/OL1099513W,Voyage au Centre de la Terre,science_fiction,1867,206,5890987
-/works/OL52151W,When the Sleeper Awakes,science_fiction,1899,204,574886
-/works/OL52195W,The food of the gods and how it came to earth,science_fiction,1900,194,314687
-/works/OL1417916W,"The Beasts of Tarzan (Classic Ace SF, F-203)",science_fiction,1914,188,2421421
-/works/OL17518W,When the World Shook,science_fiction,1919,181,2976990
-/works/OL675783W,The Handmaid's Tale,science_fiction,1985,175,8231851
-/works/OL51145W,It Can't Happen Here,science_fiction,1935,157,12719018
-/works/OL893414W,Dune,science_fiction,1965,155,11481354
-/works/OL575625W,R.U.R. and The insect play,science_fiction,1920,148,4291026
-/works/OL261794W,A Clockwork Orange,science_fiction,1962,146,14430663
-/works/OL5735363W,The Hunger Games,science_fiction,2008,143,12646537
-/works/OL98459W,Slaughterhouse-Five,science_fiction,1956,141,12727001
-/works/OL1418176W,A Fighting Man Of Mars,science_fiction,1931,138,13898460
-/works/OL103134W,The Martian Chronicles,science_fiction,1950,138,9346537
-/works/OL257943W,A Game of Thrones,science_fiction,1996,136,9269962
-/works/OL1418222W,The Master Mind of Mars,science_fiction,1928,130,2889485
-/works/OL2163649W,The Hitchhiker's Guide to the Galaxy,science_fiction,1979,130,12986869
-/works/OL8126453W,Armageddon 2419 AD,science_fiction,1962,127,1230950
-/works/OL45793W,Charlie and the Great Glass Elevator,science_fiction,1972,126,7893583
-/works/OL2779754W,On the Beach,science_fiction,1957,120,997896
-/works/OL5735360W,Catching Fire,science_fiction,2009,118,12646539
-/works/OL17365W,2001,science_fiction,1968,117,11344400
-/works/OL1418033W,Synthetic Men of Mars,science_fiction,1940,115,207344
-/works/OL52260W,The First Men in the Moon,science_fiction,1900,114,8081288
-/works/OL1099380W,Cinq semaines en ballon,science_fiction,1867,113,8179189
-/works/OL96167W,A strange manuscript found in a copper cylinder,science_fiction,1888,110,5647709
-/works/OL1418224W,Swords of Mars,science_fiction,1936,110,6567528
-/works/OL579085W,Little Fuzzy,science_fiction,1961,110,1591936
-/works/OL1417975W,Llana of Gathol (Mars #10),science_fiction,1948,107,12762270
-/works/OL41495W,A Wrinkle in Time,science_fiction,1962,106,8709146
-/works/OL1846076W,The Giver,science_fiction,1993,106,8352502
-/works/OL112797W,The house behind the cedars,science_fiction,1900,105,605907
-/works/OL49488W,Ender's Game,science_fiction,1985,105,12996033
-/works/OL4104766W,The ship of Ishtar,science_fiction,1924,104,7266552
-/works/OL50103W,Lord of the World,science_fiction,1907,104,2114295
-/works/OL52256W,A Modern Utopia,science_fiction,1900,102,8232021
-/works/OL893461W,Dune Messiah,science_fiction,1969,101,980253
-/works/OL46125W,Foundation,science_fiction,1951,101,14612610
-/works/OL46241W,"I, Robot",science_fiction,1950,99,12385229
-/works/OL14908941W,Mockingjay,science_fiction,2010,98,12646459
-/works/OL47745W,The water of the Wondrous isles,science_fiction,1897,96,5866566
-/works/OL76835W,Deception Point,science_fiction,2001,96,14553479
-/works/OL81628W,The Gunslinger,science_fiction,1976,95,8396638
-/works/OL46881W,Jurassic Park,science_fiction,1990,94,12882940
-/works/OL2163655W,The Restaurant at the End of the Universe,science_fiction,1980,93,12714921
-/works/OL59800W,The Left Hand of Darkness,science_fiction,1969,92,10618463
-/works/OL473283W,Plague Ship,science_fiction,1956,91,9839176
-/works/OL473477W,The Time Traders,science_fiction,1958,91,8311641
-/works/OL5819895W,Eragon,science_fiction,2000,91,13921600
-/works/OL81630W,The Dead Zone,science_fiction,1979,90,14653991
-/works/OL2172356W,Do Androids Dream of Electric Sheep?,science_fiction,1968,90,207515
-/works/OL675698W,The Blind Assassin,science_fiction,2000,89,11041760
-/works/OL473476W,Star Born,science_fiction,1957,89,5542954
-/works/OL15719630W,Divergent,science_fiction,2010,88,13274634
-/works/OL28996W,The Amber Spyglass,science_fiction,1999,87,12613246
-/works/OL857541W,La casa verde,science_fiction,1966,87,4927546
-/works/OL579075W,Junkyard Planet,science_fiction,1631,87,1861004
-/works/OL98454W,Cat's Cradle,science_fiction,1963,87,12709654
-/works/OL81618W,The Stand,science_fiction,1978,87,9255992
-/works/OL59798W,A Wizard of Earthsea,science_fiction,1968,87,13617691
-/works/OL109524W,Solaris,science_fiction,1961,86,12313764
-/works/OL14871228W,The Adventures of Captain Underpants,science_fiction,1997,85,12625278
-/works/OL1099915W,L'Île mystérieuse,science_fiction,1870,84,1277096
-/works/OL2172403W,The Man in the High Castle,science_fiction,1962,84,420452
-/works/OL731644W,Atlas Shrugged,science_fiction,1936,84,362277
-/works/OL46224W,Foundation and Empire,science_fiction,1945,83,9300695
-/works/OL103128W,The Illustrated Man,science_fiction,1951,82,9345484
-/works/OL46309W,Second Foundation,science_fiction,1953,81,9261324
-/works/OL17415W,Childhood’s End,science_fiction,1952,81,210200
-/works/OL59688W,Stranger in a Strange Land,science_fiction,1961,80,14630668
-/works/OL81623W,Firestarter,science_fiction,1980,79,12015446
-/works/OL515754W,Flowers for Algernon,science_fiction,1966,79,12947700
-/works/OL473314W,Storm Over Warlock,science_fiction,1960,78,9981342
-/works/OL96214W,The man who ended war,science_fiction,1908,78,6379250
-/works/OL46876W,The Lost World,science_fiction,1995,78,10656102
-/works/OL73387W,Dragonflight,science_fiction,1968,78,10306696
-/works/OL52211W,Tales of space and time,science_fiction,1899,77,5813880
-/works/OL3290739W,Star Maker,science_fiction,1937,77,911107
-/works/OL893516W,Children of Dune,science_fiction,1976,77,6976407
-/works/OL257939W,A Clash of Kings,science_fiction,1998,76,8231751
-/works/OL575639W,Válka s mloky,science_fiction,1936,75,4113422
-/works/OL2163719W,"So long, and thanks for all the fish",science_fiction,1984,75,11465415
-/works/OL59863W,The Dispossessed,science_fiction,1974,75,6979680
-/works/OL17091839W,The Martian,science_fiction,2011,74,11447888
-/works/OL3290731W,Last and First Men,science_fiction,1930,72,911106
-/works/OL679360W,American Gods,science_fiction,2001,72,8494659
-/works/OL2626638W,A Canticle for Leibowitz,science_fiction,1959,72,10221348
-/works/OL74485W,The Scarlet Plague,science_fiction,1910,71,9377992
-/works/OL473474W,Key Out of Time,science_fiction,1963,70,4437872
-/works/OL7924103W,The Eye of the World,science_fiction,1990,70,980232
-/works/OL46917W,Sphere,science_fiction,1980,70,9254423
-/works/OL81601W,On Writing,science_fiction,1999,70,9255939
-/works/OL98484W,Player Piano,science_fiction,1952,70,280246
-/works/OL46909W,The Andromeda Strain,science_fiction,1969,69,9330577
-/works/OL2981506W,Looking Backward,science_fiction,1888,69,8246102
-/works/OL257948W,A Feast for Crows,science_fiction,2005,69,6501256
-/works/OL2172454W,Ubik,science_fiction,1969,68,5018327
-/works/OL2685469W,Triplanetary,science_fiction,1948,68,4627686
-/works/OL46883W,Prey,science_fiction,2002,66,10984324
-/works/OL71166W,Out of the Silent Planet,science_fiction,1938,65,9321665
-/works/OL473453W,Galactic Derelict,science_fiction,1959,65,5542553
-/works/OL27258W,Neuromancer,science_fiction,1984,65,283860
-/works/OL2163623W,"Life, the Universe and Everything",science_fiction,1982,65,8569244
-/works/OL46884W,Timeline,science_fiction,1999,64,12451613
-/works/OL16325201W,Insurgent,science_fiction,2011,64,7083755
-/works/OL5725961W,Artemis Fowl and the Eternity Code,science_fiction,2003,63,12636263
-/works/OL1911336W,The Day of the Triffids,science_fiction,1951,63,535027
-/works/OL98485W,The Sirens of Titan,science_fiction,1959,62,1364468
-/works/OL46401W,The Caves of Steel,science_fiction,1953,62,13790511
-/works/OL23784W,The Door Through Space,science_fiction,1961,62,2891923
-/works/OL23767W,The Colors of Space,science_fiction,1963,62,2895165
-/works/OL46108W,The End of Eternity,science_fiction,1955,62,6622699
-/works/OL473471W,Star Hunter,science_fiction,1961,61,5542981
-/works/OL59038W,Never Let Me Go,science_fiction,2005,61,1047334
-/works/OL1319418W,La planète des singes,science_fiction,1963,61,1009545
-/works/OL59740W,Starship Troopers,science_fiction,1959,61,14630746
-/works/OL453658W,Mort,science_fiction,1987,61,14648805
-/works/OL1099321W,Ante la bandera (Face au drapeau),science_fiction,1897,60,5240626
-/works/OL103194W,Something Wicked This Way Comes,science_fiction,1962,60,9346340
-/works/OL98487W,Mother Night,science_fiction,1961,60,239848
-/works/OL46302W,Foundation's Edge,science_fiction,1977,60,6700720
-/works/OL98488W,Breakfast of Champions,science_fiction,1973,60,280213
-/works/OL17417W,Rendezvous with Rama,science_fiction,1973,60,13472608
-/works/OL16808471W,Allegiant,science_fiction,2011,60,7276393
-/works/OL579073W,Four-Day Planet,science_fiction,1961,59,1876947
-/works/OL465952W,Redwall,science_fiction,1986,59,2325082
-/works/OL3292446W,First Lensman,science_fiction,1950,59,929104
-/works/OL4998710W,Edison's conquest of Mars,science_fiction,1947,57,6460763
-/works/OL8119760W,Captain Underpants and the Attack of the Talking Toilets,science_fiction,1996,57,6869654
-/works/OL73382W,Dragonquest,science_fiction,1971,56,12077053
-/works/OL6414317W,The Purple Cloud,science_fiction,1901,56,574739
-/works/OL2794726W,The Regulators,science_fiction,1996,56,14651906
-/works/OL453670W,Equal Rites,science_fiction,1987,55,6925774
-/works/OL4998696W,Columbus of Space,science_fiction,1911,55,6121297
-/works/OL101943W,The Big Time,science_fiction,1958,55,12373928
-/works/OL52253W,The war in the air,science_fiction,1908,54,574890
-/works/OL46390W,The Foundation Trilogy,science_fiction,1950,54,6502517
-/works/OL46398W,The Naked Sun,science_fiction,1954,53,6542967
-/works/OL8119758W,Captain Underpants and the Invasion of the Incredibly Naughty Cafeteria Ladies from Outer Space,science_fiction,1999,53,12625274
-/works/OL5734712W,Down and out in the Magic Kingdom,science_fiction,2001,53,524060
-/works/OL453697W,Small Gods,science_fiction,1992,53,14648232
-/works/OL270887W,The Book Of Three,science_fiction,1964,53,580388
-/works/OL2163638W,Mostly Harmless,science_fiction,1991,53,11465755
-/works/OL52953W,One Shot,science_fiction,2005,52,14424685
-/works/OL579067W,Space Viking,science_fiction,1963,51,284580
-/works/OL1955906W,A Dance With Dragons,science_fiction,2008,51,11298743
-/works/OL46914W,State of Fear,science_fiction,2004,51,8393255
-/works/OL510405W,Ringworld,science_fiction,1970,51,8999878
-/works/OL1914074W,Code to Zero,science_fiction,2000,51,4528930
-/works/OL1099630W,Maître du monde,science_fiction,1902,50,755999
-/works/OL2950903W,Contact,science_fiction,1985,50,4143957
-/works/OL46873W,Eaters of the Dead,science_fiction,1976,50,12640575
-/works/OL59733W,The Door into Summer,science_fiction,1957,50,10118264
-/works/OL4088358W,City,science_fiction,1952,50,3347783
-/works/OL5725964W,Artemis Fowl and the Arctic Incident,science_fiction,2001,50,8231795
-/works/OL262542W,Danger! and Other Stories,science_fiction,1918,49,9988443
-/works/OL2779807W,In the wet,science_fiction,1953,49,890082
-/works/OL453885W,The Amazing Maurice and His Educated Rodents,science_fiction,2001,49,14645777
-/works/OL2685476W,The Skylark of Space,science_fiction,1946,49,5540850
-/works/OL46395W,The Gods Themselves,science_fiction,1972,49,15138118
-/works/OL675722W,Oryx and Crake,science_fiction,2002,49,12507658
-/works/OL138052W,Alice's Adventures in Wonderland,fantasy,1865,3549,10527843
-/works/OL18417W,The Wonderful Wizard of Oz,fantasy,1899,2049,552443
-/works/OL24034W,Treasure Island,fantasy,1880,1992,13859660
-/works/OL20600W,Gulliver's Travels,fantasy,1726,1810,12717083
-/works/OL259010W,A Midsummer Night's Dream,fantasy,1600,1642,7205924
-/works/OL1089297W,The Prince,fantasy,1515,1408,12726168
-/works/OL151406W,Through the Looking-Glass,fantasy,1865,1379,11272464
-/works/OL28570037W,The Wind in the Willows,fantasy,1908,1346,13335427
-/works/OL99499W,Five Children and It,fantasy,1905,950,28174
-/works/OL1527356W,Le avventure di Pinocchio,fantasy,1883,843,8597022
-/works/OL15449W,The Princess and the Goblin,fantasy,1872,750,14363454
-/works/OL262460W,The Lost World,fantasy,1900,747,8231444
-/works/OL1168083W,1984,fantasy,1949,731,9267242
-/works/OL18396W,The Marvelous Land of Oz,fantasy,1904,724,12648656
-/works/OL18415W,Ozma of Oz,fantasy,1907,701,12648657
-/works/OL10263W,Le petit prince,fantasy,1943,700,10708272
-/works/OL151411W,Alice's Adventures in Wonderland / Through the Looking Glass,fantasy,1881,645,8595966
-/works/OL18409W,The Emerald City of Oz,fantasy,1910,634,1473556
-/works/OL18412W,Dorothy and the Wizard in Oz,fantasy,1908,622,12648659
-/works/OL18411W,The Lost Princess of Oz,fantasy,1917,591,854819
-/works/OL407476W,The Story of the Amulet,fantasy,1905,578,13241470
-/works/OL262358W,The Complete Life and Adventures of Santa Claus,fantasy,1902,560,1979059
-/works/OL262390W,The Road to Oz,fantasy,1909,538,8243922
-/works/OL262384W,The Sea Fairies,fantasy,1911,528,1814237
-/works/OL262341W,Baum's American Fairy Tales,fantasy,1901,514,709869
-/works/OL262385W,Sky Island,fantasy,1912,510,2752804
-/works/OL262352W,The Scarecrow of Oz,fantasy,1915,503,431586
-/works/OL18405W,The Patchwork Girl of Oz,fantasy,1913,496,1473369
-/works/OL262380W,The Magic of Oz,fantasy,1919,495,5071176
-/works/OL18414W,Tik-Tok of Oz,fantasy,1914,490,8243277
-/works/OL262376W,Rinkitink in Oz,fantasy,1916,488,765814
-/works/OL27482W,The Hobbit,fantasy,1937,482,14627509
-/works/OL99541W,The Enchanted Castle,fantasy,1907,478,6644514
-/works/OL15450W,Phantastes,fantasy,1850,473,14358814
-/works/OL262381W,The Tin Woodman of Oz,fantasy,1918,461,755973
-/works/OL1418187W,A Princess of Mars,fantasy,1912,456,207226
-/works/OL262391W,Glinda of Oz,fantasy,1920,454,758814
-/works/OL99535W,The Magic City,fantasy,1910,445,1673063
-/works/OL462007W,Peter Pan,fantasy,1911,441,8237052
-/works/OL99539W,The Phoenix and the Carpet,fantasy,1903,438,902122
-/works/OL1100007W,Le Tour du Monde en Quatre-Vingts Jours,fantasy,1872,427,6976035
-/works/OL82563W,Harry Potter and the Philosopher's Stone,fantasy,1997,401,15155833
-/works/OL1112413W,The description of a new world,fantasy,1666,361,103235
-/works/OL47721W,"News from nowhere, or, An epoch of rest, being some chapters from a utopian romance",fantasy,1890,347,338173
-/works/OL2239396W,À rebours,fantasy,1884,337,13170209
-/works/OL39108W,The Secret Agent,fantasy,1907,335,8239401
-/works/OL20165W,Puck of Pook's Hill,fantasy,1900,322,8242296
-/works/OL27513W,The Fellowship of the Ring,fantasy,1954,319,14627060
-/works/OL82537W,Harry Potter and the Chamber of Secrets,fantasy,1998,306,15158664
-/works/OL27479W,The Two Towers,fantasy,1954,291,14627564
-/works/OL262388W,The Enchanted Island of Yew,fantasy,1903,288,1755697
-/works/OL27455W,The Return of the King,fantasy,1950,287,14627062
-/works/OL1176822W,After London,fantasy,1885,280,2841895
-/works/OL82536W,Harry Potter and the Prisoner of Azkaban,fantasy,1999,279,10580435
-/works/OL1156218W,The Royal Book of Oz,fantasy,1921,270,709865
-/works/OL6585796W,Jurgen,fantasy,1919,260,5553063
-/works/OL47752W,The wood beyond the world,fantasy,1894,251,5895767
-/works/OL82548W,Harry Potter and the Order of the Phoenix,fantasy,2003,247,15158666
-/works/OL45790W,Charlie and the Chocolate Factory,fantasy,1964,245,12459564
-/works/OL82560W,Harry Potter and the Goblet of Fire,fantasy,2000,244,12059372
-/works/OL676009W,Мастер и Маргарита,fantasy,1966,237,12947486
-/works/OL151430W,Sylvie and Bruno,fantasy,1889,232,8243045
-/works/OL4104767W,The Moon Pool,fantasy,1919,230,9317374
-/works/OL69602W,The reluctant dragon,fantasy,1938,228,6557137
-/works/OL1449046W,The Story of Doctor Dolittle,fantasy,1920,224,5262289
-/works/OL47750W,The Well at the World's End,fantasy,1892,216,2404583
-/works/OL1130038W,The water-babies: a fairy tale for a land-baby,fantasy,1863,213,6062095
-/works/OL483391W,Charlotte's Web,fantasy,1952,211,8461797
-/works/OL274505W,Cien años de soledad,fantasy,1967,209,12627383
-/works/OL2288676W,Brood of the Witch-Queen,fantasy,1924,194,2011286
-/works/OL71058W,The Horse and His Boy,fantasy,1954,186,9184792
-/works/OL83881W,Fifty-one tales,fantasy,1915,179,1979061
-/works/OL82565W,Harry Potter and the Half-Blood Prince,fantasy,2005,177,10716273
-/works/OL461993W,"The little white bird, or, Adventures in Kensington gardens",fantasy,1902,172,2808666
-/works/OL45809W,James and the Giant Peach,fantasy,1961,167,8252454
-/works/OL99513W,Wet Magic,fantasy,1937,166,854565
-/works/OL71042W,The Magician's Nephew,fantasy,1955,165,1072931
-/works/OL462123W,Peter Pan in Kensington Gardens,fantasy,1906,163,2977086
-/works/OL262383W,The Master Key,fantasy,1901,162,2838027
-/works/OL17506W,Morning Star,fantasy,1910,159,1979130
-/works/OL71037W,"The Lion, the Witch and the Wardrobe",fantasy,1950,159,8441376
-/works/OL1449063W,The Voyages of Doctor Dolittle,fantasy,1922,158,281218
-/works/OL27495W,The Silmarillion,fantasy,1977,157,14627042
-/works/OL47670W,The house of the Wolfings,fantasy,1889,156,12177594
-/works/OL1154817W,The Crock of Gold,fantasy,1912,155,5548056
-/works/OL45885W,The BFG,fantasy,1980,155,9176033
-/works/OL28988W,Northern Lights,fantasy,1995,148,8747028
-/works/OL71069W,Prince Caspian,fantasy,1951,147,45897
-/works/OL82586W,Harry Potter and the Deathly Hallows,fantasy,2007,144,15158660
-/works/OL71078W,The Silver Chair,fantasy,1953,142,6950992
-/works/OL257943W,A Game of Thrones,fantasy,1996,136,9269962
-/works/OL2455093W,Lost Horizon,fantasy,1933,130,4656607
-/works/OL18394W,Little Wizard stories of Oz,fantasy,1914,124,430876
-/works/OL5735360W,Catching Fire,fantasy,2009,118,12646539
-/works/OL96167W,A strange manuscript found in a copper cylinder,fantasy,1888,110,5647709
-/works/OL262141W,Mary Poppins,fantasy,1934,109,7421
-/works/OL2096536W,Watership Down,fantasy,1972,108,6450196
-/works/OL2271626W,"Momo oder Die seltsame Geschichte von den Zeit-Dieben und von dem Kind, das den Menschen die gestohlene Zeit zurückbrachte",fantasy,1973,108,8574580
-/works/OL62073W,Jonathan Livingston Le Goeland,fantasy,1970,108,6522230
-/works/OL492658W,The Lightning Thief,fantasy,2005,108,7239831
-/works/OL71124W,The Last Battle,fantasy,1956,107,6529226
-/works/OL28993W,The Subtle Knife,fantasy,1997,106,12614549
-/works/OL112797W,The house behind the cedars,fantasy,1900,105,605907
-/works/OL27079W,Bridge to Terabithia,fantasy,1972,103,12627341
-/works/OL71132W,The Voyage of the Dawn Treader,fantasy,1952,101,9184719
-/works/OL81628W,The Gunslinger,fantasy,1976,95,8396638
-/works/OL679358W,Coraline,fantasy,2001,94,14171421
-/works/OL453657W,The Colour of Magic,fantasy,1983,93,14647238
-/works/OL2688555W,My father's dragon,fantasy,1948,93,255052
-/works/OL5725956W,Artemis Fowl,fantasy,1999,93,10212689
-/works/OL59800W,The Left Hand of Darkness,fantasy,1969,92,10618463
-/works/OL6585787W,Figures of Earth,fantasy,1921,92,854317
-/works/OL5819895W,Eragon,fantasy,2000,91,13921600
-/works/OL5720027W,New Moon,fantasy,2006,88,12643406
-/works/OL52201W,The wonderful visit,fantasy,1895,87,5683599
-/works/OL463611W,The Centaur,fantasy,1962,87,3216410
-/works/OL28996W,The Amber Spyglass,fantasy,1999,87,12613246
-/works/OL59798W,A Wizard of Earthsea,fantasy,1968,87,13617691
-/works/OL15227626W,Hänsel und Gretel,fantasy,1900,85,2327393
-/works/OL7989179W,Vikram and the Vampire,fantasy,1870,85,1758137
-/works/OL1898309W,The Cat in the Hat,fantasy,1957,85,11342
-/works/OL492646W,The Sea of Monsters,fantasy,2005,84,108909
-/works/OL85731W,"Chitty-Chitty-Bang-Bang, the magical car",fantasy,1964,83,10579734
-/works/OL54158W,The Mysterious Stranger,fantasy,1916,82,9173884
-/works/OL262360W,The Magical Monarch of Mo,fantasy,1903,81,4846571
-/works/OL1388028W,The Once and Future King,fantasy,1939,81,6630521
-/works/OL1089002W,Prince Prigio,fantasy,1889,80,1755515
-/works/OL15049906W,Thumbelina,fantasy,1911,79,1357775
-/works/OL73387W,Dragonflight,fantasy,1968,78,10306696
-/works/OL2700648W,A Prisoner in Fairyland,fantasy,1913,76,2895898
-/works/OL1154815W,The demi-gods,fantasy,1914,76,6262377
-/works/OL257939W,A Clash of Kings,fantasy,1998,76,8231751
-/works/OL8479867W,The Name of the Wind,fantasy,2007,76,11480483
-/works/OL151381W,The Nursery Alice,fantasy,1889,73,8596271
-/works/OL240336W,Indian Fairy Tales,fantasy,1892,73,767614
-/works/OL453936W,Good Omens,fantasy,1990,73,10482258
-/works/OL5819886W,Eldest,fantasy,2005,73,12848701
-/works/OL81615W,Wizard and Glass,fantasy,1997,72,14657088
-/works/OL679360W,American Gods,fantasy,2001,72,8494659
-/works/OL1449027W,Doctor Doolittle's circus,fantasy,1924,71,9244269
-/works/OL81625W,A Torre Negra,fantasy,1991,71,8443630
-/works/OL7924103W,The Eye of the World,fantasy,1990,70,980232
-/works/OL941669W,Tintenherz,fantasy,2003,70,3330314
-/works/OL492640W,The Battle of the Labyrinth,fantasy,2005,70,6274739
-/works/OL257948W,A Feast for Crows,fantasy,2005,69,6501256
-/works/OL644990W,Nils Holgerssons underbara resa genom Sverige,fantasy,1907,68,5267445
-/works/OL8199785W,Don Rodriguez,fantasy,1922,67,767591
-/works/OL59801W,The Tombs of Atuan,fantasy,1971,67,6633403
-/works/OL1449087W,Doctor Dolittle's post office,fantasy,1923,66,8442100
-/works/OL1449084W,Doctor Dolittle in the moon,fantasy,1928,66,8443596
-/works/OL1418089W,Tarzan the Invincible,fantasy,1931,66,284443
-/works/OL81599W,The talisman,fantasy,1925,66,14651566
-/works/OL81608W,Night Shift,fantasy,1960,66,14651337
-/works/OL15270622W,The Last Olympian,fantasy,2008,66,6624107
-/works/OL492647W,The Titan's Curse,fantasy,2007,66,14601475
-/works/OL23867W,Le chat botté,fantasy,1865,66,4435421
-/works/OL2700650W,The Centaur,fantasy,1911,65,5562921
-/works/OL1636262W,The Phantom Tollbooth,fantasy,1961,65,8578174
-/works/OL2163623W,"Life, the Universe and Everything",fantasy,1982,65,8569244
-/works/OL81602W,The Eyes of the Dragon,fantasy,1959,65,8524085
-/works/OL59855W,The Farthest Shore,fantasy,1972,65,6498990
-/works/OL81584W,Everything's Eventual. 14 Dark Tales,fantasy,2002,63,8585782
-/works/OL5725961W,Artemis Fowl and the Eternity Code,fantasy,2003,63,12636263
-/works/OL483350W,The Trumpet of the Swan,fantasy,1761,63,50627
-/works/OL15833328W,Stardust,fantasy,1997,62,8216379
-/works/OL23767W,The Colors of Space,fantasy,1963,62,2895165
-/works/OL15413W,Adela Cathcart,fantasy,1864,61,14358823
-/works/OL3581351W,Tom Swift and His Sky Racer,fantasy,1911,61,15260682
-/works/OL453658W,Mort,fantasy,1987,61,14648805
-/works/OL453680W,The Light Fantastic,fantasy,1986,60,6531015
-/works/OL103194W,Something Wicked This Way Comes,fantasy,1962,60,9346340
-/works/OL70988W,The Chronicles of Narnia,fantasy,1970,60,9321656
-/works/OL1966566W,The Black Cauldron,fantasy,1965,60,580387
-/works/OL707922W,A thin ghost and others,fantasy,1919,59,6125355
-/works/OL465952W,Redwall,fantasy,1986,59,2325082
-/works/OL81596W,Black house,fantasy,2001,59,14652973
-/works/OL1868687W,The Enchanted Typewriter,fantasy,1899,58,5811385
-/works/OL81614W,Rose Madder,fantasy,1995,58,8578049
-/works/OL81773W,Dinosaurs Before Dark,fantasy,1992,58,14390457
-/works/OL894245W,The dark is rising,fantasy,1972,58,9363540
-/works/OL453735W,Guards! Guards!,fantasy,1989,58,13095550
-/works/OL4114525W,Corduroy,fantasy,1968,57,1333207
-/works/OL257914W,A Storm of Swords,fantasy,2000,57,15124196
-/works/OL5683445W,The Sword of Shannara,fantasy,1976,57,908811
-/works/OL2271589W,Die unendliche Geschichte,fantasy,1979,57,7383413
-/works/OL27517W,Farmer Giles of Ham,fantasy,1949,57,9158606
-/works/OL73382W,Dragonquest,fantasy,1971,56,12077053
-/works/OL2794726W,The Regulators,fantasy,1996,56,14651906
-/works/OL2004807W,Tom's Midnight Garden,fantasy,1958,56,3077039
-/works/OL453670W,Equal Rites,fantasy,1987,55,6925774
-/works/OL1449080W,Doctor Dolittle's garden,fantasy,1927,55,9244265
-/works/OL15049633W,La Petite Sirene (French Well Loved Tales),fantasy,1935,54,10563313
-/works/OL66218W,Wicked,fantasy,1995,54,38706
-/works/OL2195990W,Trollkarlens hatt,fantasy,1950,54,3180402
-/works/OL453697W,Small Gods,fantasy,1992,53,14648232
-/works/OL15401200W,The Lost Hero,fantasy,2010,53,12848687
-/works/OL270887W,The Book Of Three,fantasy,1964,53,580388
-/works/OL2163638W,Mostly Harmless,fantasy,1991,53,11465755
-/works/OL5819884W,Brisingr,fantasy,2004,53,2411585
-/works/OL15891846W,Flat Stanley,fantasy,1964,52,5140225
-/works/OL21177W,Wuthering Heights,romance,1846,2889,12818862
-/works/OL66513W,Emma,romance,1815,2262,9278312
-/works/OL66562W,Sense and Sensibility,romance,1811,2091,9278292
-/works/OL29983W,Little Women,romance,1848,1890,8775559
-/works/OL267096W,Анна Каренина,romance,1876,1317,2560652
-/works/OL468431W,The Great Gatsby,romance,1920,1181,10590366
-/works/OL1095427W,Jane Eyre,romance,1847,1170,8235363
-/works/OL176092W,The Moonstone,romance,1800,1015,8237041
-/works/OL66534W,Northanger Abbey,romance,1818,1014,12567961
-/works/OL98501W,Ethan Frome,romance,1910,1000,8303480
-/works/OL88813W,A Room with a View,romance,1905,755,1748132
-/works/OL36287W,Le Comte de Monte-Cristo,romance,1830,737,14566393
-/works/OL485504W,Riders of the Purple Sage,romance,1912,709,872066
-/works/OL152161W,Uncle Tom's Cabin,romance,1850,691,12728198
-/works/OL468488W,This Side of Paradise,romance,1920,631,8243609
-/works/OL81294W,Women in Love,romance,1877,564,13140934
-/works/OL38663W,Heart of Darkness,romance,1899,553,12307847
-/works/OL1095403W,"Villette, a novel",romance,1853,519,5737854
-/works/OL17453W,She,romance,1886,510,295537
-/works/OL88881W,Howards End,romance,1910,498,8235207
-/works/OL1103093W,Cranford,romance,1853,473,5188445
-/works/OL276365W,The Portrait of a Lady,romance,1881,432,3352367
-/works/OL44973W,"Under the Greenwood Tree or, The Mellstock quire",romance,1872,425,902186
-/works/OL44986W,Jude the Obscure,romance,1895,425,12973053
-/works/OL733640W,Le rouge et le noir,romance,1830,404,8231413
-/works/OL44990W,The Woodlanders,romance,1800,392,8243078
-/works/OL77997W,The pioneers,romance,1800,378,9000512
-/works/OL485469W,The Lone Star Ranger,romance,1914,358,4813849
-/works/OL109229W,The ghost,romance,1907,319,5877895
-/works/OL109880W,Framley Parsonage,romance,1861,317,8288051
-/works/OL98491W,The Age of Innocence,romance,1920,301,11196262
-/works/OL276328W,Daisy Miller,romance,1877,244,6482238
-/works/OL276470W,The Ambassadors,romance,1903,231,313610
-/works/OL276395W,Washington Square,romance,1880,219,8243278
-/works/OL471940W,Poirot investigates,romance,1924,216,13670505
-/works/OL44994W,The Return of the Native,romance,1878,205,8162989
-/works/OL471724W,Death on the Nile,romance,1937,188,14066646
-/works/OL258301W,Доктор Живаго,romance,1957,176,1045432
-/works/OL16336633W,Fifty Shades of Grey,romance,2000,141,12648183
-/works/OL5720023W,Twilight,romance,2005,133,12641977
-/works/OL15165350W,Pride and Prejudice,romance,1813,132,13148521
-/works/OL274518W,El amor en los tiempos del cólera,romance,1985,130,10096404
-/works/OL471603W,The Mystery of the Blue Train,romance,1928,124,14575533
-/works/OL2564006W,Genji monogatari,romance,1900,122,6614001
-/works/OL1992198W,In Cold Blood,romance,1965,121,228066
-/works/OL810989W,Comus,romance,1738,111,5622287
-/works/OL1673205W,The Godfather,romance,1969,109,6507069
-/works/OL8088746W,Pelham,romance,1828,108,8974809
-/works/OL503503W,Abel Sánchez,romance,1917,108,4902483
-/works/OL36632W,Jamaica Inn,romance,1936,105,8765960
-/works/OL109873W,The Eustace diamonds,romance,1872,102,8242844
-/works/OL109876W,The Last Chronicle of Barset,romance,1867,97,7334887
-/works/OL471713W,Dead Man's Folly,romance,1956,96,6985969
-/works/OL98585W,The Custom of the Country,romance,1900,94,9329535
-/works/OL5720025W,Eclipse,romance,2006,94,12643410
-/works/OL14871157W,Der Vorleser,romance,1995,89,998445
-/works/OL16444438W,The Fault in Our Stars,romance,2010,89,7418786
-/works/OL5720027W,New Moon,romance,2006,88,12643406
-/works/OL15719630W,Divergent,romance,2010,88,13274634
-/works/OL471870W,Sad Cypress,romance,1939,86,6559532
-/works/OL989065W,Les Dieux Ont Soif,romance,1900,86,1994527
-/works/OL16550681W,Fifty Shades Darker,romance,2011,83,14566702
-/works/OL7917284W,Frenchman's Creek,romance,1940,81,893834
-/works/OL1882556W,The Thorn Birds,romance,1977,79,8293225
-/works/OL16550682W,Fifty Shades Freed,romance,2011,78,14566669
-/works/OL863795W,The Talisman,romance,1800,77,8239488
-/works/OL66512W,Novels (Emma / Mansfield Park / Northanger Abbey / Persuasion / Pride and Prejudice / Sense and Sensibility),romance,1818,75,9276728
-/works/OL1850341W,The Horse Whisperer,romance,1995,75,14621022
-/works/OL59448W,The Price of Salt,romance,1952,72,250778
-/works/OL44989W,The well-beloved,romance,1897,71,8242184
-/works/OL81625W,A Torre Negra,romance,1991,71,8443630
-/works/OL109868W,Can you forgive her?,romance,1800,69,8245499
-/works/OL1916907W,High Fidelity,romance,1995,66,824359
-/works/OL1052133W,The God of Small Things,romance,1997,65,10513792
-/works/OL264676W,My Secret Life,romance,1966,64,6685979
-/works/OL261828W,Potterism,romance,1920,63,14830396
-/works/OL276397W,The Wings of the Dove,romance,1902,60,8241379
-/works/OL88877W,Maurice,romance,1971,59,1364882
-/works/OL846543W,O mandarim,romance,1889,59,3221009
-/works/OL16805415W,Americanah,romance,1969,58,8474037
-/works/OL152226W,The Minister's Wooing,romance,1800,57,1471330
-/works/OL1914085W,Night Over Water,romance,1981,56,8231779
-/works/OL876504W,Seta,romance,1920,55,8345075
-/works/OL19613W,Nichts ist stärker als die Liebe,romance,1981,55,3197725
-/works/OL846552W,Cidade e as serras,romance,1900,55,8097148
-/works/OL54797W,The Notebook,romance,1996,53,7382153
-/works/OL77813W,The Vampire Lestat,romance,1986,53,8579529
-/works/OL11822690W,Paper Towns,romance,2008,52,5731773
-/works/OL109872W,The Duke's Children,romance,1880,51,8246240
-/works/OL875437W,The Perks of Being a Wallflower,romance,1999,51,14315052
-/works/OL3261155W,Outlander,romance,1991,50,14428230
-/works/OL485457W,Ken Ward in the Jungle,romance,1912,49,6160786
-/works/OL675722W,Oryx and Crake,romance,2002,49,12507658
-/works/OL19590W,Il était une fois l'amour,romance,1981,49,11650648
-/works/OL56770W,Light a Penny Candle,romance,1970,48,5229439
-/works/OL28353073W,Me Before You,romance,2012,47,14419339
-/works/OL4092591W,Royal Escape,romance,1938,47,14338940
-/works/OL98580W,The Glimpses of the Moon,romance,1922,46,8277208
-/works/OL3931421W,Mistress of Mellyn,romance,1960,46,2310666
-/works/OL2779743W,"Landfall, a channel story",romance,1940,46,9406145
-/works/OL56768W,Echoes,romance,1985,45,3344527
-/works/OL3261153W,Dragonfly in Amber,romance,1992,45,6920490
-/works/OL1914086W,Lie Down With Lions,romance,1985,44,4147865
-/works/OL16825084W,Four,romance,2001,44,7314248
-/works/OL2130549W,An Abundance of Katherines,romance,2006,42,14559681
-/works/OL485436W,The Thundering Herd,romance,1924,42,1514198
-/works/OL3931459W,The Secret Woman,romance,1970,41,7285783
-/works/OL891789W,No Longer at Ease,romance,1960,41,6627849
-/works/OL873100W,Narziss und Goldmund,romance,1930,41,1016864
-/works/OL1230596W,Le premier homme,romance,1994,40,14434985
-/works/OL4092646W,Beauvallet (Beauvallet Dynasty #2),romance,1929,40,6920952
-/works/OL11375139W,Hold the dream,romance,1625,40,4195318
-/works/OL4906729W,Floodtide,romance,1950,40,9362782
-/works/OL14168W,Sushi für Anfänger,romance,2000,40,1009414
-/works/OL30838W,The hours,romance,1998,39,223032
-/works/OL4092645W,The Conqueror,romance,1931,39,6921432
-/works/OL19570W,Destinos Errantes,romance,1986,39,10835122
-/works/OL8455255W,City of Bones,romance,2007,39,10121449
-/works/OL17352669W,A Court of Thorns and Roses,romance,2013,38,15254465
-/works/OL503626W,Tres novelas ejemplares y un prólogo,romance,1920,37,569618
-/works/OL4092651W,Simon the Coldheart (Beauvallet Dynasty #1),romance,1925,37,6920126
-/works/OL42385W,At the Foot of the Rainbow,romance,1907,37,8242249
-/works/OL28347181W,After You,romance,2014,37,8118938
-/works/OL276444W,The Princess Casamassima,romance,1886,37,7141469
-/works/OL16813583W,The Rosie Project,romance,2013,37,10186221
-/works/OL4720160W,The Time Traveler's Wife,romance,2003,37,9273734
-/works/OL28287W,Ladder of Years,romance,1993,36,3103579
-/works/OL111500W,Honest Illusions,romance,1992,36,1008996
-/works/OL3521623W,Therese Raquin,romance,1900,36,979858
-/works/OL111532W,Born in Fire,romance,1994,36,3197486
-/works/OL5813796W,Water for Elephants,romance,2006,36,6690864
-/works/OL2434523W,Les Amities Particulaires,romance,1945,35,6459670
-/works/OL11375137W,A woman of substance,romance,1979,35,13206767
-/works/OL109861W,Rachel Ray,romance,1863,35,8244499
-/works/OL17356883W,Red Queen,romance,2015,35,7434883
-/works/OL16239519W,Shadow and Bone,romance,2012,35,13816048
-/works/OL111631W,Carolina Moon,romance,2000,34,1818530
-/works/OL42383W,The Harvester,romance,1911,34,4115711
-/works/OL213274W,The Ivy Tree,romance,1961,33,1875359
-/works/OL16282945W,Cinder,romance,2011,33,6998634
-/works/OL1003053W,Memorial de Aires (Classicos Da Literatura Brasileira),romance,1908,33,2664649
-/works/OL1911339W,"44 Cranberry Point (Cedar Cove, Book 4)",romance,2004,33,531899
-/works/OL111482W,Hidden Riches,romance,1994,33,3202659
-/works/OL1911629W,Back on Blossom Street,romance,2007,32,2815386
-/works/OL8472271W,At First Sight,romance,2001,32,497022
-/works/OL111628W,High Noon,romance,2007,32,5372465
-/works/OL1911337W,"204 Rosewood Lane (Cedar Cove, Book 2)",romance,2002,32,771674
-/works/OL111604W,Born in Ice,romance,1995,32,6975928
-/works/OL2663524W,Lipstick Jungle,romance,1753,32,12726447
-/works/OL1911536W,16 Lighthouse Road,romance,2001,31,4691614
-/works/OL6438828W,The Agony Column,romance,1916,31,5735203
-/works/OL1911502W,Susannah's Garden,romance,2006,31,531936
-/works/OL66542W,Novels (Emma / Lady Susan / Mansfield Park / Northanger Abbey / Persuasion / Pride and Prejudice / Sense and Sensibility),romance,1966,31,9277892
-/works/OL17392581W,Wuthering Heights / Agnes Grey,romance,1870,31,14836743
-/works/OL627072W,Bend sinister,romance,1947,31,419952
-/works/OL1850338W,The divide,romance,2005,31,14621188
-/works/OL2656058W,Love Story,romance,1970,30,5004689
-/works/OL19748W,Safe harbour,romance,2003,30,240011
-/works/OL25378255W,Claim Me Hard,romance,2017,30,12019620
-/works/OL28282W,Patchwork Planet,romance,1998,30,71340
-/works/OL111440W,Inner Harbor,romance,1998,30,3202516
-/works/OL111570W,Heaven and Earth,romance,2001,30,319246
-/works/OL34245W,White Lies,romance,1999,30,9743686
-/works/OL472100W,Giant's bread,romance,1929,30,6623710
-/works/OL4092578W,The Nonesuch,romance,1962,30,221924
-/works/OL1002138W,A paixão segundo G.H.,romance,1964,30,4141933
-/works/OL112318W,Second Sight,romance,2006,30,259308
-/works/OL25419834W,Serrez-Moi Fort,romance,2017,29,12039263
-/works/OL17367560W,Heir of Fire,romance,2014,29,9318480
-/works/OL111635W,True Betrayals,romance,1995,29,3886218
-/works/OL25426218W,Kiss Me Crazy,romance,2017,29,11277426
-/works/OL25421563W,Take Me Fast,romance,2018,29,12084599
-/works/OL15518787W,The Hunger Games Trilogy (Hunger Games / Catching Fire / Mockingjay),romance,2010,29,12878880
-/works/OL2664665W,Autobiographie de ma mère,romance,1996,29,3103690
-/works/OL19600W,Leap of Faith,romance,2001,29,371493
-/works/OL24803774W,Make Me Yours,romance,2017,28,11570200
-/works/OL20924915W,Siege and Storm,romance,2013,28,10297781
-/works/OL111623W,Dance of the Gods,romance,2006,28,319516
-/works/OL4906708W,Fairoaks,romance,1957,28,9391224
-/works/OL4092653W,Black Sheep,romance,1966,28,4963234
-/works/OL1911541W,50 Harbor Street,romance,2004,28,1473100
-/works/OL111630W,Angels Fall,romance,2006,28,1397491
-/works/OL66597W,Novels (Pride and Prejudice / Sense and Sensibility),romance,1949,28,12728748
-/works/OL17116778W,Dark Witch,romance,2013,28,7621299
-/works/OL20150260W,Normal People,romance,2018,28,8794265
-/works/OL17203233W,To All the Boys I've Loved Before,romance,2014,28,7370711
-/works/OL24817785W,Sir Loin Of Beef,romance,2017,27,11604929
-/works/OL111595W,Blood Brothers,romance,1982,27,7246357
-/works/OL25427495W,Mountain Delights,romance,2019,27,12084842
-/works/OL1911338W,"311 Pelican Court (Cedar Cove, Book 3)",romance,2003,27,771495
-/works/OL17357601W,El amante japonés,romance,2000,27,7435439
-/works/OL17308058W,First love,romance,2013,27,7387036
-/works/OL462986W,The Burnt House,romance,2007,27,4943234
-/works/OL14860335W,Emma's secret,romance,2003,27,1957559
-/works/OL77793W,Beauty's Punishment,romance,1984,26,6381438
-/works/OL16925622W,The One (The Selection #3),romance,2012,26,7284881
-/works/OL112338W,The River Knows,romance,2007,26,2590219
-/works/OL445930W,Ceremony in Death,romance,1997,26,3111486
-/works/OL167333W,The Crush,romance,2002,26,9619436
-/works/OL25450047W,Mountain Darkness,romance,2019,26,10620744
-/works/OL17732W,The Devotional Bible for Dads,history,1200,6117,12707846
-/works/OL66554W,Pride and Prejudice,history,1813,4042,14348537
-/works/OL138052W,Alice's Adventures in Wonderland,history,1865,3549,10527843
-/works/OL8193416W,The Picture of Dorian Gray,history,1890,3013,14314858
-/works/OL53908W,Adventures of Huckleberry Finn,history,1876,2623,8157718
-/works/OL455305W,The Scarlet Letter,history,1800,2425,5654516
-/works/OL45089W,Robinson Crusoe,history,1686,2421,368541
-/works/OL8193478W,Oliver Twist,history,1822,2211,13300802
-/works/OL66562W,Sense and Sensibility,history,1811,2091,9278292
-/works/OL8193465W,A Tale of Two Cities,history,1800,2059,13301713
-/works/OL18417W,The Wonderful Wizard of Oz,history,1899,2049,552443
-/works/OL24034W,Treasure Island,history,1880,1992,13859660
-/works/OL29983W,Little Women,history,1848,1890,8775559
-/works/OL258902W,Macbeth,history,1508,1868,872432
-/works/OL14942956W,The Call of the Wild,history,1903,1702,12393037
-/works/OL69612W,The Secret Garden,history,1911,1598,12622062
-/works/OL503666W,Don Quijote de la Mancha,history,1600,1596,14428305
-/works/OL893707W,Madame Bovary,history,1856,1558,12993424
-/works/OL244537W,The Art of War,history,1900,1543,4849549
-/works/OL362702W,Julius Caesar,history,1656,1531,7901303
-/works/OL8721462W,Great Expectations,history,1861,1489,13322313
-/works/OL1089297W,The Prince,history,1515,1408,12726168
-/works/OL93082W,La Divina Commedia,history,1472,1339,11621024
-/works/OL267096W,Анна Каренина,history,1876,1317,2560652
-/works/OL262454W,The Hound of the Baskervilles,history,1900,1309,8063264
-/works/OL77746W,Anne of Green Gables,history,1908,1299,14641084
-/works/OL166894W,Преступление и наказание,history,1866,1178,9411873
-/works/OL1095427W,Jane Eyre,history,1847,1170,8235363
-/works/OL362690W,The Taming of the Shrew,history,1631,1154,7889534
-/works/OL102749W,Moby Dick,history,1851,1138,10544254
-/works/OL1793164W,Three Men in a Boat (to say nothing of the dog),history,1889,1136,8243006
-/works/OL262421W,The Adventures of Sherlock Holmes [12 stories],history,1892,1134,6717853
-/works/OL45139W,Moll Flanders,history,1722,1114,12997559
-/works/OL36861W,Les trois Mousquetaires,history,1844,1105,11929973
-/works/OL362684W,Richard III,history,1597,1105,9020720
-/works/OL100672W,Candide,history,1746,1080,12736044
-/works/OL362166W,Coriolanus,history,1721,1070,8222112
-/works/OL69178W,Narrative of the life of Frederick Douglass,history,1845,1032,8247724
-/works/OL78871W,Twelve years a slave,history,1853,1029,14856045
-/works/OL8193387W,Hard Times,history,1854,1028,8236916
-/works/OL63985W,The Legend of Sleepy Hollow,history,1820,1017,8243083
-/works/OL176092W,The Moonstone,history,1800,1015,8237041
-/works/OL362685W,Troilus and Cressida,history,1609,992,8789523
-/works/OL362665W,Richard II,history,1597,988,9069548
-/works/OL362427W,Romeo and Juliet,history,1597,986,8257991
-/works/OL99509W,The Railway Children,history,1900,985,13241123
-/works/OL1348798W,"Henry IV, Part 1",history,1598,958,116833
-/works/OL99499W,Five Children and It,history,1905,950,28174
-/works/OL362695W,Antony and Cleopatra,history,1734,949,8222096
-/works/OL19908W,Kim,history,1901,940,1053011
-/works/OL53919W,The Adventures of Tom Sawyer,history,1817,879,12043351
-/works/OL258656W,Cymbeline,history,1734,867,8997203
-/works/OL77958W,The Last of the Mohicans,history,1826,864,8236937
-/works/OL8662242W,David Copperfield,history,1800,846,1048892
-/works/OL21025633W,Записки изъ подполья,history,1864,837,10445973
-/works/OL12791W,My Ántonia,history,1818,832,8369013
-/works/OL14869167W,The Old Curiosity Shop,history,1800,826,13119794
-/works/OL77764W,Anne's House of Dreams,history,1917,822,14640440
-/works/OL258758W,The Merchant of Venice,history,1600,818,7182819
-/works/OL77744W,Anne of Avonlea,history,1909,813,14638062
-/works/OL51831W,πολιτεία,history,1554,796,14418448
-/works/OL176045W,The Woman in White,history,1800,790,4684227
-/works/OL54031W,A Connecticut Yankee in King Arthur's Court,history,1889,790,9168732
-/works/OL77748W,Anne of the Island,history,1915,781,14639028
-/works/OL362680W,King John,history,1623,774,7340949
-/works/OL53994W,The Prince and the Pauper,history,1881,756,8221267
-/works/OL16333W,Leaves of Grass,history,1855,755,9000447
-/works/OL97727W,Metamorfosi,history,1474,747,5701612
-/works/OL36287W,Le Comte de Monte-Cristo,history,1830,737,14566393
-/works/OL47087W,Aeneis,history,1592,721,5273998
-/works/OL361246W,Henry VIII,history,1670,718,7897086
-/works/OL362679W,The Comedy of Errors,history,1734,715,5561040
-/works/OL485504W,Riders of the Purple Sage,history,1912,709,872066
-/works/OL7180368W,Decamerone,history,1516,700,6073528
-/works/OL152161W,Uncle Tom's Cabin,history,1850,691,12728198
-/works/OL258744W,Macbeth,history,1687,682,9146929
-/works/OL26492W,The Autobiography of Benjamin Franklin,history,1791,679,5647361
-/works/OL114967W,The Jungle,history,1791,673,8231790
-/works/OL85891W,The Jewel of Seven Stars,history,1902,653,2760301
-/works/OL99522W,The Story of the Treasure Seekers,history,1899,653,13241364
-/works/OL258713W,"Henry VI, Part 3",history,1600,650,7182904
-/works/OL267171W,War and Peace,history,1845,647,12621906
-/works/OL151411W,Alice's Adventures in Wonderland / Through the Looking Glass,history,1881,645,8595966
-/works/OL20844W,The Red Badge of Courage,history,1855,639,8236915
-/works/OL361466W,Henry V,history,1600,631,7420215
-/works/OL20874W,Silas Marner,history,1800,628,9286405
-/works/OL12795W,O Pioneers!,history,1913,613,8242999
-/works/OL86318W,Ulysses,history,1914,612,13136548
-/works/OL890896W,Goldsmith's The vicar of Wakefield,history,1111,609,6720851
-/works/OL69630W,A Little Princess,history,1905,600,2328315
-/works/OL1253285W,The Scarlet Pimpernel,history,1900,591,479102
-/works/OL362697W,"Henry IV, Part 2",history,1600,575,7339581
-/works/OL455512W,The Blithedale Romance,history,1852,571,8245179
-/works/OL1261147W,Ab urbe condita,history,1481,559,6657951
-/works/OL3686133W,Lorna Doone,history,1656,559,11673413
-/works/OL733285W,La chartreuse de Parme,history,1800,554,104382
-/works/OL38663W,Heart of Darkness,history,1899,553,12307847
-/works/OL2775807W,Pollyanna,history,1912,552,902113
-/works/OL76350W,Orthodoxy,history,1874,551,6268135
-/works/OL76399W,Saint Francis of Assisi,history,1923,547,502618
-/works/OL769120W,Book of common prayer,history,1537,545,5720552
-/works/OL19870W,The Jungle Book,history,1893,537,3344204
-/works/OL1548597W,De rerum natura,history,1486,537,566208
-/works/OL23797W,The Riddle of the Sands,history,1903,532,2293974
-/works/OL177456W,Patrologiae cursus completus,history,1800,528,9735603
-/works/OL1063588W,Les Misérables,history,1862,527,12721865
-/works/OL17761452W,Little men,history,1885,517,8043576
-/works/OL69179W,My bondage and my freedom,history,1815,509,14847114
-/works/OL77950W,The deerslayer,history,1841,504,8237593
-/works/OL468362W,The Beautiful and Damned,history,1920,495,7152019
-/works/OL69625W,Little Lord Fauntleroy,history,1885,492,29376
-/works/OL863808W,Ivanhoe,history,1800,481,314235
-/works/OL99541W,The Enchanted Castle,history,1907,478,6644514
-/works/OL76446W,Eugenics and Other Evils,history,1922,477,5637433
-/works/OL7095112W,The Book of Tea,history,1900,476,8245415
-/works/OL63871W,A history of New York,history,1800,472,1991009
-/works/OL455288W,The House of Seven Gables Readalong,history,1851,471,10956643
-/works/OL1230613W,L’étranger,history,1942,471,13151269
-/works/OL362698W,As You Like It,history,1734,467,7338874
-/works/OL629052W,Manifest der Kommunistischen Partei,history,1848,459,11048623
-/works/OL63996W,The Alhambra,history,1800,459,8237030
-/works/OL503424W,Quo Vadis? Powieść z czasów Nerona,history,1895,453,833096
-/works/OL39360W,Orlando,history,1928,453,3240273
-/works/OL137872W,Confessions,history,1482,451,9022521
-/works/OL21023686W,Tom Brown's Schooldays,history,1800,447,11130022
-/works/OL93227W,Inferno,history,1767,446,6387077
-/works/OL644246W,I promessi sposi,history,1800,443,1007875
-/works/OL85047W,La père Goriot,history,1800,440,8237944
-/works/OL99539W,The Phoenix and the Carpet,history,1903,438,902122
-/works/OL166925W,Идиот,history,1874,437,11226648
-/works/OL45623W,The History of Tom Jones,history,1749,435,12968864
-/works/OL357501W,Up from Slavery,history,1900,430,119317
-/works/OL78009W,The Pathfinder,history,1800,427,8980913
-/works/OL44986W,Jude the Obscure,history,1895,425,12973053
-/works/OL278001W,De la démocratie en Amérique,history,1835,424,45979
-/works/OL258709W,"Henry VI, Part 2",history,1600,422,9118899
-/works/OL14868510W,Bleak House,history,1850,418,9279273
-/works/OL8273964W,Nicomachean Ethics,history,1558,417,12593945
-/works/OL1244914W,Princesse de Clèves,history,1678,417,119470
-/works/OL28577W,The Souls of Black Folk,history,1903,412,6564090
-/works/OL1150547W,Commentarii de bello gallico et de bello civili,history,1471,411,2891112
-/works/OL2772023W,"Our Androcentric Culture, or the Man-Made World",history,1911,409,2981535
-/works/OL12831W,The Song of the Lark,history,1915,409,6728038
-/works/OL733640W,Le rouge et le noir,history,1830,404,8231413
-/works/OL77970W,The Prairie,history,1800,399,5578106
-/works/OL36854W,La tulipe noire,history,1800,399,14565101
-/works/OL1262495W,Pensées,history,1670,395,6550324
-/works/OL10432709W,Братья Карамазовы,history,1880,394,8272336
-/works/OL74504W,White Fang,history,1905,387,8236920
-/works/OL28623W,Incidents in the Life of a Slave Girl,history,1861,386,411542
-/works/OL77788W,Chronicles of Avonlea,history,1912,381,14635990
-/works/OL239940W,कामसूत्र,history,1883,381,8003766
-/works/OL863587W,Rob Roy,history,1817,380,8240340
-/works/OL31616714W,"Waverley; or, 'Tis sixty years since ...",history,1800,379,2838526
-/works/OL77997W,The pioneers,history,1800,378,9000512
-/works/OL1159648W,The Golden Bough,history,1890,374,8876695
-/works/OL1794685W,The Dragon and the Raven,history,1800,373,13154732
-/works/OL24156W,The Strange Case of Dr. Jekyll and Mr. Hyde,history,1875,373,295773
-/works/OL14868771W,The uncommercial traveller,history,1776,369,9284872
-/works/OL455489W,Twice-Told Tales,history,1800,369,10223473
-/works/OL848771W,Os Lusíadas,history,1572,369,5943496
-/works/OL1158921W,Les fleurs du mal,history,1855,364,8236412
-/works/OL485527W,The Spirit of the Border,history,1906,363,603551
-/works/OL267933W,Gone With the Wind,history,1936,363,14817133
-/works/OL1112413W,The description of a new world,history,1666,361,103235
-/works/OL29970W,An Old-Fashioned Girl,history,1869,359,8244533
-/works/OL17531W,Cleopatra,history,1881,359,1748730
-/works/OL36738W,"Le vicomte de Bragelonne, ou, dix ans plus tard",history,1848,356,14564690
-/works/OL509889W,The Good Soldier,history,1915,355,908543
-/works/OL8300174W,Barnaby Rudge,history,1840,352,9283961
-/works/OL24166W,Kidnapped,history,1886,352,8267822
-/works/OL63893W,"The sketch-book of Geoffrey Crayon, Esq",history,1819,351,7162030
-/works/OL284420W,"The Federalist, or, The New Constitution",history,1788,351,14850185
-/works/OL65430W,The Awakening,history,1899,347,8750241
-/works/OL12832W,Death Comes for the Archbishop,history,1732,343,6833506
-/works/OL24161W,The  black arrow,history,1888,341,8239493
-/works/OL93568W,Dialogues Concerning Natural Religion,history,1779,340,5704676
-/works/OL22364W,Erewhon,history,1708,337,825789
-/works/OL413674W,Tom Sawyer Abroad,history,1894,333,9162125
-/works/OL8444981W,The Elusive Pimpernel (Scarlet Pimpernel),history,1908,327,502823
-/works/OL502943W,Godfrey of Bulloigne,history,1581,326,5954727
-/works/OL2521179W,Lives,history,1564,323,10679669
-/works/OL20165W,Puck of Pook's Hill,history,1900,322,8242296
-/works/OL63862W,Astoria,history,1800,321,448955
-/works/OL45109W,The history of the great plague in London in the year 1665,history,1722,318,5935009
-/works/OL259017W,Measure for Measure,history,1700,317,7339281
-/works/OL503861W,Satyricon,history,1575,313,6060585
-/works/OL1797749W,Dead Men's Money,history,1920,312,5844635
-/works/OL262455W,Rodney Stone,history,1896,311,2893764
-/works/OL849186W,A Vindication of Rights of Woman,history,1792,309,675852
-/works/OL551668W,Cyrano de Bergerac,history,1821,309,8236320
-/works/OL20170W,Plain tales from the hills,history,1888,304,8245216
-/works/OL39379W,A Room of One's Own,history,1929,303,6559057
-/works/OL152238W,With her in Ourland,history,1916,301,186113
-/works/OL77559W,The Age of Fable,history,1800,299,419378
-/works/OL743333W,"The life of Olaudah Equiano, or Gustavus Vassa, the African",history,1789,298,2074044
-/works/OL59979W,Sailing alone around the world,history,1800,297,8247067
-/works/OL77775W,The blue castle,history,1926,294,14640067
-/works/OL1086528W,Essais,history,1600,294,104154
-/works/OL266178W,Het Achterhuis,history,1944,294,8584021
-/works/OL244537W,The Art of War,business,1900,1543,4849549
-/works/OL43024W,As a Man Thinketh,business,1902,658,6268048
-/works/OL54059W,Roughing It,business,1872,408,9165528
-/works/OL527464W,Think and Grow Rich,business,1937,309,14542536
-/works/OL891636W,"The art of money getting, or, Golden rules for money getting",business,1880,296,756095
-/works/OL3920712W,Acres of diamonds,business,1901,275,5833160
-/works/OL8165007W,The Richest Man in Babylon,business,1926,262,10491331
-/works/OL1868441W,The Theory of the Leisure Class,business,1899,236,5815298
-/works/OL4418043W,My life and work,business,1922,166,1200056
-/works/OL2041069W,The master key system in twenty-four parts with questionnaire and glossary,business,1919,135,7308093
-/works/OL76827W,The Wealth of Nations,business,1776,124,12816911
-/works/OL11114078W,[Relief of C. J. Baronett.],business,1863,110,
-/works/OL259549W,Ali Pacha,business,2001,105,10330225
-/works/OL48136W,The mis-education of the Negro,business,1933,101,799531
-/works/OL527383W,The Law of Success,business,1969,90,2292427
-/works/OL259619W,Collins Robert French English Dictionary,business,1978,90,4944047
-/works/OL3472215W,Reminiscences of a stock operator,business,1923,81,300533
-/works/OL1881226W,Accounting Principles,business,1987,79,1241487
-/works/OL2629977W,The 7 Habits of Highly Effective People,business,1989,79,10079937
-/works/OL1369822W,Sixteenth census of the United States,business,1900,72,7027008
-/works/OL11316174W,[To promote education of the blind.],business,1870,65,
-/works/OL278022W,Freakonomics,business,2005,63,11172914
-/works/OL120672W,The magic of believing,business,1948,61,14424610
-/works/OL2392324W,Eat That Frog! 21 Great Ways to Stop Procrastinating and Get More Done in Less Time,business,2001,60,847534
-/works/OL16085155W,Steve Jobs,business,2011,57,12374726
-/works/OL1868458W,The theory of business enterprise 1904,business,1904,56,9931842
-/works/OL273184W,The Intelligent Investor,business,1949,56,36434
-/works/OL1968368W,The 48 Laws of Power,business,1998,53,6424160
-/works/OL58233W,Interactive Computing Series,business,1997,51,1074287
-/works/OL64843W,Mastering today's software,business,1992,50,1063675
-/works/OL2475103W,The Moneychangers,business,1970,49,4468684
-/works/OL1532804W,Autobiography,business,1920,48,5661821
-/works/OL5749849W,Blink,business,2004,47,14421850
-/works/OL272920W,Effective Executive,business,1967,43,4941284
-/works/OL1295306W,Imperialism [and] Social classes; two essays,business,1951,42,10765521
-/works/OL17930368W,Atomic Habits,business,2016,42,12539702
-/works/OL15052267W,I-Series,business,2001,41,1083769
-/works/OL43413999W,Les belles images,business,1966,41,967166
-/works/OL3353439W,The 4-Hour Workweek,business,2006,41,539652
-/works/OL1878267W,Emotional Intelligence,business,1995,40,1359485
-/works/OL1974749W,The leadership challenge,business,1987,40,548022
-/works/OL11375139W,Hold the dream,business,1625,40,4195318
-/works/OL10833891W,[Preservation of forests.],business,1888,38,
-/works/OL3863974W,Poison Island,business,1907,37,2759746
-/works/OL274337W,The Practice of Management,business,1954,37,6418448
-/works/OL3359455W,Reframing Organizations,business,1991,36,549072
-/works/OL8921343W,Leadership and Self Deception,business,2000,33,831276
-/works/OL272925W,Innovation and Entrepreneurship,business,1985,33,5397438
-/works/OL2693772W,Confessions of an economic hit man,business,2004,33,13977093
-/works/OL1868425W,Absentee ownership and busines enterprise in recent times,business,1923,32,3843859
-/works/OL274336W,Managing for Results,business,1964,32,38818
-/works/OL1980606W,Tax Planning and Compliance for Tax-Exempt Organizations,business,1993,32,1244459
-/works/OL5749847W,Outliers,business,2008,32,10021591
-/works/OL485408W,Black Mesa,business,1955,31,5018857
-/works/OL273188W,Security Analysis,business,1934,31,60206
-/works/OL21077843W,Research in Personnel and Human Resources Management,business,2014,31,14240407
-/works/OL1369815W,Census of business,business,1936,30,6245582
-/works/OL15723135W,The Constant Gardener,business,2000,30,7009431
-/works/OL9800249W,AAT Success (Financial Training AAT Study Packs),business,1995,29,13108155
-/works/OL2720606W,How to Get Rich,business,1987,29,1284507
-/works/OL3407905W,The Strangest Secret,business,1900,29,2292514
-/works/OL20194516W,Your Office,business,2012,28,8844259
-/works/OL53677W,Business @ the speed of thought,business,1999,28,6385660
-/works/OL17825802W,Shoe Dog,business,2014,28,8858487
-/works/OL2010893W,"Rich Dad, Poor Dad for Teens",business,2004,27,1174758
-/works/OL3295030W,The Black Swan,business,2005,27,5721840
-/works/OL8414329W,Patterns,business,2002,26,2563372
-/works/OL532896W,Contemporary business,business,1976,26,4185411
-/works/OL1961996W,Ten acres enough,business,1864,26,10934943
-/works/OL20810149W,Your Office,business,2012,26,10620210
-/works/OL20707676W,Contemporary Logistics in China,business,2012,26,9385636
-/works/OL2673378W,Project management,business,1979,26,3974912
-/works/OL14909866W,Superfreakonomics,business,2009,25,6304875
-/works/OL278197W,Stock Investing for Dummies,business,2002,25,521886
-/works/OL8467198W,Customer Relationship Management,business,2003,24,1400984
-/works/OL3875841W,Thought-Force in Business and Everyday Life,business,1901,24,2010066
-/works/OL7299949W,"A history of the Bank of New York, 1784-1884",business,1784,24,6270450
-/works/OL4311501W,Critical thinking,business,1990,24,1107109
-/works/OL2627166W,Industry and trade,business,1919,24,5813930
-/works/OL30405352W,Complete English Tradesman,business,1726,23,13156980
-/works/OL2010894W,Rich dad's guide to investing,business,2000,23,8013287
-/works/OL15830330W,Ebay for dummies,business,2000,23,6794498
-/works/OL531097W,Business,business,1992,22,4947706
-/works/OL274330W,Management Challenges for the 21st Century,business,1999,22,684353
-/works/OL4091759W,The Long Tail,business,2006,22,894367
-/works/OL2634086W,Thriving on chaos,business,1987,22,5065783
-/works/OL1854816W,Leadership Wisdom from the Monk Who Sold His Ferrari,business,1998,22,1835
-/works/OL5876837W,International business,business,2003,21,4268129
-/works/OL19884709W,Loss Models,business,2009,21,8689464
-/works/OL762827W,The fur trade in Canada,business,1930,21,3707826
-/works/OL1962169W,Creative problem solving for managers,business,1999,21,3737587
-/works/OL3538180W,Fundraising for social change,business,1985,21,725434
-/works/OL15173871W,Excel 2010 For Dummies,business,2010,21,8647356
-/works/OL30695W,Crossing the Chasm,business,1991,21,684159
-/works/OL5749848W,The Tipping Point,business,2000,21,10873292
-/works/OL272921W,Managing in Turbulent Times,business,1980,21,684171
-/works/OL758362W,Learning to use Windows applications,business,1994,21,1629790
-/works/OL9450331W,The Snowball,business,2008,21,6916021
-/works/OL7957316W,IBM PC Apprentice,business,1984,20,11723779
-/works/OL6907462W,Peter Norton's Introduction to Computers,business,1988,20,1062150
-/works/OL35786510W,Your Story Sells,business,2023,20,
-/works/OL18574407W,Business essentials,business,2002,20,10168707
-/works/OL19859861W,Advances in management accounting,business,2007,20,8666569
-/works/OL1532870W,The empire of business,business,1902,20,1277881
-/works/OL19832673W,Business Information Systems,business,2007,20,8625706
-/works/OL2441976W,Keynes,business,1984,20,10565063
-/works/OL1951782W,Fundraising management,business,2004,20,1215787
-/works/OL3472216W,Wall Street stories,business,1901,20,5627285
-/works/OL13620420W,What would Google do?,business,2009,20,5721500
-/works/OL1878297W,Working with Emotional Intelligence,business,1998,20,6426034
-/works/OL2645732W,Information systems literacy,business,1993,20,3945707
-/works/OL17062332W,This Changes Everything,business,2013,20,7306100
-/works/OL1837566W,Getting to yes,business,1981,20,96165
-/works/OL5362125W,Answer as a man,business,1980,20,4189722
-/works/OL274332W,The New Realities,business,1989,19,493301
-/works/OL34043578W,Ultimate Success Secret,business,2010,19,
-/works/OL11504530W,Immigrants in industries (in twenty-five parts),business,1910,19,
-/works/OL3295029W,Fooled by randomness,business,2001,19,855791
-/works/OL19801008W,Advances in industrial and labor relations,business,2002,19,1433096
-/works/OL17892614W,Bad Blood,business,2018,19,12735651
-/works/OL6048509W,Financial Valuation,business,2003,19,1241618
-/works/OL27847391W,Peak Performance,business,2022,18,14706800
-/works/OL24784416W,Momentum Makers,business,2020,18,11542400
-/works/OL17579303W,Excel 2013 For Dummies,business,2013,18,7859577
-/works/OL20914044W,Business Organizations,business,2014,18,10281263
-/works/OL20679999W,e-Business and Telecommunications,business,2008,18,9351198
-/works/OL5749846W,What the dog saw and other adventure stories,business,2009,18,8260666
-/works/OL2010892W,"Rich Dad's Retire Young, Retire Rich",business,2002,18,7122092
-/works/OL2698457W,Financial statement analysis,business,1991,18,4034958
-/works/OL103552W,Your limited liability company,business,1999,18,1772750
-/works/OL15188988W,Too Big to Fail,business,2009,18,6714080
-/works/OL1835386W,Las cinco disfunciones de un equipo,business,2002,18,10863273
-/works/OL9290241W,The 33 Strategies of War,business,1998,18,1119676
-/works/OL28043496W,Environmental Engineering Dictionary of Technical Terms and Phrases,business,2016,17,
-/works/OL45298W,The complete English tradesman,business,1726,17,1755452
-/works/OL20045731W,Research methods for business,business,2003,17,12516369
-/works/OL19832693W,Business Modeling and Software Design,business,2012,17,8625738
-/works/OL1369812W,Fifteenth census of the United States,business,1931,17,5591908
-/works/OL1866348W,Business,business,1989,17,85040
-/works/OL19832674W,Business Information Systems Workshops,business,2009,17,8625707
-/works/OL20816891W,How Business Works,business,2012,17,10118520
-/works/OL13806374W,Start with why,business,2009,17,6395237
-/works/OL3936258W,Nudge,business,2008,17,6402116
-/works/OL282391W,Crucial Conversations,business,2001,17,1711809
-/works/OL8037866W,The Princeton Review,business,1994,17,422040
-/works/OL19744000W,嫌われる勇気,business,2013,17,10873626
-/works/OL3518429W,Office politics,business,1966,16,13131749
-/works/OL20820046W,Eurasian Business Perspectives,business,2017,16,10122336
-/works/OL1618052W,The adventures of a forty-niner,business,1894,16,2752367
-/works/OL1618012W,Three years in California [1846-1849],business,1850,16,6119339
-/works/OL3498124W,How to Make Money in Stocks,business,1988,16,5934897
-/works/OL8208697W,A Guide to Modern Econometrics,business,2000,16,1251496
-/works/OL1821223W,Patent it yourself,business,1979,16,1621539
-/works/OL6048508W,Financial valuation workbook,business,2003,16,1243680
-/works/OL2734279W,Winning,business,2005,16,13092
-/works/OL103557W,How to form your own California corporation,business,1977,16,1772653
-/works/OL30691W,Living on the Fault Line,business,2000,16,21341
-/works/OL1618601W,Life on the plains and among the diggings,business,1854,16,6043931
-/works/OL20319944W,Exploring,business,2013,16,8981440
-/works/OL2720608W,Think big and kick ass in business and life,business,2007,16,2314703
-/works/OL6442847W,Modern business administration,business,1969,16,2345989
-/works/OL2721823W,Post-capitalist society,business,1993,16,4009739
-/works/OL2392330W,Goals! How to Get Everything You Want--Faster Than You Ever Thought Possible,business,2003,16,831356
-/works/OL1879162W,The Psychology of Everyday Things,business,1988,16,10007224
-/works/OL8414328W,Deployment Guide Series,business,2005,15,2563452
-/works/OL28973W,Introduction to information systems,business,1993,15,1086791
-/works/OL25474748W,Journal,business,2021,15,
-/works/OL236051W,An inductive and practical treatise on book-keeping by single and double entry,business,1849,15,5793880
-/works/OL36856944W,4th Edition CEO of Your New Life,business,2023,15,
-/works/OL39151361W,Environmental Engineering Dictionary of Technical Terms and Phrases,business,2017,15,
-/works/OL1865014W,Business data communications,business,1990,15,87290
-/works/OL20814480W,Experiencing MIS,business,2007,15,10115509
-/works/OL20015555W,Excel formulas & functions for dummies,business,2005,15,12541606
-/works/OL24324083W,Dahlia & Friends,business,2021,15,10843633
-/works/OL530338W,Business,business,1988,15,4640114
-/works/OL15184542W,Improve Your Communication Skills,business,2010,15,6441309
-/works/OL1869672W,Exchange-traded funds for dummies,business,2006,15,10575795
-/works/OL5827037W,The new retirementality,business,2001,15,558678
-/works/OL1866938W,Hire with your head,business,1998,15,1244904
-/works/OL3485078W,Up the organization,business,1970,15,6572687
-/works/OL13111W,Tax savvy for small business,business,1995,15,1772706
-/works/OL8552971W,China Road,business,2007,15,1468830
-/works/OL15170814W,Excel VBA Programming For Dummies,business,2004,15,6428424
-/works/OL8423528W,Made to stick,business,1998,15,7004880
-/works/OL4479438W,Inc. yourself,business,1977,15,799752
-/works/OL15168112W,Rework,business,2010,15,6679955
-/works/OL1966483W,Climbing Mount Improbable,business,1996,15,247000
-/works/OL15016965W,Drive,business,2009,15,6404786
-/works/OL17796380W,The Four,business,2017,15,8102776
-/works/OL1974414W,Flipping Houses For Dummies,business,2006,15,7130404
-/works/OL16806686W,The Phoenix Project,business,2013,15,9151976
-/works/OL8001364W,Business Basics,business,1995,14,2329329
-/works/OL28972W,Management information systems,business,1990,14,65041
-/works/OL58231W,Interactive computing software skills,business,1997,14,1074282
-/works/OL2463051W,The goal,business,1986,14,7262320
-/works/OL10726053W,[Judgments of Court of Claims requiring appropriations.],business,1817,14,
-/works/OL3936523W,Information systems,business,1975,14,4491674
-/works/OL1904622W,Management,business,1995,14,1246111
-/works/OL21392865W,Information Systems Today,business,2005,14,87391
-/works/OL20810104W,Short-Term Financial Management,business,2013,14,10110105
-/works/OL20600W,Gulliver's Travels,biography,1726,1810,12717083
-/works/OL503666W,Don Quijote de la Mancha,biography,1600,1596,14428305
-/works/OL362702W,Julius Caesar,biography,1656,1531,7901303
-/works/OL93082W,La Divina Commedia,biography,1472,1339,11621024
-/works/OL77746W,Anne of Green Gables,biography,1908,1299,14641084
-/works/OL55649W,Walden,biography,1854,1140,11248037
-/works/OL69178W,Narrative of the life of Frederick Douglass,biography,1845,1032,8247724
-/works/OL78871W,Twelve years a slave,biography,1853,1029,14856045
-/works/OL86320W,Dubliners,biography,1914,997,8216412
-/works/OL362685W,Troilus and Cressida,biography,1609,992,8789523
-/works/OL19842W,Captains Courageous,biography,1896,991,12819857
-/works/OL1527356W,Le avventure di Pinocchio,biography,1883,843,8597022
-/works/OL12791W,My Ántonia,biography,1818,832,8369013
-/works/OL16333W,Leaves of Grass,biography,1855,755,9000447
-/works/OL15449W,The Princess and the Goblin,biography,1872,750,14363454
-/works/OL97727W,Metamorfosi,biography,1474,747,5701612
-/works/OL531767W,The Canterbury Tales,biography,1478,722,5767180
-/works/OL107195W,The Pilgrim's Progress,biography,1678,683,8229224
-/works/OL26492W,The Autobiography of Benjamin Franklin,biography,1791,679,5647361
-/works/OL362706W,Sonnets,biography,1609,646,8222090
-/works/OL361466W,Henry V,biography,1600,631,7420215
-/works/OL19926W,The Second Jungle Book,biography,1887,612,2140514
-/works/OL1261147W,Ab urbe condita,biography,1481,559,6657951
-/works/OL260101W,The Tenant of Wildfell Hall,biography,1847,558,1023552
-/works/OL76350W,Orthodoxy,biography,1874,551,6268135
-/works/OL76399W,Saint Francis of Assisi,biography,1923,547,502618
-/works/OL19870W,The Jungle Book,biography,1893,537,3344204
-/works/OL38684W,Lord Jim,biography,1899,534,8236295
-/works/OL69179W,My bondage and my freedom,biography,1815,509,14847114
-/works/OL15292640W,Metamorphoses,biography,1479,501,7212118
-/works/OL15451W,At the Back of the North Wind,biography,1871,496,8245161
-/works/OL15437W,Lilith,biography,1895,481,14364546
-/works/OL63871W,A history of New York,biography,1800,472,1991009
-/works/OL20112W,The  man who would be king,biography,1898,460,6021425
-/works/OL629052W,Manifest der Kommunistischen Partei,biography,1848,459,11048623
-/works/OL503424W,Quo Vadis? Powieść z czasów Nerona,biography,1895,453,833096
-/works/OL137872W,Confessions,biography,1482,451,9022521
-/works/OL357501W,Up from Slavery,biography,1900,430,119317
-/works/OL54059W,Roughing It,biography,1872,408,9165528
-/works/OL810991W,Paradise Lost,biography,1667,396,5992814
-/works/OL28623W,Incidents in the Life of a Slave Girl,biography,1861,386,411542
-/works/OL15692719W,Der Antichrist,biography,1895,385,1759313
-/works/OL1815550W,Two years before the mast,biography,1000,369,8245243
-/works/OL1158921W,Les fleurs du mal,biography,1855,364,8236412
-/works/OL22364W,Erewhon,biography,1708,337,825789
-/works/OL2521179W,Lives,biography,1564,323,10679669
-/works/OL505730W,The Magician,biography,1908,313,2789948
-/works/OL551668W,Cyrano de Bergerac,biography,1821,309,8236320
-/works/OL743333W,"The life of Olaudah Equiano, or Gustavus Vassa, the African",biography,1789,298,2074044
-/works/OL59979W,Sailing alone around the world,biography,1800,297,8247067
-/works/OL266178W,Het Achterhuis,biography,1944,294,8584021
-/works/OL766052W,The complete poetical works,biography,1786,293,9048263
-/works/OL54147W,"Tom Sawyer, Detective",biography,1897,276,8923621
-/works/OL3920712W,Acres of diamonds,biography,1901,275,5833160
-/works/OL849217W,"Maria; or, The Wrongs of Woman",biography,1799,265,314559
-/works/OL55631W,Civil Disobedience,biography,1800,261,12679584
-/works/OL362289W,Plays (36),biography,1623,256,9023411
-/works/OL687015W,Ἀνάβασις,biography,1623,252,6133592
-/works/OL239849W,Captivity and Restoration,biography,1682,250,1813688
-/works/OL4558936W,"The History of Rasselas, Prince of Abyssinia",biography,1759,249,2035834
-/works/OL878774W,The Forsyte Saga (The Man of Property / Indian Summer of a Forsyte / In Chancery / Awakening / To Let),biography,1918,248,5284902
-/works/OL13087243W,The Library of American Biography,biography,1846,245,13514238
-/works/OL28429W,Schachnovelle,biography,1943,245,5548285
-/works/OL80592W,Les confessions,biography,1782,244,6371045
-/works/OL145191W,Picasso,biography,1926,240,2238306
-/works/OL16234621W,Life of Samuel Johnson,biography,1776,238,5785491
-/works/OL30060W,Hospital Sketches,biography,1863,237,8029754
-/works/OL3946622W,Gorin no sho,biography,1963,237,6621293
-/works/OL8300173W,American notes,biography,1800,233,8236357
-/works/OL26131W,Poems,biography,1796,233,11696250
-/works/OL69032W,The Rise of Silas Lapham,biography,1884,226,8240382
-/works/OL102748W,Typee,biography,1840,224,9341648
-/works/OL55661W,"Walden, or, Life in the Woods  / On the Duty of Civil Disobedience",biography,1849,217,295408
-/works/OL723491W,Moralia,biography,1500,211,5788251
-/works/OL10215W,Мы,biography,1924,210,5484189
-/works/OL39320W,Flush,biography,1694,206,116161
-/works/OL1144827W,Apologia pro vita sua,biography,1860,205,8242161
-/works/OL240210W,Ben Hur,biography,1800,201,6456470
-/works/OL1455259W,Poems by John Keats,biography,1800,200,5635209
-/works/OL53918W,A Tramp Abroad,biography,1878,197,9168741
-/works/OL2339752W,The Man Without a Country,biography,1865,189,8239495
-/works/OL100234W,Twelve Men,biography,1919,188,9330152
-/works/OL461995W,"Margaret Ogilvy, and others",biography,1896,186,5748062
-/works/OL1067314W,Mein Kampf,biography,1922,185,12724015
-/works/OL528094W,Autobiography of a Yogi,biography,1946,183,805448
-/works/OL63072W,A Farewell to Arms,biography,1929,181,7226599
-/works/OL24220W,The education of Henry Adams,biography,1777,181,8232012
-/works/OL1168169W,Homage to Catalonia,biography,1938,179,7282177
-/works/OL284349W,The Poetical Works of John Dryden,biography,1777,177,1817022
-/works/OL76454W,Robert Browning,biography,1903,176,1758204
-/works/OL109236W,The old wives' tale,biography,1900,172,8243350
-/works/OL2899874W,L' Orlando furioso,biography,1545,167,6532951
-/works/OL193961W,Diary,biography,1825,166,12742285
-/works/OL4418043W,My life and work,biography,1922,166,1200056
-/works/OL498434W,Das Schloß,biography,1926,166,12605605
-/works/OL1223677W,Dei delitte e delle pene,biography,1764,165,8553099
-/works/OL244675W,The Romany Rye,biography,1800,164,1749038
-/works/OL244674W,The Bible in Spain,biography,1842,164,897639
-/works/OL93833W,Mademoiselle Fifi,biography,1882,162,6468088
-/works/OL2319947W,The Hudson Bay Company,biography,1848,161,1802733
-/works/OL144798W,John Barleycorn,biography,1913,161,11954493
-/works/OL16915826W,Ten days in a mad-house,biography,1905,158,12511185
-/works/OL53959W,Life on the Mississippi,biography,1883,157,9164717
-/works/OL33207850W,Kokuritsu Kokkai Toshokan shozō Meijiki kankō tosho maikuro-ban shūsei,biography,1991,156,
-/works/OL830503W,Seven Pillars of Wisdom,biography,1905,152,1448352
-/works/OL3482612W,Shi ji,biography,1550,151,144072
-/works/OL972930W,Paul Klee,biography,1930,150,13174486
-/works/OL812798W,Dē vītā Caesarum,biography,1470,150,8242755
-/works/OL1073898W,The Story of Philosophy,biography,1926,150,405360
-/works/OL247088W,Real Soldiers of Fortune,biography,1906,148,1760202
-/works/OL1001044W,Henry Moore,biography,1934,148,1604103
-/works/OL1238284W,Exercitia spiritualia,biography,1548,147,8027976
-/works/OL1972840W,Elizabeth and Her German Garden,biography,1898,145,652095
-/works/OL63859W,"The adventures of Captain Bonneville, U.S.A.",biography,1800,145,8233401
-/works/OL3800761W,Letters to a young poet,biography,1656,144,6874224
-/works/OL1077449W,Paul et Virginie,biography,1789,142,8243325
-/works/OL298031W,An autobiography,biography,1927,140,108086
-/works/OL4242154W,History of Alexander the Great,biography,1848,137,6946256
-/works/OL55151W,Adolphe,biography,1816,135,2154092
-/works/OL455248W,Fanshawe,biography,1828,134,2898731
-/works/OL16048229W,Poems (Lover's Complaint / Passionate Pilgrim / Phoenix and the Turtle / Rape of Lucrece / Sonnets / Venus and Adonis),biography,1771,134,8774996
-/works/OL63979W,Oliver Goldsmith,biography,1840,133,8242982
-/works/OL6322288W,A Mind That Found Itself,biography,1908,133,10857476
-/works/OL67551W,De officiis,biography,1465,129,6487218
-/works/OL10267W,Vol de nuit,biography,1931,128,116397
-/works/OL27468135W,Houghton Mifflin the Nation's Choice,biography,2000,127,13518382
-/works/OL1573592W,Der Judenstaat,biography,1896,127,310502
-/works/OL244676W,Wild Wales,biography,1798,126,897646
-/works/OL51784W,Εὐθύφρων / Κρίτων / Φαίδων / Ἀπολογία Σωκράτους,biography,1871,126,14390287
-/works/OL1103197W,The Life of Charlotte Bronte,biography,1857,125,2748823
-/works/OL86701W,Terre des hommes,biography,1936,124,967072
-/works/OL687224W,Cyropaedia,biography,1527,122,6062894
-/works/OL8305641W,Dictionary of National Biography,biography,1885,122,1276873
-/works/OL107194W,Grace abounding to the chief of sinners,biography,1666,121,8241323
-/works/OL69167W,Their Wedding Journey,biography,1872,118,14822344
-/works/OL630881W,"The journals of André Gide, 1889-1949",biography,1939,117,6519760
-/works/OL20531W,The Rough Riders,biography,1894,116,5804448
-/works/OL194623W,The Light of Asia,biography,1879,115,1861228
-/works/OL15249113W,Satirae,biography,1763,115,8237873
-/works/OL63945W,Columbus,biography,1800,115,5890614
-/works/OL1106688W,20 Years at Hull House,biography,1910,115,700557
-/works/OL518262W,Vincent van Gogh,biography,1914,114,4703873
-/works/OL15584860W,The Travels of Marco Polo,biography,1818,114,8237917
-/works/OL2248600W,Max Ernst,biography,1956,114,7879121
-/works/OL82925W,Sanctuary,biography,1931,113,13105623
-/works/OL2290420W,Fox's book of martyrs,biography,1741,112,6455378
-/works/OL860066W,Se questo è un uomo,biography,1947,112,1049023
-/works/OL55721W,The Maine Woods,biography,1803,112,10873097
-/works/OL52470W,Aus meinem Leben,biography,1800,111,8237921
-/works/OL4459213W,Bambi,biography,1900,111,7153939
-/works/OL1268413W,... Trotzdem Ja zum Leben sagen,biography,1946,111,8516506
-/works/OL134267W,My Early Life,biography,1900,110,12661313
-/works/OL2802649W,Backwoods of Canada,biography,1836,109,2879771
-/works/OL21694912W,Complete Works of W. R. Bion,biography,2014,108,13227090
-/works/OL15854658W,Black Beauty,biography,1877,107,5007492
-/works/OL5478557W,American Indian Stories,biography,1921,106,574909
-/works/OL244092W,Awful disclosures of Maria Monk,biography,1800,105,5595700
-/works/OL15116693W,Goethe's Werke,biography,1800,105,5760460
-/works/OL267791W,You Only Live Twice,biography,1964,105,14076122
-/works/OL1156251W,Mémoires,biography,1830,104,9556873
-/works/OL766042W,The works of Robert Burns,biography,1800,104,5792560
-/works/OL1822313W,Tuesdays with Morrie,biography,1994,104,12560417
-/works/OL28276W,Army Life in a Black Regiment,biography,1870,104,6124732
-/works/OL20402741W,The Life of Samuel Johnson,biography,1909,103,9070489
-/works/OL1088816W,The Maid of France,biography,1906,102,9273161
-/works/OL3069840W,Vitae excellentium imperatorum,biography,1594,102,9158291
-/works/OL687223W,Memorabilia,biography,1650,102,6828030
-/works/OL27634W,Angela's Ashes,biography,1996,101,8231802
-/works/OL26034W,Biographia literaria,biography,1817,100,1813198
-/works/OL1105384W,Memoirs of a Revolutionist,biography,1899,100,7901883
-/works/OL2470915W,The life of Washington,biography,1800,100,5903584
-/works/OL14869503W,Pictures from Italy,biography,1840,100,9280483
-/works/OL15698346W,Детство; Отрочество; Юность,biography,1862,98,8240391
-/works/OL362672W,Venus and Adonis,biography,1593,98,8982674
-/works/OL5413630W,Le Diable amoureux,biography,1772,97,11335668
-/works/OL4875453W,Marc Chagall,biography,1948,97,723472
-/works/OL2100998W,Vies des dames galantes,biography,1722,96,5750631
-/works/OL813733W,Legenda aurea,biography,1476,96,6284843
-/works/OL215084W,Recollections and Letters of Robert E. Lee,biography,1904,95,6053381
-/works/OL69176W,Life and times of Frederick Douglass,biography,1881,95,14811915
-/works/OL1091251W,Vita di Benvenuto Cellini,biography,1728,95,9230254
-/works/OL2974718W,Historia verdadera de la conquista de la Nueva España,biography,1632,94,5858039
-/works/OL1068072W,Autobiography,biography,1873,94,8982987
-/works/OL38815W,"The nigger of the ""Narcissus""",biography,1897,93,8235355
-/works/OL1618182W,My first summer in the Sierra,biography,1911,93,6267880
-/works/OL35676W,Bābar-nāma,biography,1844,93,4503024
-/works/OL24124W,Travels with a donkey in the Cévennes,biography,1879,92,109032
-/works/OL890984W,A history of England in a series of letters from a nobleman to his son,biography,1764,92,5609629
-/works/OL1089014W,Homer and His Age,biography,1906,91,1812763
-/works/OL518261W,Van Gogh,biography,1937,91,773443
-/works/OL1298151W,"Vite de' più eccellenti pittori, scultori et architettori",biography,1759,91,5883089
-/works/OL2856850W,Father Henson's Story of His Own Life,biography,1849,90,5590858
-/works/OL100671W,Histoire de Charles XII,biography,1731,90,8242944
-/works/OL1227094W,Henri Matisse,biography,1920,90,1025777
-/works/OL136192W,Edvard Munch,biography,1927,90,6748093
-/works/OL2290422W,Actes and monuments,biography,1563,89,5948997
-/works/OL63910W,The works of Washington Irving,biography,1800,89,8242347
-/works/OL695408W,Leonardo,biography,1946,89,919361
-/works/OL1133483W,The story of my heart,biography,1883,88,5815533
-/works/OL272388W,Архипелаг ГУЛАГ,biography,1970,88,12715912
+/books/379760,1984,science_fiction,1949,21280,https://assets.hardcover.app/edition/29258002/fb69559e-7c34-40cb-8518-3ef4898b830c.jpg
+/books/427578,Project Hail Mary,science_fiction,2021,20809,https://assets.hardcover.app/editions/3274049/8741341047797682-91mYu67RfUL._SL1500_.jpg
+/books/328491,Harry Potter and the Philosopher's Stone,fantasy,1997,18977,https://assets.hardcover.app/external_data/4257970/a3a1bbb3dae498a7a8316be0cc9bc5e91f6c34c9.jpeg
+/books/312460,Dune,science_fiction,1965,17190,https://assets.hardcover.app/edition/6216483/16b2e7f2-d173-46d4-932c-8c5158ea5eff.jpg
+/books/88639,The Hunger Games,science_fiction,2008,14797,https://assets.hardcover.app/editions/1589497/2979196565308831-lf%202.jpeg
+/books/429306,Harry Potter and the Chamber of Secrets,fantasy,1998,14786,https://assets.hardcover.app/edition/30400030/31fb94b3-92d3-46b1-a9b7-d9df20e0b216.jpg
+/books/446681,Dungeon Crawler Carl,fantasy,2020,14504,https://assets.hardcover.app/edition/31601422/3a01ea07-01f4-45a2-9940-6fc7e00e0d08.jpeg
+/books/2459845,"The Hobbit, or There and Back Again",fantasy,1937,14388,https://assets.hardcover.app/edition/17456445/d34448a9-bf3f-441d-93f2-1cd32dd3867c.jpg
+/books/376219,Harry Potter and the Prisoner of Azkaban,fantasy,1999,14388,https://assets.hardcover.app/edition/28780168/0012cc5a-9e3a-48d4-95b6-d91f484de17a.jpg
+/books/383236,Harry Potter and the Goblet of Fire,fantasy,2000,13817,https://assets.hardcover.app/editions/28458058/1771665257940243-49130.jpg
+/books/427473,Red Rising,science_fiction,2014,13668,https://assets.hardcover.app/editions/26096001/3897005112280259.jpg
+/books/369692,Mistborn: The Final Empire,fantasy,2006,13484,https://assets.hardcover.app/edition/5195452/8c6af4492dd7ef9eed7c1e40abefc79f23df2d2f.jpeg
+/books/427798,The Hitchhiker's Guide to the Galaxy,science_fiction,1979,13294,https://assets.hardcover.app/edition/21490281/d9b48333ac7a69ebe0aa5573fe0ff032e6f97508.jpeg
+/books/428465,Harry Potter and the Order of the Phoenix,fantasy,2003,13167,https://assets.hardcover.app/editions/29262698/2170450621507933-58613451.jpg
+/books/375938,Fahrenheit 451,science_fiction,1963,12988,https://assets.hardcover.app/edition/6336191/3d353406f14fd36043a8bdfb8c3288f90ee4f96c.jpeg
+/books/428506,Harry Potter and the Half-Blood Prince,fantasy,2005,12821,https://assets.hardcover.app/editions/19724535/8038369521613846-58613345.jpg
+/books/382143,Harry Potter and the Deathly Hallows,fantasy,2007,12819,https://assets.hardcover.app/editions/14019917/7017379795452299-58613224.jpg
+/books/292354,The Martian,science_fiction,2011,12598,https://assets.hardcover.app/editions/21716111/5323176149970177.jpg
+/books/139773,The Fellowship of the Ring,fantasy,1937,11809,https://assets.hardcover.app/edition/29029601/6d64b05efec0ccb215640b38d8c6bc4c712da0f5.jpeg
+/books/644,A Game of Thrones,fantasy,1996,11661,https://assets.hardcover.app/edition/12841472/a63e7ea1-9064-4eb8-afb4-5372db40aed2.jpg
+/books/208339,The Three-Body Problem,science_fiction,2006,11284,https://assets.hardcover.app/editions/30400656/4859176399294838.jpg
+/books/377193,The Great Gatsby,romance,1925,10760,https://assets.hardcover.app/edition/20216419/2a81c52c-7cf2-4477-9bfc-726d0c69f43e.jpg
+/books/386446,The Way of Kings,fantasy,2010,10746,https://assets.hardcover.app/edition/3134360/a18d937805a28e3214a556442c8d33f41c02f2cb.jpeg
+/books/427971,All Systems Red,science_fiction,2017,10733,https://assets.hardcover.app/edition/31608045/3c51e2999ec8dc7e94fdd569d083d45f2d46dd3b.jpeg
+/books/374328,Brave New World,science_fiction,1932,10463,https://assets.hardcover.app/edition/3299811/3e542fb1d6aed92c0f4e9cd0ac9b2f6892ca97a3.jpeg
+/books/175780,Catching Fire,science_fiction,2009,10335,https://assets.hardcover.app/edition/7988314/dbef0f7db3fc4a6157550d5f7cc01563af40315c.jpeg
+/books/26363,Ready Player One,science_fiction,2011,10160,https://assets.hardcover.app/edition/30426366/12fd6daa-8487-471f-a962-58dd815420df.jpg
+/books/463683,Mockingjay,science_fiction,2010,9788,https://assets.hardcover.app/edition/27387551/650371798eb4689c5c9157c488fa7036eb9ad672.jpeg
+/books/175280,Piranesi,fantasy,2019,9449,https://assets.hardcover.app/editions/30480426/ec301cb7-b118-48fd-aa3a-5d336e61c182.jpg
+/books/714600,Fourth Wing,fantasy,2023,9391,https://assets.hardcover.app/editions/30707731/3559167047761380.jpeg
+/books/379217,The Name of the Wind,fantasy,2007,9324,https://assets.hardcover.app/editions/19454574/9509867934646082.jpg
+/books/158268,Ender's Game,science_fiction,1985,9195,https://assets.hardcover.app/external_data/61075411/dd7e2678859a7230551382016b03219be682e693.jpeg
+/books/377799,The Handmaid’s Tale,science_fiction,1985,9122,https://assets.hardcover.app/edition/20879993/7be97c9457dd0572c4cf915cddc844a91a24dc24.jpeg
+/books/428018,The Midnight Library,fantasy,2020,8823,https://assets.hardcover.app/external_data/30206313/f95c74793bcdd7925758f16a6f6f5f423a2ec81d.jpeg
+/books/427383,The Well of Ascension,fantasy,2007,8535,https://assets.hardcover.app/edition/11581188/a697a2121fce4b8f163f227e0cf3c2bd3fd02089.jpeg
+/books/57214,Dark Matter,science_fiction,2016,8449,https://assets.hardcover.app/edition/10826328/cf2a46e38272500aa60e04cb670eb265f06c6ee4.jpeg
+/books/446680,Carl's Doomsday Scenario,fantasy,2021,8346,https://assets.hardcover.app/editions/31544885/72ed6606-0392-4666-a23e-a331365814a2.jpg
+/books/80378,The Song of Achilles,romance,2011,8245,https://assets.hardcover.app/editions/8933288/8719175186248367.jpg
+/books/337236,The Alchemist,fantasy,1988,8086,https://assets.hardcover.app/editions/30399646/6724991536065856.jpg
+/books/383598,Circe,fantasy,2018,8047,https://assets.hardcover.app/editions/187333/9694237244087422-circe.jpg
+/books/379631,The Two Towers,fantasy,1954,8015,https://assets.hardcover.app/edition/25616931/cd5d5770785ed7174f4649b06ff4feb6cbdb800e.jpeg
+/books/122240,"Slaughterhouse-Five, or The Children's Crusade: A Duty-Dance with Death",science_fiction,1969,7956,https://assets.hardcover.app/edition/17079379/6cd33f6e07aae9f2a3f5299de4fe48c07571dd66.jpeg
+/books/427621,Leviathan Wakes,science_fiction,2011,7955,https://assets.hardcover.app/edition/30438662/f86a3bcf-1f7e-4571-9c6a-59d58dfd267e.png
+/books/428290,A Court of Thorns and Roses,fantasy,2015,7954,https://assets.hardcover.app/edition/32497531/b26901b270b7655187f754b410551754df5a91b4.jpeg
+/books/103241,The Hero of Ages,fantasy,2008,7951,https://assets.hardcover.app/book_mappings/7332415/e3dcf34cb6632d5de4f946fbbd5d20558f3d69d6.jpeg
+/books/657,American Gods,fantasy,2001,7688,https://assets.hardcover.app/edition/12291130/1bb87eb105094cd7ae9eda1376da6939cfa6ad5f.jpeg
+/books/479910,"Tomorrow, and Tomorrow, and Tomorrow",romance,2022,7521,https://assets.hardcover.app/edition/30535150/2efdfd508a803c89913fd6e987f69048a17c89c6.jpeg
+/books/313448,Neuromancer,science_fiction,1984,7496,https://assets.hardcover.app/editions/30401722/203725739738019-PxOL.jpg
+/books/446730,The Dungeon Anarchist's Cookbook,fantasy,2021,7322,https://assets.hardcover.app/edition/30407849/4b70ed0d-fb89-4d2c-9e33-23def79d50a4.jpg
+/books/427460,Hyperion,science_fiction,1989,7251,https://assets.hardcover.app/edition/32342395/e159bd734fe9e1b572dd0eae7c8e0d0849cdfd34.jpeg
+/books/378949,Of Mice and Men,history,1937,7243,https://assets.hardcover.app/edition/27634375/af33235703feb40de3d74a630a4430c8ee1e344d.jpeg
+/books/188628,Foundation,science_fiction,1951,7184,https://assets.hardcover.app/edition/16870525/d73ddcc9-ecca-4b1c-8db5-133076d2725b.jpg
+/books/219252,The Lightning Thief,fantasy,2008,7126,https://assets.hardcover.app/edition/11185124/b076b406ccdf683e9fb871f8aa24c041ae354514.jpeg
+/books/496492,"Babel, or The Necessity of Violence: An Arcane History of the Oxford Translators' Revolution",fantasy,2022,7107,https://assets.hardcover.app/book_mappings/7332611/bbb44be9ff044379e6934ceae26be2405e3efdd6.jpeg
+/books/427825,The Fifth Season,fantasy,2015,7083,https://assets.hardcover.app/editions/30436469/70e6b452-e137-4ff2-8d6f-d83a2c852070.jpg
+/books/428023,Atomic habits: An Easy & Proven Way to Build Good Habits & Break Bad Ones,business,2018,7064,https://assets.hardcover.app/edition/12605395/629717fe-df46-40b8-8529-dca0323bf699.jpg
+/books/594985,The Will of the Many,fantasy,2023,7060,https://assets.hardcover.app/edition/30615590/1fe836a2-7004-4378-add0-dc78b96b2d17.jpg
+/books/36087,The Road,science_fiction,2006,6894,https://assets.hardcover.app/editions/642392/7620614454245640-cormacmcarthytheroad.jpg
+/books/378044,Golden Son,science_fiction,2015,6881,https://assets.hardcover.app/editions/30404982/b5150007-bf09-4937-8d32-ecf89f136342.jpg
+/books/300042,The Book Thief,history,2005,6780,https://assets.hardcover.app/edition/22780979/8aa8a42b-08a7-4ba6-aed3-57e0edd2eac2.jpeg
+/books/373163,The Da Vinci Code,mystery,2003,6780,https://assets.hardcover.app/edition/13524701/ad20bc22-46ab-46c8-a777-bf1e0b374fea.jpg
+/books/249097,This Is How You Lose the Time War,science_fiction,2019,6706,https://assets.hardcover.app/external_data/44204908/47b512a8e31cb3c55f8957b2659c59be05a2dbc5.jpeg
+/books/375634,Sapiens: A Brief History of Humankind,history,2011,6633,https://assets.hardcover.app/edition/1014761/175a425a-fb6c-4cb6-afdc-6e1818246f9d.jpg
+/books/268150,Do Androids Dream of Electric Sheep?,science_fiction,1968,6477,https://assets.hardcover.app/editions/24366858/2403087114756371-912qCxdgTRL._SL1500_.jpg
+/books/340654,The Seven Husbands of Evelyn Hugo,romance,2017,6419,https://assets.hardcover.app/edition/1849541/60b7835bda66d83c00f9e3e34c8eceebaee1f381.jpeg
+/books/1218611,The Girl with the Dragon Tattoo,mystery,2005,6267,https://assets.hardcover.app/books/379085/9274740-L.jpg
+/books/143200,The Poppy War,history,2018,6143,https://assets.hardcover.app/edition/30474703/a131f38041ff2c99c8667ca5fdf142f27da739ce.jpeg
+/books/2008536,And Then There Were None,mystery,1939,6118,https://assets.hardcover.app/editions/26939988/4489646938598107-16299.jpg
+/books/427456,Morning Star,science_fiction,2016,6073,https://assets.hardcover.app/book_mappings/7332844/702879986b75f035349c34acad3d94f88bb737ed.jpeg
+/books/99422,Artemis,science_fiction,2017,6066,https://assets.hardcover.app/edition/30426459/f167b2da-7e34-4e59-a0da-2233d70a61b7.jpg
+/books/427393,Dune Messiah,science_fiction,1969,6004,https://assets.hardcover.app/edition/24211570/08ad8362f4da9c08a76f6d08aeab822336b97c35.jpeg
+/books/480139,Flowers for Algernon,science_fiction,1959,5987,https://assets.hardcover.app/edition/116801/3d46aa36-501a-4609-a744-1500713078f9.jpg
+/books/166849,The Secret History,mystery,1992,5816,https://assets.hardcover.app/edition/30823800/10a85a6a452e60500f4a545a7d86ae824e030144.jpeg
+/books/123621,Angels & Demons,mystery,2000,5751,https://assets.hardcover.app/edition/18088784/341ed14d-7184-477c-9e7f-d197fb5a2a73.jpg
+/books/187993,The Silent Patient,mystery,2019,5714,https://assets.hardcover.app/edition/30408097/283e4f71-ecbc-4e2c-8876-6fdfad786456.jpg
+/books/302088,Twilight,romance,2005,5611,https://assets.hardcover.app/edition/19228247/0e4edc828d09c7efd08df09e37b04aab3f4026dd.jpeg
+/books/197990,The Fault in Our Stars,romance,2012,5519,https://assets.hardcover.app/edition/301456/bc81df089b50c0ea49478d65eed5598ca986f7d6.jpeg
+/books/338117,East of Eden,history,1952,5497,https://assets.hardcover.app/editions/2792730/5705621106526939.jpg
+/books/70825,Catch-22,history,1961,5409,https://assets.hardcover.app/edition/2487014/4d22c606-a1c0-4a82-9570-32a6a0464cae.jpg
+/books/590689,Yellowface,mystery,2023,5382,https://assets.hardcover.app/editions/30634192/886596728607296.jpg
+/books/1145808,Gone Girl,mystery,2012,5292,https://assets.hardcover.app/editions/30400927/daac9aed-3fb0-4404-9248-925788cae4f2.jpeg
+/books/71101,The Kite Runner,history,2003,5231,https://assets.hardcover.app/edition/18286237/aeb1eca5-4c61-4261-9be7-bce1eee2f716.jpg
+/books/242987,The Subtle Art of Not Giving a F*ck: A Counterintuitive Approach to Living a Good Life,business,2016,5043,https://assets.hardcover.app/external_data/39792230/703e1ead0915ce19bc07da55049957ed22605b5d.jpeg
+/books/467600,I'm Glad My Mom Died,biography,2022,4903,https://assets.hardcover.app/edition/30385435/e2dada91-fd9f-4b20-af75-9b463444c835.jpg
+/books/495645,Man's Search for Meaning,business,1946,4895,https://assets.hardcover.app/edition/30443934/9e06b9cfae5eb17e4d071c9caaeda029fcf353df.jpeg
+/books/242841,"Thinking, Fast and Slow",business,2011,4833,https://assets.hardcover.app/edition/30399502/f9f5def53c01af8389068e12f25b8c1d603bb5b9.jpeg
+/books/342142,The Bell Jar,business,1963,4784,https://assets.hardcover.app/editions/26012618/337747029847346-thebelljar2.jpg
+/books/61787,Normal People,romance,2018,4774,https://assets.hardcover.app/editions/30402559/2802629647590855.jpeg
+/books/469437,The Diary of a Young Girl,biography,1947,4770,https://assets.hardcover.app/edition/27851218/8581374-L.jpg
+/books/478556,All the Light We Cannot See,history,2014,4483,https://assets.hardcover.app/edition/30399751/aaeaae1a-e378-46ed-b982-ce2180f9a863.png
+/books/776952,Norwegian Wood,romance,1987,4291,https://assets.hardcover.app/edition/11016885/93eb5a84-c963-4cd6-8599-593c6c792f5c.jpg
+/books/44186,Educated: A Memoir,biography,2018,4255,https://assets.hardcover.app/book_mappings/7332324/e6fe1a74bff78e323bef5a82bc505aed21ca4724.jpeg
+/books/182003,The Girl on the Train,mystery,2011,4249,https://assets.hardcover.app/edition/30399545/22a077d7c5cc34bf31fd72d67ed7286796ea73dc.jpeg
+/books/511526,The Housemaid,mystery,2022,4237,https://assets.hardcover.app/edition/30793259/4ce04b693c8025f739ba67460aaff16f1e417b8a.jpeg
+/books/428261,Where the Crawdads Sing,mystery,2018,4013,https://assets.hardcover.app/edition/22309128/a53376bb-a31f-450e-9a8b-7d6808832485.jpg
+/books/382641,The Curious Incident of the Dog in the Night-Time,mystery,2003,3938,https://assets.hardcover.app/external_data/60344932/5d3d325dbfd7eda00bc7f63495d4a03519bb1e8f.jpeg
+/books/1363747,Blood Meridian: Or the Evening Redness in the West,history,1985,3886,https://assets.hardcover.app/edition/30459828/51615725-cb20-41dd-aa08-a82c4157f11b.jpg
+/books/437572,The Thursday Murder Club,mystery,2020,3779,https://assets.hardcover.app/external_data/47667262/f7aa5ab35a99f0b0f24d4b75d06e02b96a81dcec.jpeg
+/books/385032,A Short History of Nearly Everything,history,2003,3744,https://assets.hardcover.app/external_data/30192277/7a058dd6f1dc49d4ec324913388c1c97a23c2cd2.jpeg
+/books/127044,Pachinko,history,2017,3725,https://assets.hardcover.app/external_data/40192242/fc70a33370b7cfd91a8b5356e33f3225f675156e.jpeg
+/books/375534,Murder on the Orient Express,mystery,1934,3698,https://assets.hardcover.app/editions/30399401/9393001616356172-853510.jpg
+/books/427812,How to Win Friends and Influence People,business,1936,3680,https://assets.hardcover.app/external_data/4427422/46f810c242de4d0b2ff73a92665d3d43a1b8f444.jpeg
+/books/547,Misery,mystery,1987,3649,https://assets.hardcover.app/edition/32041345/d2963373-bde8-4a1c-b336-8d4d0c02ebda.jpg
+/books/382513,A Good Girl's Guide to Murder,mystery,2019,3604,https://assets.hardcover.app/edition/30614103/222bb8053c54c2a15bf641bd87f53993c8328f18.jpeg
+/books/261931,A Man Called Ove,romance,2012,3513,https://assets.hardcover.app/edition/2555790/1b6964d60d0875611a8b0f3d0da728b1729d0516.jpeg
+/books/481892,Remarkably Bright Creatures,mystery,2022,3504,https://assets.hardcover.app/external_data/59469142/340246db2f5b43b566a8dfc27887bb13301ca4cd.jpeg
+/books/375470,The Shadow of the Wind,mystery,2001,3467,https://assets.hardcover.app/book_mappings/7332507/488f5702a797385ab4e5532825d2e11aebde45da.jpeg
+/books/432760,Verity,mystery,2018,3467,https://assets.hardcover.app/edition/3030202/3dbffa0d-ec1b-4e75-a47d-1b3668153c0a.jpg
+/books/428778,The Love Hypothesis,romance,2021,3389,https://assets.hardcover.app/edition/1269356/e9701092-269f-4ff9-abbe-4b41b77eea11.jpg
+/books/98094,The Pillars of the Earth,history,1989,3364,https://assets.hardcover.app/edition/32856871/bdab1721-61a6-454e-8e1e-05977ef697fe.jpg
+/books/444639,New Moon,romance,2006,3327,https://assets.hardcover.app/edition/2923550/a24f25e8f8188ff8a569341c0ba983f9ba55c54a.jpeg
+/books/447329,Daisy Jones & The Six,history,2019,3326,https://assets.hardcover.app/external_data/60647726/44783b6065c62f5173370ebe5d08c21faa84f83f.jpeg
+/books/1708426,The 7 1/2 Deaths of Evelyn Hardcastle,mystery,2018,3270,https://assets.hardcover.app/edition/30385617/30dc1a93-b2a9-4499-a0be-f5ae3641bc05.png
+/books/512106,Demon Copperhead,history,2022,3248,https://assets.hardcover.app/edition/30513018/8fec1e23-f6ff-4dc6-bb53-837f99d315a6.jpg
+/books/490300,Lessons in Chemistry,history,2021,3237,https://assets.hardcover.app/edition/30618050/eeb1fc88-ea92-4854-a37c-e7fdcebc6254.jpg
+/books/454009,Book Lovers,romance,2022,3123,https://assets.hardcover.app/edition/30435685/daf4db5f-b542-48fb-895e-82cb35bd4ada.jpg
+/books/375422,Stoner,history,1965,3118,https://assets.hardcover.app/edition/3478337/724f3530e9716fc03ded4f7d635c65f64c4e93c6.jpeg
+/books/342900,Eclipse,romance,2007,3117,https://assets.hardcover.app/edition/23971221/6317e6baf6450aa00d280b9d0e4076f83e07f2ee.jpeg
+/books/433405,Anxious People,mystery,2019,3086,https://assets.hardcover.app/edition/30412646/cbddaadebafc2349ebdd39720cece223b1af994b.jpeg
+/books/221025,Lonesome Dove,history,1985,3063,https://assets.hardcover.app/edition/19581037/7e5ebaa6216442ce822be903cc46c996b43a8ac7.jpeg
+/books/212769,The Nightingale,history,2015,3053,https://assets.hardcover.app/book_mappings/7332672/168acd4901b25bd789a96e8d1b1053b3c9db25ba.jpeg
+/books/654,Breaking Dawn,romance,2008,3036,https://assets.hardcover.app/edition/22419642/5253aa33134dfaf746b479bcdb37161c5f05a98f.jpeg
+/books/381772,"Red, White & Royal Blue",romance,2017,3034,https://assets.hardcover.app/external_data/1648299/5869034759fdbfe0ccc5e1c834483213738d09fc.jpeg
+/books/368817,Looking for Alaska,romance,2005,3033,https://assets.hardcover.app/edition/30682840/90a86d58a572380d84d746691aafecfb1122ac9a.jpeg
+/books/444640,The Girl Who Played With Fire,mystery,2006,3006,https://assets.hardcover.app/edition/18512719/5c232b2b7e8e03d36816c4a171a4d6a367c9d8e4.jpeg
+/books/263530,Rebecca,mystery,1938,3006,https://assets.hardcover.app/edition/30908630/4aec62a83748259134ed1d275e56f77ff96fbb83.jpeg
+/books/465017,A Brief History of Time,history,1988,2982,https://assets.hardcover.app/edition/30382691/ce1d645e2a36167971d635cced44e54aaf34725d.jpeg
+/books/374018,Steve Jobs,biography,2011,2970,https://assets.hardcover.app/editions/3137059/3507667057272976-61d7gLTQ4bL._SL1000_.jpg
+/books/180646,A Gentleman in Moscow,history,2016,2922,https://assets.hardcover.app/edition/30399839/293069ad-c658-463c-8446-4568275b1891.jpg
+/books/378059,Freakonomics: A Rogue Economist Explores the Hidden Side of Everything,business,2005,2904,https://assets.hardcover.app/edition/26728912/75d6ce4052ec28bd585ca6af7598604fd642dc67.jpeg
+/books/428546,The Inheritance Games,mystery,2020,2845,https://assets.hardcover.app/editions/12972012/261130687709961-91oB1gHuiIL._SL1500_.jpg
+/books/429002,Beach Read,romance,2020,2839,https://assets.hardcover.app/external_data/48576554/6b6d4fef932cec05d39965ea089c8dcaaf74128d.jpeg
+/books/382805,American Psycho,mystery,1991,2838,https://assets.hardcover.app/edition/30483142/34fc972fa61b658b63bc11a10eadfbf4808cdc09.jpeg
+/books/357003,Convenience Store Woman,romance,2016,2831,https://assets.hardcover.app/book_mappings/7332801/79413895c84f95590a866ccb013520358d8fd673.jpeg
+/books/428211,Crying in H Mart,biography,2021,2822,https://assets.hardcover.app/external_data/30192460/42cfdcc68d54bbae63429a783ced98c253ad4520.jpeg
+/books/66795,Outliers: The Story of Success,business,2008,2812,https://assets.hardcover.app/external_data/44146827/fd1756fafb0379e3e6d5e16cbd368c3fd400799b.jpeg
+/books/365331,The Name of the Rose,mystery,1980,2806,https://assets.hardcover.app/edition/9226998/8c05b270-f9d5-4ce5-8498-d32dbfe2003d.jpg
+/books/817984,Quiet : The Power of Introverts in a World That Can't Stop Talking,business,2011,2804,https://assets.hardcover.app/edition/25260285/858323355fe5c5e54d92fa04d912416c109272b5.jpeg
+/books/306986,Deep Work: Rules for Focused Success in a Distracted World,business,2016,2803,https://assets.hardcover.app/external_data/43295845/f4a8749dd530cd3f34b4cb00d225aca590487218.jpeg
+/books/555,The Lost Symbol,history,2009,2799,https://assets.hardcover.app/edition/5747097/cacb630d-d490-4b26-876d-d79656766ed7.jpg
+/books/379737,It Ends With Us,romance,2016,2774,https://assets.hardcover.app/edition/18408277/a9e8d2b6-3538-42b1-b872-2f5609fc06f7.jpg
+/books/1148409,The God of the Woods,mystery,2024,2773,https://assets.hardcover.app/editions/31172530/1691217550745585.jpeg
+/books/432661,People We Meet on Vacation,romance,2021,2767,https://assets.hardcover.app/edition/14984416/f694226e-45ed-46e0-b225-541cbc2b22a0.jpg
+/books/130839,Sharp Objects,mystery,2006,2764,https://assets.hardcover.app/external_data/48812118/acf4dec3c464b013bf3fcff7545db1f529e29697.jpeg
+/books/1941363,Yesteryear,mystery,2026,2764,https://assets.hardcover.app/edition/32720645/91d910bf-e696-4366-aa09-14f0a6a6cea9.jpg
+/books/39920,Eleanor Oliphant Is Completely Fine,romance,2014,2747,https://assets.hardcover.app/book_mappings/7332585/6e1c88b9a08b218821f23440bae0e0d500785656.jpeg
+/books/429258,Allegiant,romance,2013,2745,https://assets.hardcover.app/book_mappings/7332865/419210581e00bc85c6c474461ea9c0fe21275ddf.jpeg
+/books/2010782,Perfume: The Story of a Murderer,history,1985,2743,https://assets.hardcover.app/edition/30905961/9f9f44f0104d5abbfb8300817443244fff548d3a.jpeg
+/books/429559,In Cold Blood,mystery,1959,2731,https://assets.hardcover.app/edition/29849845/baf7cf1a-33c5-4301-94b4-61be2d107492.jpg
+/books/35078,Night,biography,1955,2721,https://assets.hardcover.app/editions/4917006/9609279739425578.jpg
+/books/136692,The Remains of the Day,history,1989,2709,https://assets.hardcover.app/edition/28184720/69b94f6c-9fed-4626-a31e-a61c78d626f6.jpg
+/books/82069,Memoirs of a Geisha,history,1997,2701,https://assets.hardcover.app/edition/25729231/6ba53f20cc0e345e112d84ea41adea26d2b5ade9.jpeg
+/books/211614,"The Devil in the White City: Murder, Magic, and Madness at the Fair That Changed America",history,2002,2657,https://assets.hardcover.app/edition/31773570/fcdd55df-add8-400a-a990-9aafb4631405.jpg
+/books/32698,Why We Sleep: Unlocking the Power of Sleep and Dreams,business,2017,2649,https://assets.hardcover.app/edition/30401325/007c4bf140918947a40c1b468da6e92321ebbde1.jpeg
+/books/431486,The Psychology of Money,business,2020,2647,https://assets.hardcover.app/editions/30402080/2750873312297770.jpg
+/books/427440,"Guns, Germs, and Steel: The Fates of Human Societies",history,1997,2624,https://assets.hardcover.app/edition/30420608/2ef3e82c-2623-4755-b71a-97ca93a5b75d.jpg
+/books/374373,Beloved,history,1987,2619,https://assets.hardcover.app/editions/17695341/9080646121191414.jpg
+/books/429099,From Blood and Ash,romance,2020,2606,https://assets.hardcover.app/edition/29984656/71784495ced6b827b22b949e1b86f3f947ac881e.jpeg
+/books/1222090,The Power of Habit: Why We Do What We do in Life and Business,business,2012,2594,https://assets.hardcover.app/edition/30742762/d9b0d9cb-ff1d-499d-b78b-0c1b30eba7fe.jpg
+/books/433209,The Unbearable Lightness of Being,history,1984,2591,https://assets.hardcover.app/external_data/4217750/72d1bf3ad18a7fe5d125775415414551e24c0ab3.jpeg
+/books/368611,Into the Wild,biography,1996,2591,https://assets.hardcover.app/external_data/4067295/89e7dbf3255f407829c03572f5a32d28e7ee3296.jpeg
+/books/825221,Funny Story,romance,2023,2541,https://assets.hardcover.app/edition/31793459/55edc3794a561dd79aebbee7daabd1f98b317ace.jpeg
+/books/427404,Outlander,history,1991,2520,https://assets.hardcover.app/edition/32259804/8dc6325f-ea56-498d-94df-053658a7b4e2.jpg
+/books/1577527,Everything Is Tuberculosis: The History and Persistence of Our Deadliest Infection,history,2025,2509,https://assets.hardcover.app/edition/31748796/50f2fc089955988330e90da7b6255e1ff252e786.jpeg
+/books/375699,Born A Crime: Stories from a South African Childhood,biography,2016,2478,https://assets.hardcover.app/external_data/61507331/87baf08424bfe3f1f50c84b32628924a463630cf.jpeg
+/books/381825,When Breath Becomes Air,biography,2016,2419,https://assets.hardcover.app/editions/5627427/1472171673776330-breath.jpg
+/books/358355,"The Body Keeps the Score: Brain, Mind, and Body in the Healing of Trauma",business,1994,2403,https://assets.hardcover.app/editions/24435972/5206219704089523-the_body_keeps_the_score.jpg
+/books/431113,Giovanni's Room,romance,1956,2355,https://assets.hardcover.app/editions/3418200/9b344996-a6f9-4345-9c82-c3e1537b7e31.jpg
+/books/216957,Paper Towns,romance,2008,2321,https://assets.hardcover.app/edition/31502632/4f7e46c127d9582be4ef5cde546a728f6a463b7a.jpeg
+/books/149844,The Plague,business,1947,2312,https://assets.hardcover.app/edition/2707798/7be060fefe972fcc6c85a3a65649d64d2517ad03.jpeg
+/books/180214,On Writing: A Memoir of the Craft,biography,1999,2283,https://assets.hardcover.app/edition/22655097/547380e475b340366b8a8447f1cd0964bb62c558.jpeg
+/books/801806,Bride,romance,2024,2273,https://assets.hardcover.app/edition/30809259/e874780d512034e7deffd7cd66a4e3767c804554.jpeg
+/books/524206,Happy Place,romance,2023,2258,https://assets.hardcover.app/editions/30477957/2129343502651691.jpg
+/books/231710,Heartstopper: Volume One,romance,2018,2238,https://assets.hardcover.app/edition/21247303/9020805-L.jpg
+/books/253778,The 7 Habits of Highly Effective People,business,2003,2227,https://assets.hardcover.app/edition/30401530/7546032f43cdce8a7219ee6676cc3273e288e879.jpeg
+/books/336232,Aristotle and Dante Discover the Secrets of the Universe,romance,2012,2210,https://assets.hardcover.app/edition/32059402/e10016c7-9fba-4667-aa2e-ae1dc9faf79e.jpg
+/books/361299,"Tuesdays with Morrie: An Old Man, a Young Man and Life's Greatest Lesson",biography,1990,2207,https://assets.hardcover.app/edition/21935346/abcbdbb2dbc148ec14784f0c527b936931f1d9cb.jpeg
+/books/429888,Never Split the Difference: Negotiating As If Your Life Depended On It,business,2016,2157,https://assets.hardcover.app/book_mappings/7332912/45dbb1b3a1c08e2e96297a4eda626c87ddbd8da9.jpeg
+/books/427347,The Complete Maus,biography,1992,2126,https://assets.hardcover.app/book_mappings/7333343/d0618b839774716d579221f3344d2fbc1f49dc23.jpeg
+/books/427391,The Tipping Point: How Little Things Can Make a Big Difference,business,2000,2112,https://assets.hardcover.app/book_mappings/7332504/7e0f25fc2c55296cf031c4b433124ba3d2c5af31.jpeg
+/books/427444,Four Thousand Weeks: Time and How to Use It,business,2021,2101,https://assets.hardcover.app/edition/30455079/b336540f0267efbbd708b24934817f227d660666.jpeg
+/books/385932,Bad Blood: Secrets and Lies in a Silicon Valley Startup,business,2018,2095,https://assets.hardcover.app/edition/30401490/013726d5dac8667a4e1c00ac0bdcd1d1b0c7ef3e.jpeg
+/books/337,Becoming,biography,2018,2063,https://assets.hardcover.app/external_data/23200978/fd767670cf0a77ece2fa7069cb3859f48aa71439.jpeg
+/books/1162890,Into Thin Air: A Personal Account of the Mt. Everest Disaster,biography,1997,2035,https://assets.hardcover.app/edition/29792127/2798943fedecd46209b8eeacd5eceb693c3527ee.jpeg
+/books/383308,Between the World and Me,biography,2015,2025,https://assets.hardcover.app/edition/1370490/303ad5d6826777f414aae15442464219b9c778a0.jpeg
+/books/192351,Digital Minimalism: Choosing a Focused Life in a Noisy World,business,2019,2016,https://assets.hardcover.app/external_data/59340601/d5cda8f52cd8e844683d4a762edebd859a32c853.jpeg
+/books/429799,Fear and Loathing in Las Vegas: A Savage Journey to the Heart of the American Dream,biography,1971,2001,https://assets.hardcover.app/edition/3052562/8ee88616-2541-4a25-8d95-46421ea4980b.jpg
+/books/191614,Blink,business,2005,1975,https://assets.hardcover.app/edition/30441072/1c826956-cc79-4375-a80b-72819c6be70f.jpg
+/books/265529,Kitchen Confidential: Adventures in the Culinary Underbelly,biography,2000,1948,https://assets.hardcover.app/external_data/50283901/f5ee69cbc973553cc887db97b79c63b2901b0014.jpeg
+/books/428153,"Surely You're Joking, Mr. Feynman!: Adventures of a Curious Character",biography,1985,1920,https://assets.hardcover.app/edition/20927124/a9a5b20e0f9cdb341b08a0f508a334bb6d4f49d1.jpeg
+/books/510471,The Immortal Life of Henrietta Lacks,biography,2009,1901,https://assets.hardcover.app/external_data/49453944/e7be4abd4451df42a963622a49e7f996ff0654a3.jpeg
+/books/427777,The Courage to Be Disliked,business,1997,1867,https://assets.hardcover.app/edition/7407969/101d1db40717bb170589895f6a3323f2a0c8008c.jpeg
+/books/427448,Talking to Strangers: What We Should Know About the People We Don’t Know,business,2019,1858,https://assets.hardcover.app/book_mappings/7332589/e64cabd9ef557abd63ce93c18dd71ba6a4fb9949.jpeg
+/books/210881,Zen and the Art of Motorcycle Maintenance: An Inquiry into Values,biography,1974,1855,https://assets.hardcover.app/external_data/31056341/398c09338379da8fce191bcd16df44fa70c646b0.jpeg
+/books/267674,"Braiding Sweetgrass: Indigenous Wisdom, Scientific Knowledge, and the Teachings of Plants",biography,2013,1842,https://assets.hardcover.app/book_mappings/7333045/d1708e47240ee6f655fd7f25bf657d53e43f999a.jpeg
+/books/12666,The Glass Castle,biography,2005,1823,https://assets.hardcover.app/book_mappings/7332926/f737c395fb5693a0ee8540f086885768f1f01df9.jpeg
+/books/463072,The Man Who Mistook His Wife for a Hat,business,1985,1817,https://assets.hardcover.app/editions/30413299/386907587734351.jpg
+/books/172036,Factfulness,business,2018,1816,https://assets.hardcover.app/edition/30399461/6a6a2689-5687-409b-8051-3e87e13dbad4.jpg
+/books/305395,Bossypants,biography,2011,1776,https://assets.hardcover.app/edition/30399197/e657e8bcc0fa23e7fefca6504cb605a48e4b67ac.jpeg
+/books/272075,12 Rules for Life: An Antidote to Chaos,business,2018,1774,https://assets.hardcover.app/editions/3852991/32c5a08d-4c2d-4ec3-9ddc-4f05cdfbb902.jpg
+/books/330490,The 48 Laws of Power,business,1999,1732,https://assets.hardcover.app/edition/32685821/94150fbb5bbb421abb545960b2537f0e8e2335a9.jpeg
+/books/428232,The Selfish Gene,business,1976,1702,https://assets.hardcover.app/external_data/312815/54310bbacdd5c06883bbb01eadfb559c4c6969c0.jpeg
+/books/185229,Rich Dad Poor Dad: What the Rich Teach Their Kids About Money That the Poor and Middle Class Do Not!,business,1997,1699,https://assets.hardcover.app/edition/11421562/00e6675d98d4ac6a9a10c9623088aa0625752cde.jpeg
+/books/427572,A Promised Land,biography,2020,1618,https://assets.hardcover.app/external_data/59515200/de42995b2297fe11eee38bd9039609862c46d8c1.jpeg

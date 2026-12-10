@@ -1,104 +1,115 @@
-author_id,author_name,primary_genre,earliest_catalog_pub_year,catalog_titles_count
-AUTH-101,Agatha Christie,mystery,1934,2
-AUTH-102,Aldous Huxley,science_fiction,1932,1
-AUTH-103,Alex Michaelides,mystery,2019,1
-AUTH-104,Ali Hazelwood,romance,2021,2
-AUTH-105,Amy Tintera,mystery,2024,1
-AUTH-106,Andy Weir,science_fiction,2011,2
-AUTH-107,Angela Duckworth,business,2016,1
-AUTH-108,Barack Obama,biography,1995,1
-AUTH-109,Ben Horowitz,business,2014,1
-AUTH-110,Blake Crouch,science_fiction,2016,2
-AUTH-111,Brandon Sanderson,fantasy,2006,3
-AUTH-112,Brené Brown,business,2018,1
-AUTH-113,Britney Spears,biography,2023,1
-AUTH-114,Bryan Stevenson,biography,2014,1
-AUTH-115,Cal Newport,business,2016,1
-AUTH-116,Carl Sagan,biography,1980,1
-AUTH-117,Casey McQuiston,romance,2019,1
-AUTH-118,Charles Duhigg,business,2012,1
-AUTH-119,Charlotte Bronte,romance,1847,1
-AUTH-120,Cixin Liu,science_fiction,2008,1
-AUTH-121,Colleen Hoover,mystery,2016,3
-AUTH-122,Dan Brown,mystery,2003,1
-AUTH-123,Daniel James Brown,history,2013,1
-AUTH-124,Daniel Kahneman,business,2011,1
-AUTH-125,Dashiell Hammett,mystery,1930,1
-AUTH-126,David Grann,history,2017,2
-AUTH-127,David McCullough,history,2001,3
-AUTH-128,Delia Owens,mystery,2018,1
-AUTH-129,Diana Gabaldon,romance,1991,1
-AUTH-130,Doris Kearns Goodwin,history,2005,1
-AUTH-131,Douglas Adams,science_fiction,1979,1
-AUTH-132,Elena Armas,romance,2021,1
-AUTH-133,Emily Henry,romance,2020,5
-AUTH-134,Eric Ries,business,2011,1
-AUTH-135,Erik Larson,history,2003,4
-AUTH-136,Ernest Cline,science_fiction,2011,1
-AUTH-137,Frank Herbert,science_fiction,1965,2
-AUTH-138,Freida McFadden,mystery,2022,1
-AUTH-139,George R.R. Martin,fantasy,1996,1
-AUTH-140,Gillian Flynn,mystery,2006,2
-AUTH-141,Glennon Doyle,biography,2020,1
-AUTH-142,Holly Black,fantasy,2018,1
-AUTH-143,Howard Zinn,history,1980,1
-AUTH-144,Isaac Asimov,science_fiction,1951,1
-AUTH-145,Isabel Wilkerson,history,2010,2
-AUTH-146,J.R.R. Tolkien,fantasy,1937,2
-AUTH-147,James Clear,business,2018,1
-AUTH-148,Jane Austen,romance,1811,2
-AUTH-149,Jared Diamond,history,1997,1
-AUTH-150,Jeannette Walls,biography,2005,1
-AUTH-151,Jennette McCurdy,biography,2022,1
-AUTH-152,Jim Collins,business,2001,1
-AUTH-153,Julia Quinn,romance,2000,1
-AUTH-154,Laura Hillenbrand,history,2010,1
-AUTH-155,Lucy Foley,mystery,2018,2
-AUTH-156,Lucy Score,romance,2022,1
-AUTH-157,Madeline Miller,fantasy,2011,2
-AUTH-158,Malcolm Gladwell,business,2000,3
-AUTH-159,Margaret Atwood,science_fiction,1985,1
-AUTH-160,Marjane Satrapi,biography,2000,1
-AUTH-161,Mark Manson,business,2016,1
-AUTH-162,Martha Wells,science_fiction,2017,1
-AUTH-163,Matt Haig,fantasy,2020,1
-AUTH-164,Matthew McConaughey,biography,2020,1
-AUTH-165,Michelle Obama,biography,2018,2
-AUTH-166,Michelle Zauner,biography,2021,1
-AUTH-167,Morgan Housel,business,2020,1
-AUTH-168,N.K. Jemisin,science_fiction,2015,1
-AUTH-169,Neal Stephenson,science_fiction,1992,1
-AUTH-170,Neil Gaiman,fantasy,1990,2
-AUTH-171,Nita Prose,mystery,2022,1
-AUTH-172,Orson Scott Card,science_fiction,1985,1
-AUTH-173,Patrick Radden Keefe,history,2019,2
-AUTH-174,Patrick Rothfuss,fantasy,2007,1
-AUTH-175,Paul Kalanithi,biography,2016,1
-AUTH-176,Paula Hawkins,mystery,2015,1
-AUTH-177,Peter Thiel,business,2014,1
-AUTH-178,Phil Knight,biography,2016,1
-AUTH-179,Philip K. Dick,science_fiction,1968,1
-AUTH-180,Prince Harry,biography,2023,1
-AUTH-181,Ray Bradbury,science_fiction,1953,1
-AUTH-182,Ray Dalio,business,2017,1
-AUTH-183,Raymond Chandler,mystery,1939,1
-AUTH-184,Rebecca Skloot,history,2010,1
-AUTH-185,Rebecca Yarros,fantasy,2023,2
-AUTH-186,Richard Osman,mystery,2020,2
-AUTH-187,Samantha Shannon,fantasy,2019,1
-AUTH-188,Sarah J. Maas,fantasy,2015,2
-AUTH-189,Sheryl Sandberg,business,2013,1
-AUTH-190,Simon Sinek,business,2009,1
-AUTH-191,Stephen R. Covey,business,1989,1
-AUTH-192,Stieg Larsson,mystery,2005,1
-AUTH-193,Tana French,mystery,2007,1
-AUTH-194,Tara Westover,biography,2018,1
-AUTH-195,Taylor Jenkins Reid,romance,2017,3
-AUTH-196,Timothy Ferriss,business,2007,1
-AUTH-197,Tomi Adeyemi,fantasy,2018,1
-AUTH-198,Trevor Noah,biography,2016,1
-AUTH-199,Ursula K. Le Guin,science_fiction,1969,1
-AUTH-200,V.E. Schwab,fantasy,2020,1
-AUTH-201,Walter Isaacson,biography,2011,3
-AUTH-202,William Gibson,science_fiction,1984,1
-AUTH-203,Yuval Noah Harari,history,2011,1
+author_id,author_name,primary_genre,titles_in_store
+AUTH-0001,Matthew Walker,business,1
+AUTH-0002,Gillian Flynn,mystery,1
+AUTH-0003,Kurt Vonnegut,science_fiction,1
+AUTH-0004,Haruki Murakami,romance,1
+AUTH-0005,Emily Henry,romance,3
+AUTH-0006,Mary GrandPré,fantasy,1
+AUTH-0007,Patrick Rothfuss,fantasy,1
+AUTH-0008,Andy Weir,science_fiction,2
+AUTH-0009,Larry McMurtry,history,1
+AUTH-0010,Margaret Atwood,science_fiction,1
+AUTH-0011,Madeline Miller,romance,1
+AUTH-0012,Stephenie Meyer,romance,4
+AUTH-0013,Robert M. Pirsig,biography,1
+AUTH-0014,Tahl Raz,business,1
+AUTH-0015,Rebecca Skloot,biography,1
+AUTH-0016,Daniel Kahneman,business,1
+AUTH-0017,Anthony Doerr,history,1
+AUTH-0018,Susan Shillinglaw,history,1
+AUTH-0019,Richard Osman,mystery,1
+AUTH-0020,Douglas Adams,science_fiction,1
+AUTH-0021,Alex Michaelides,mystery,1
+AUTH-0022,George R.R. Martin,fantasy,1
+AUTH-0023,Fredrik Backman,romance,1
+AUTH-0024,Elie Wiesel,biography,1
+AUTH-0025,John Green,romance,2
+AUTH-0026,Bill Bryson,history,1
+AUTH-0027,Joseph Heller,history,1
+AUTH-0028,Charles Duhigg,business,1
+AUTH-0029,Michelle Obama,biography,1
+AUTH-0030,Cixin Liu,science_fiction,1
+AUTH-0031,Donna Tartt,mystery,1
+AUTH-0032,Susanna Clarke,fantasy,1
+AUTH-0033,Holly Jackson,mystery,1
+AUTH-0034,Otto H. Frank,biography,1
+AUTH-0035,F. Scott Fitzgerald,romance,1
+AUTH-0036,William Gibson,science_fiction,1
+AUTH-0037,John Williams,history,1
+AUTH-0038,Jon Krakauer,biography,2
+AUTH-0039,Anthony Bourdain,biography,1
+AUTH-0040,John Steinbeck,history,1
+AUTH-0041,Rebecca Yarros,fantasy,1
+AUTH-0042,Cal Newport,business,1
+AUTH-0043,John Carreyrou,business,1
+AUTH-0044,Mitch Albom,biography,1
+AUTH-0045,Tara Westover,biography,1
+AUTH-0046,Ken Follett,history,1
+AUTH-0047,Mark Haddon,mystery,1
+AUTH-0048,Raymond Todd,biography,1
+AUTH-0049,Sally Rooney,romance,1
+AUTH-0050,Matt Haig,fantasy,1
+AUTH-0051,Min Jin Lee,history,1
+AUTH-0052,Amor Towles,history,1
+AUTH-0053,Sylvia Plath,business,1
+AUTH-0054,Susan Cain,business,1
+AUTH-0055,Freida McFadden,mystery,1
+AUTH-0056,Jennette McCurdy,biography,1
+AUTH-0057,Morgan Housel,business,1
+AUTH-0058,Albert Camus,business,1
+AUTH-0059,Paula Hawkins,mystery,1
+AUTH-0060,Suzanne Collins,science_fiction,3
+AUTH-0061,Bessel van der Kolk,business,1
+AUTH-0062,Yuval Noah Harari,history,1
+AUTH-0063,Delia Owens,mystery,1
+AUTH-0064,Hunter S. Thompson,biography,1
+AUTH-0065,Casey McQuiston,romance,1
+AUTH-0066,Stephen King,mystery,2
+AUTH-0067,Lucia Graves,mystery,1
+AUTH-0068,J.K. Rowling,fantasy,6
+AUTH-0069,Abraham Verghese,biography,1
+AUTH-0070,Stephen Hawking,history,1
+AUTH-0071,James Clear,business,1
+AUTH-0072,Colleen Hoover,romance,2
+AUTH-0073,Markus Zusak,history,1
+AUTH-0074,George Orwell,science_fiction,1
+AUTH-0075,Agatha Christie,mystery,2
+AUTH-0076,Ernest Cline,science_fiction,1
+AUTH-0077,Kristin Hannah,history,1
+AUTH-0078,Orson Scott Card,science_fiction,1
+AUTH-0079,Bonnie Garmus,history,1
+AUTH-0080,Brandon Sanderson,fantasy,3
+AUTH-0081,Dan Brown,mystery,2
+AUTH-0082,Paulo Coelho,fantasy,1
+AUTH-0083,Stuart Turton,mystery,1
+AUTH-0084,Trevor Noah,biography,1
+AUTH-0085,Barbara Kingsolver,history,1
+AUTH-0086,Sayaka Murata,romance,1
+AUTH-0087,James S. A. Corey,science_fiction,1
+AUTH-0088,Gabrielle Zevin,romance,1
+AUTH-0089,Viktor E. Frankl,business,1
+AUTH-0090,Walter Isaacson,biography,1
+AUTH-0091,Ali Hazelwood,romance,1
+AUTH-0092,Stephen J. Dubner,business,1
+AUTH-0093,Malcolm Gladwell,business,2
+AUTH-0094,Michelle Zauner,biography,1
+AUTH-0095,Art Spiegelman,biography,1
+AUTH-0096,Ray Bradbury,science_fiction,1
+AUTH-0097,Mark Manson,business,1
+AUTH-0098,Blake Crouch,science_fiction,1
+AUTH-0099,Frank Herbert,science_fiction,1
+AUTH-0100,Aldous Huxley,science_fiction,1
+AUTH-0101,Stieg Larsson,mystery,1
+AUTH-0102,R.F. Kuang,history,2
+AUTH-0103,Oliver Burkeman,business,1
+AUTH-0104,Taylor Jenkins Reid,romance,2
+AUTH-0105,J.R.R. Tolkien,fantasy,2
+AUTH-0106,Dale Carnegie,business,1
+AUTH-0107,Martha Wells,science_fiction,1
+AUTH-0108,Cormac McCarthy,history,1
+AUTH-0109,Stephen R. Covey,business,1
+AUTH-0110,Khaled Hosseini,history,1
+AUTH-0111,Ta-Nehisi Coates,biography,1
+AUTH-0112,Pierce Brown,science_fiction,1
+AUTH-0113,Shelby Van Pelt,mystery,1
+AUTH-0114,Matt Dinniman,fantasy,2
