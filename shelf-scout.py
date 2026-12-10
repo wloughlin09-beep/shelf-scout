@@ -321,19 +321,19 @@ def _(
     """
 
         pick_resp = requests.post(
-            "[https://openrouter.ai/api/v1/chat/completions](https://openrouter.ai/api/v1/chat/completions)",
+            "https://openrouter.ai/api/v1/chat/completions",
             headers={
-                "Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY'].strip()}",
-                "Content-Type": "application/json",
-            },
-            json={
-                "model": "deepseek/deepseek-v4.1-flash-1017",
-                "messages": [
-                    {"role": "user", "content": pick_prompt},
-                ],
-            },
-            timeout=30,
-        )
+            "Authorization": f"Bearer {os.environ['OPENROUTER_API_KEY'].strip()}",
+            "Content-Type": "application/json",
+        },
+        json={
+            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "messages": [
+                {"role": "user", "content": pick_prompt},
+            ],
+        },
+        timeout=30,
+    )
         if not pick_resp.ok:
             raise RuntimeError(f"OpenRouter error {pick_resp.status_code}: {pick_resp.text}")
 
