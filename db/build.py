@@ -74,26 +74,5 @@ def _(con, mo, pl):
     return
 
 
-@app.cell
-def _(con):
-    con.sql("SELECT COUNT(*) FROM books")
-    return
-
-
-@app.cell
-def _(book_authors, books, con, mo):
-    _df = mo.sql(
-        f"""
-        SELECT b.title, b.subject, b.first_publish_year, a.author_name
-        FROM books b
-        JOIN book_authors a ON a.book_key = b.book_key
-        ORDER BY b.first_publish_year DESC
-        LIMIT 10
-        """,
-        engine=con
-    )
-    return
-
-
 if __name__ == "__main__":
     app.run()
