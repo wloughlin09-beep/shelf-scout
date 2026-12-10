@@ -6,16 +6,19 @@ app = marimo.App(width="medium")
 
 @app.cell
 def _():
+    # Cell 1: Imports & Target Database Path
     import marimo as mo
     import duckdb
     import polars as pl
 
-    con = duckdb.connect("shelf_scout2.duckdb")  # or duckdb.connect() for in-memory
+    db_path = str(mo.notebook_dir() / "database.duckdb")
+    con = duckdb.connect(db_path)
     return con, mo, pl
 
 
 @app.cell
 def _(con):
+    # Cell 2: Create Hardcover / External Book Tables
     con.execute("""
         DROP TABLE IF EXISTS book_authors;
         DROP TABLE IF EXISTS books;
@@ -48,6 +51,7 @@ def _(mo):
 
 @app.cell
 def _(con, mo, pl):
+    # Cell 3: Load All 6 Tables (Hardcover Books + Store Inventory & POS CSVs)
     _data_dir = mo.notebook_dir() / "data"
 
     _books = pl.read_csv(_data_dir / "books.csv")
@@ -56,11 +60,17 @@ def _(con, mo, pl):
     con.register("_books_view", _books)
     con.register("_book_authors_view", _book_authors)
 
-    con.sql("DELETE FROM book_authors")
-    con.sql("DELETE FROM books")
-
     con.sql("INSERT INTO books SELECT * FROM _books_view")
     con.sql("INSERT INTO book_authors SELECT * FROM _book_authors_view")
+
+    # Load the 4 store inventory, POS sales, authors, and purchase order CSVs
+    con.sql(f"CREATE OR REPLACE TABLE books_inventory AS SELECT * FROM read_csv_auto('{_data_dir}/books_inventory.csv')")
+    con.sql(f"CREATE OR REPLACE TABLE store_sales AS SELECT * FROM read_csv_auto('{_data_dir}/store_sales-v3.csv')")
+    con.sql(f"CREATE OR REPLACE TABLE authors AS SELECT * FROM read_csv_auto('{_data_dir}/authors.csv')")
+    con.sql(f"CREATE OR REPLACE TABLE purchase_orders AS SELECT * FROM read_csv_auto('{_data_dir}/purchase_orders.csv')")
+
+    print("Built tables:", con.sql("SHOW TABLES").fetchall())
+    con.close()
     return
 
 
