@@ -38,7 +38,8 @@ def _(mo):
     db_path = str(mo.notebook_dir() / "db" / "database.duckdb")
     con = duckdb.connect(db_path, read_only=True)
     valid_subjects = ["mystery", "science_fiction", "fantasy", "romance", "history", "business", "biography"]
-    return alt, con, json, pl, requests, valid_subjects
+    FREE_MODEL = "google/gemma-4-31b-it:free"  # or 
+    return FREE_MODEL, alt, con, json, pl, requests, valid_subjects
 
 
 @app.cell
@@ -69,6 +70,7 @@ def _(mo):
 
 @app.cell
 def _(
+    FREE_MODEL,
     con,
     json,
     mo,
@@ -161,7 +163,7 @@ def _(
                 "Content-Type": "application/json",
             },
             json={
-                "model": "deepseek/deepseek-v4.1-flash-1017",
+                "model": FREE_MODEL,
                 "response_format": {"type": "json_object"},
                 "messages": [
                     {"role": "system", "content": system_prompt},
@@ -288,6 +290,7 @@ def _(alt, con, filters, lookback_days, mo, pl):
 
 @app.cell
 def _(
+    FREE_MODEL,
     genre_perf,
     json,
     lookback_days,
@@ -327,7 +330,7 @@ def _(
             "Content-Type": "application/json",
         },
         json={
-            "model": "deepseek/deepseek-v4.1-flash-1017",
+            "model": FREE_MODEL,
             "messages": [
                 {"role": "user", "content": pick_prompt},
             ],
@@ -372,6 +375,7 @@ def _(mo):
 
 @app.cell
 def _(
+    FREE_MODEL,
     con,
     io,
     json,
@@ -480,7 +484,7 @@ def _(
                     "Content-Type": "application/json",
                 },
                 json={
-                    "model": "deepseek/deepseek-v4.1-flash-1017",
+                    "model": FREE_MODEL,
                     "messages": [
                         {"role": "user", "content": personal_prompt},
                     ],
