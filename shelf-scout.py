@@ -174,13 +174,12 @@ def _(con, json, mo, os, query_form, requests, time_window_ui, valid_subjects):
 
 
 @app.cell
-def _(alt, con, filters, mo, time_window_ui):
+def _(alt, con, filters, lookback_days, mo):
     genre_val = filters.get("genre")
     min_year = filters.get("min_year")
     max_year = filters.get("max_year")
     min_readers = filters.get("min_readers") or 1
     stock_mode = filters.get("stock_mode", "all")
-    lookback_days = int(time_window_ui.value)
 
     sql = f"""
     WITH hc_books AS (
@@ -267,7 +266,7 @@ def _(alt, con, filters, mo, time_window_ui):
         mo.ui.altair_chart(chart),
         mo.ui.table(results_df),
     ])
-    return lookback_days, results_df
+    return (results_df,)
 
 
 @app.cell
