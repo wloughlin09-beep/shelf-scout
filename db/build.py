@@ -1,6 +1,15 @@
+# /// script
+# requires-python = ">=3.14"
+# dependencies = [
+#     "duckdb>=2.0.1",
+#     "marimo>=0.23.11",
+#     "polars>=2.2.0",
+# ]
+# ///
+
 import marimo
 
-__generated_with = "0.25.1"
+__generated_with = "0.25.2"
 app = marimo.App(width="medium")
 
 

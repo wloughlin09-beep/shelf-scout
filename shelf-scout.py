@@ -38,7 +38,7 @@ def _(mo):
     db_path = str(mo.notebook_dir() / "db" / "database.duckdb")
     con = duckdb.connect(db_path, read_only=True)
     valid_subjects = ["mystery", "science_fiction", "fantasy", "romance", "history", "business", "biography"]
-    FREE_MODEL = "openrouter/free" # or 
+    FREE_MODEL = "deepseek/deepseek-v4.1-flash-1017"
     return FREE_MODEL, alt, con, json, pl, requests, valid_subjects
 
 
