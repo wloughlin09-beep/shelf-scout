@@ -44,6 +44,23 @@ def _(mo):
 
 @app.cell
 def _(mo):
+    page_style = mo.Html("""
+    <style>
+        html, body {
+            background-color: #eef1f8 !important;
+        }
+        /* Target marimo's main app container so the background covers the full viewport */
+        #root, .marimo-app, main {
+            background-color: #eef1f8 !important;
+        }
+    </style>
+    """)
+    page_style
+    return
+
+
+@app.cell
+def _(mo):
     app_header = mo.Html("""
     <div style="
         background: linear-gradient(135deg, #1e3a8a 0%, #312e81 100%);
