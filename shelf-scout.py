@@ -44,6 +44,27 @@ def _(mo):
 
 @app.cell
 def _(mo):
+    app_header = mo.Html("""
+    <div style="
+        background: linear-gradient(135deg, #1e3a8a 0%, #312e81 100%);
+        color: white;
+        padding: 28px 32px;
+        border-radius: 14px;
+        margin-bottom: 24px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    ">
+        <div style="font-size:1.9rem; font-weight:800; letter-spacing:-0.02em;">📚 Shelf Scout</div>
+        <div style="font-size:1rem; opacity:0.85; margin-top:4px;">
+            AI-Powered Inventory Buyer &amp; Store Analytics
+        </div>
+    </div>
+    """)
+    app_header
+    return
+
+
+@app.cell
+def _(mo):
     time_window_ui = mo.ui.dropdown(
         options={
             "Last 30 Days": 30,
@@ -531,6 +552,168 @@ def _(
             reader_results_view,
         ]),
     })
+    return
+
+
+@app.cell
+def _(mo):
+    dashboard_section_header = mo.Html("""
+    <div style="margin:36px 0 18px 0; padding-top:28px; border-top:2px solid #e5e7eb;">
+        <div style="font-size:1.6rem; font-weight:700; color:#111827; display:flex; align-items:center; gap:10px;">
+            📊 Sales &amp; Inventory Dashboard
+        </div>
+        <div style="font-size:0.95rem; color:#6b7280; margin-top:4px;">
+            Live, filterable view of store performance — no AI calls required
+        </div>
+    </div>
+    """)
+    dashboard_section_header
+    return
+
+
+@app.cell
+def _(mo, valid_subjects):
+    dash_days_ui = mo.ui.dropdown(
+        options={"Last 30 Days": 30, "Last 90 Days": 90, "Last 6 Months": 180, "Full 12 Months": 365},
+        value="Full 12 Months",
+        label="Dashboard Lookback Window:",
+    )
+    dash_genre_ui = mo.ui.dropdown(
+        options=["All"] + valid_subjects,
+        value="All",
+        label="Genre Filter:",
+    )
+    dash_controls = mo.callout(
+        mo.hstack([dash_days_ui, dash_genre_ui], justify="start"),
+        kind="neutral",
+    )
+    dash_controls
+    return dash_days_ui, dash_genre_ui
+
+
+@app.cell
+def _(con, dash_days_ui, dash_genre_ui):
+    _dash_genre_filter_sales = "" if dash_genre_ui.value == "All" else f"AND s.genre = '{dash_genre_ui.value}'"
+    _dash_genre_filter_inv = "" if dash_genre_ui.value == "All" else f"AND i.genre = '{dash_genre_ui.value}'"
+
+    with con.cursor() as _dc:
+        sales_trend = _dc.sql(f"""
+            WITH bounds AS (SELECT MAX(CAST(order_date AS DATE)) AS max_date FROM store_sales)
+            SELECT
+                CAST(s.order_date AS DATE) AS sale_date,
+                SUM(s.quantity) AS units_sold,
+                SUM(s.line_subtotal) AS revenue
+            FROM store_sales s, bounds b
+            WHERE CAST(s.order_date AS DATE) > b.max_date - INTERVAL '{dash_days_ui.value} days'
+            {_dash_genre_filter_sales}
+            GROUP BY sale_date
+            ORDER BY sale_date
+        """).pl()
+
+        genre_summary = _dc.sql(f"""
+            WITH bounds AS (SELECT MAX(CAST(order_date AS DATE)) AS max_date FROM store_sales)
+            SELECT
+                i.genre,
+                SUM(i.stock_on_hand) AS total_stock,
+                SUM(CASE WHEN i.stock_on_hand <= i.reorder_point + 1 THEN 1 ELSE 0 END) AS low_stock_titles,
+                COALESCE(SUM(s.quantity), 0) AS units_sold,
+                COALESCE(SUM(s.line_subtotal), 0) AS revenue
+            FROM books_inventory i
+            LEFT JOIN store_sales s
+                ON i.isbn_13 = s.isbn_13
+                AND CAST(s.order_date AS DATE) > (SELECT max_date FROM bounds) - INTERVAL '{dash_days_ui.value} days'
+            WHERE 1=1 {_dash_genre_filter_inv}
+            GROUP BY i.genre
+            ORDER BY units_sold DESC
+        """).pl()
+
+        low_stock_table = _dc.sql(f"""
+            SELECT title, author, genre, stock_on_hand, reorder_point
+            FROM books_inventory i
+            WHERE stock_on_hand <= reorder_point + 1
+            {_dash_genre_filter_inv}
+            ORDER BY stock_on_hand ASC
+        """).pl()
+
+        top_sellers = _dc.sql(f"""
+            WITH bounds AS (SELECT MAX(CAST(order_date AS DATE)) AS max_date FROM store_sales)
+            SELECT s.title, s.author, s.genre, SUM(s.quantity) AS units_sold, SUM(s.line_subtotal) AS revenue
+            FROM store_sales s, bounds b
+            WHERE CAST(s.order_date AS DATE) > b.max_date - INTERVAL '{dash_days_ui.value} days'
+            {_dash_genre_filter_sales}
+            GROUP BY s.title, s.author, s.genre
+            ORDER BY units_sold DESC
+            LIMIT 10
+        """).pl()
+    return genre_summary, low_stock_table, sales_trend, top_sellers
+
+
+@app.cell
+def _(genre_summary, mo):
+    _total_rev = genre_summary["revenue"].sum() if not genre_summary.is_empty() else 0.0
+    _total_units = genre_summary["units_sold"].sum() if not genre_summary.is_empty() else 0
+    _total_low_stock = genre_summary["low_stock_titles"].sum() if not genre_summary.is_empty() else 0
+
+    kpi_cards = mo.vstack([
+        mo.md("#### Key Metrics"),
+        mo.hstack([
+            mo.stat(label="Revenue", value=f"${_total_rev:,.2f}"),
+            mo.stat(label="Units Sold", value=f"{_total_units:,}"),
+            mo.stat(label="Low Stock Titles", value=f"{_total_low_stock}"),
+        ], justify="space-around"),
+    ])
+    kpi_cards
+    return
+
+
+@app.cell
+def _(alt, genre_summary, mo, sales_trend):
+    sales_trend_chart = (
+        alt.Chart(sales_trend)
+        .mark_line(point=True)
+        .encode(
+            x=alt.X("sale_date:T", title="Date"),
+            y=alt.Y("revenue:Q", title="Revenue ($)"),
+            tooltip=["sale_date:T", "units_sold", "revenue"],
+        )
+        .properties(title="Daily Revenue Trend", width=600, height=300)
+    )
+
+    genre_rev_chart = (
+        alt.Chart(genre_summary)
+        .mark_bar()
+        .encode(
+            x=alt.X("revenue:Q", title="Revenue ($)"),
+            y=alt.Y("genre:N", sort="-x", title="Genre"),
+            color=alt.Color("genre:N", legend=None),
+            tooltip=["genre", "units_sold", "revenue", "total_stock", "low_stock_titles"],
+        )
+        .properties(title="Revenue by Genre", width=600, height=300)
+    )
+
+    mo.vstack([
+        mo.md("#### Trends & Genre Breakdown"),
+        mo.ui.altair_chart(sales_trend_chart),
+        mo.ui.altair_chart(genre_rev_chart),
+    ])
+    return
+
+
+@app.cell
+def _(low_stock_table, mo, top_sellers):
+    dashboard_tables = mo.hstack([
+        mo.vstack([mo.md("#### 🏆 Top Sellers"), mo.ui.table(top_sellers)]),
+        mo.vstack([mo.md("#### ⚠️ Low Stock Alerts"), mo.ui.table(low_stock_table)]),
+    ], widths=[1, 1])
+
+    dashboard_footer = mo.Html("""
+    <div style="margin-top:28px; padding-top:16px; border-top:1px solid #e5e7eb;
+                font-size:0.8rem; color:#9ca3af; text-align:center;">
+        Shelf Scout Internal Dashboard · Data refreshes automatically with filter changes
+    </div>
+    """)
+
+    mo.vstack([dashboard_tables, dashboard_footer])
     return
 
 
