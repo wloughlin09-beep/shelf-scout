@@ -23,7 +23,7 @@ def _():
     import marimo as mo
     from dotenv import load_dotenv
 
-    load_dotenv()
+    _ = load_dotenv()
     return io, mo, os
 
 
@@ -701,10 +701,10 @@ def _(alt, genre_summary, mo, sales_trend):
 
 @app.cell
 def _(low_stock_table, mo, top_sellers):
-    dashboard_tables = mo.hstack([
+    dashboard_tables = mo.vstack([
         mo.vstack([mo.md("#### 🏆 Top Sellers"), mo.ui.table(top_sellers)]),
         mo.vstack([mo.md("#### ⚠️ Low Stock Alerts"), mo.ui.table(low_stock_table)]),
-    ], widths=[1, 1])
+    ])
 
     dashboard_footer = mo.Html("""
     <div style="margin-top:28px; padding-top:16px; border-top:1px solid #e5e7eb;
