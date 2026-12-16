@@ -82,6 +82,38 @@ def _(mo):
 
 @app.cell
 def _(mo):
+    usage_instructions = mo.callout(
+        mo.md("""
+    ### How to Use Shelf Scout
+
+    **🛒 Bookstore Inventory Buyer** — Ask a natural-language question about what to stock
+    (e.g., *"What should I stock next based on last month's sales?"*). The AI reads your
+    store's real sales/inventory data for the selected lookback window, picks relevant
+    filters, and recommends specific titles plus one top buyer pick.
+
+    **📖 Personal Reader Mode** — Upload a CSV of your reading history (Goodreads,
+    StoryGraph, or similar export with `Title`/`Author`/`Rating` columns) and describe what
+    you're in the mood for. The AI matches your taste profile against books you haven't
+    read yet in our catalog.
+
+    **📊 Sales & Inventory Dashboard** — A live, filterable view of revenue trends, genre
+    performance, top sellers, and low-stock alerts. No AI calls are made here — it's pure
+    data filtering, so use it freely to explore numbers in real time.
+
+    **Tips for best results:**
+    - Be specific in your prompts (e.g., mention a genre, time frame, or mood).
+    - The AI only recommends titles that actually exist in our Hardcover + store database — it won't invent books.
+    - Use the lookback window dropdowns to control how much sales history informs the recommendations.
+    - AI-powered sections make external API calls and may take a few seconds to respond.
+    """),
+        kind="info",
+    )
+    usage_instructions
+    return
+
+
+@app.cell
+def _(mo):
     time_window_ui = mo.ui.dropdown(
         options={
             "Last 30 Days": 30,
