@@ -766,5 +766,24 @@ def _(low_stock_table, mo, top_sellers):
     return
 
 
+@app.cell
+def _(books, books_inventory, con, mo):
+    _df = mo.sql(
+        f"""
+        SELECT
+            hc.title AS hc_title,
+            inv.title AS inv_title
+        FROM
+            books hc
+            FULL OUTER JOIN books_inventory inv ON LOWER(TRIM(hc.title)) = LOWER(TRIM(inv.title))
+        WHERE
+            hc.title IS NULL
+            OR inv.title IS NULL;
+        """,
+        engine=con
+    )
+    return
+
+
 if __name__ == "__main__":
     app.run()

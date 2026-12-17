@@ -389,5 +389,28 @@ def _():
     return
 
 
+@app.cell
+def _(mo):
+    _df = mo.sql(
+        f"""
+        con.sql(\"""
+        SELECT hc.title AS hc_title, inv.title AS inv_title
+        FROM books hc
+        FULL OUTER JOIN books_inventory inv
+          ON LOWER(TRIM(hc.title)) = LOWER(TRIM(inv.title))
+        WHERE hc.title IS NULL OR inv.title IS NULL;
+        \""").pl()NULL OR inv.title IS NULL;
+        """
+    )
+    return
+
+
+@app.cell
+def _():
+    import marimo as mo
+
+    return (mo,)
+
+
 if __name__ == "__main__":
     app.run()
